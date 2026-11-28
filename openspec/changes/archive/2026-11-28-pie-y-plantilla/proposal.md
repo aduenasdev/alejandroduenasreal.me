@@ -12,5 +12,5 @@
 ## Qué queda fuera
 
 - Cambiar colores, textos del pie u otros componentes.
-- El script de la primera portada (`scripts/portadas/subagente.py`) llega con el PR de la nota (#30); la plantilla ya lo
+- El script de la primera portada (`scripts/portadas/subagente.py`) llega con el PR de la nota (#32); la plantilla ya lo
   cita como ejemplo.
