@@ -80,8 +80,8 @@ Y enseña también lo que no iba bien. De esos 20 PR, 12 entraron menos de 10 mi
 549 líneas entró en 8. Una revisión que encuentra fallos va a unas 400-500 líneas por hora
 ([SmartBear](https://smartbear.com/learn/code-review/best-practices-for-peer-code-review/)); aquello fue un visto bueno.
 La revisión es la barrera que antes se rompe cuando el agente es rápido y tú tienes prisa. Así que he cambiado la regla:
-ningún PR se fusiona en la misma sesión en que se abre. Lo reviso después, en la vista previa y con el diff delante. La
-mediana tardará en notarlo, porque «Medido» mira 90 días atrás.
+ningún PR se fusiona en la misma sesión en que se abre. Lo reviso fuera de ella, en la vista previa y con el diff
+delante.
 
 ## Por dónde empezar
 
