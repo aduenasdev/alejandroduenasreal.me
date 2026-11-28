@@ -15,11 +15,10 @@ Cuando un agente de código lee una página web, un log o veinte ficheros para c
 en su conversación. La respuesta ocupa tres líneas; lo leído, cien mil tokens. Y lo leído sigue ahí en cada turno
 siguiente, ocupando sitio y costando dinero.
 
-Un subagente cambia eso. Hace la lectura en su propio contexto y solo devuelve el informe final. Así lo
-explica la [documentación de Claude Code](https://code.claude.com/docs/en/sub-agents): el subagente trabaja en su propio
-contexto y devuelve solo el resumen.
+Un subagente cambia eso: hace la lectura en su propio contexto y solo devuelve el informe final, como explica la
+[documentación de Claude Code](https://code.claude.com/docs/en/sub-agents).
 
-Quería saber cuánto vale eso de verdad, no en un ejemplo de juguete. Así que medí mis propias sesiones.
+Quería saber cuánto vale eso en mi día a día. Así que medí mis propias sesiones.
 
 ## Qué medí
 
@@ -36,11 +35,12 @@ información).
 
 El [script que lo mide](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/medir-subagentes.py)
 y los [datos, una fila por subagente](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/docs/blog/datos/subagentes-2026-11.json),
-están en el repositorio de esta web. Las filas no llevan rutas, encargos ni contenido: solo tipo, modelo, fecha y tokens.
+están en el repositorio de esta web. Las filas no llevan rutas, encargos ni contenido: solo tipo, modelo, fecha, tokens y número de
+herramientas usadas.
 
 ## Lo que salió
 
-| Tipo de subagente | Delegaciones | Contexto máximo (mediana) | Informe (mediana) | Proporción |
+| Tipo de subagente | Delegaciones | Contexto máximo (mediana) | Informe (mediana) | Contexto entre informe (mediana) |
 |---|---|---|---|---|
 | Leer páginas web (`web-fetch`) | 32 | 113.700 tokens | 1.830 tokens | 69 a 1 |
 | Explorar código o investigar (`Explore`, `general-purpose`) | 5 | 143.600 tokens | 2.490 tokens | 58 a 1 |
