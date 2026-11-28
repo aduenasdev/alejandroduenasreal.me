@@ -32,9 +32,24 @@ borrador: true                # se publica al pasarlo a false (o quitarlo)
 
 ## Colores de tipo
 
-| Tipo | Color | Portada |
-|---|---|---|
-| Guía | verde (`ia`) | tinta verde + amarillo |
-| Opinión | amarillo (`senal`) | solo amarillo y negro |
-| Análisis | azul (`prod`) | tinta azul + amarillo |
-| Caso | rojo (`lid`) | tinta roja + amarillo |
+El color de cada tipo sale de `colorTipo` en `src/blog.ts` y se ve en la etiqueta y en la trama de las tarjetas sin
+portada.
+
+| Tipo | Color |
+|---|---|
+| Guía | verde (`ia`: `#3fcf8e` de noche, `#0e7e4e` de día) |
+| Opinión | menta (`senal`: `#3fcf8e`) |
+| Análisis | gris (`prod`: `#989a99` de noche, `#a0a0a0` de día) |
+| Caso | tinta (`lid`: `#edefee` de noche, `#030303` de día) |
+
+## Portadas
+
+Todas las portadas llevan las mismas dos tintas, sea cual sea el tipo: menta `#3fcf8e` y gris claro `#edefee` sobre
+papel noche `#1b1d1c`, con trama de puntos y grano. Sin texto, sin neón y sin degradados.
+
+Se hacen con código, no con IA de imágenes. Ejemplo: `scripts/portadas/subagente.py`.
+
+1. `python scripts/portadas/<slug>.py > portada.svg`
+2. Rasterizar a 1600×900 con Chrome sin ventana: una página que solo tenga `<img src="portada.svg">`, abierta con
+   `--headless=new --window-size=1600,900 --screenshot`.
+3. Pasar a WebP con sharp (`quality: 82`) en `src/assets/blog/<slug>.webp`.
