@@ -9,7 +9,7 @@ Bedrock y pgvector en la tarjeta de Pangeanic (son de FTChart).
 ## Qué cambia
 
 - Portada: «12 años construyendo software».
-- Kubernetes fuera de `conocimientos`, de la segunda cinta, del servicio «Despliegue y plataforma» y de la respuesta
+- Kubernetes fuera de `conocimientos`, de la segunda cinta (también en la imagen para compartir, `og.png`), del servicio «Despliegue y plataforma» y de la respuesta
   «¿Sabe desplegar y operar lo que construye?».
 - Capítulo 2022: sin Kafka ni RabbitMQ; «AWS con Terraform».
 - Capítulo 2024: «Java 8 a Java 21 (Jakarta)», sin «a Python».
