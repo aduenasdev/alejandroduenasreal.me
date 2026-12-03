@@ -53,7 +53,7 @@ const numero = (valor: number | null | undefined, unidad = '') =>
   valor === null || valor === undefined ? '—' : `${String(valor).replace('.', ',')}${unidad}`;
 const m = medido.agentes;
 const cifras = [
-  { valor: numero(m.fusionados), que: 'PR fusionados', detalle: 'todos preparados por un agente y fusionados por mí' },
+  { valor: numero(m.fusionados), que: 'PR fusionados', detalle: 'todos preparados por un agente y fusionados con mi aprobación' },
   { valor: numero(m.porcentaje_con_especificacion, ' %'), que: 'con especificación de OpenSpec', detalle: 'propuesta, specs y tareas en el mismo PR' },
   { valor: numero(m.horas_hasta_fusionar_mediana, ' h'), que: 'hasta fusionar (mediana)', detalle: 'desde que se abre el PR hasta mi merge' },
   { valor: numero(m.commits_tras_abrir_mediana), que: 'commits de corrección por PR (mediana)', detalle: 'subidos después de abrir el PR' },

@@ -18,8 +18,8 @@ como la ficha técnica de un componente: **cada cifra dice de dónde sale, y lo 
 No todas las cifras se pueden comprobar igual, así que las separo en dos tipos.
 
 - **Declaradas.** Salen de mi trayectoria y no puedo enseñarte el sistema que las produjo. Lo que sí puedo hacer es que
-  sean siempre las mismas, en la web y en mi [CV público de LinkedIn](https://www.linkedin.com/in/aduenasdev), y que no
-  haya ninguna más.
+  sean siempre las mismas, en la web y en mi [CV público de LinkedIn](https://www.linkedin.com/in/aduenasdev), y que en
+  la web no haya ninguna que no esté también en el CV.
 - **Medidas.** Las calcula la propia web en cada publicación, a partir de su repositorio público. Cualquiera puede
   repetir el cálculo.
 
@@ -27,15 +27,19 @@ No todas las cifras se pueden comprobar igual, así que las separo en dos tipos.
 |---|---|---|
 | Más de 45 millones de viajeros al año en la plataforma de billetes que lideré | Declarada | CV de LinkedIn, experiencia en SITRANS |
 | 6 equipos y más de 15 personas coordinadas | Declarada | CV de LinkedIn, experiencia en SITRANS |
+| Las cifras de las tarjetas de «Trabajo» (por ejemplo, −86 % de llamadas al LLM o 154 puntos de venta) | Declarada | CV de LinkedIn, cada una en su experiencia |
 | 16 PR fusionados en los últimos 90 días, todos con especificación de OpenSpec | Medida | [PR fusionados en GitHub](https://github.com/aduenasdev/alejandroduenasreal.me/pulls?q=is%3Apr+is%3Amerged) |
 | 0,7 horas de mediana desde que se abre un PR hasta que lo fusiono | Medida | [El script de métricas](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/metricas.py) |
 | 0 PR revertidos después | Medida | [Sección «Medido» de «Cómo se hace»](/como-se-hace/) |
 
 Las tres medidas son del 22 de noviembre de 2026. En [Cómo se hace](/como-se-hace/) están siempre las del último despliegue.
 
+*Actualizada el 3 de diciembre de 2026: las cifras declaradas son ahora todas las de mi CV, también las de las empresas,
+en porcentajes y plazos.*
+
 ## Lo que mide la web
 
-Todos los cambios de esta web los prepara un agente de código y los fusiono yo. La sección «Medido» de «Cómo se hace» recoge
+Todos los cambios de esta web los prepara un agente de código y entran con mi aprobación. La sección «Medido» de «Cómo se hace» recoge
 los PR fusionados de los últimos 90 días, sin contar los bots:
 - cuántos se fusionaron;
 - qué parte trae especificación;
@@ -54,8 +58,8 @@ y enseñar lo más parecido, los commits de corrección.
 ## Lo que quité
 
 Esta regla deja fuera más de lo que parece. Fuera quedan:
-- **Las cifras de proyectos de empresas para las que trabajo o he trabajado**, por buenas que sean: no son mías y no puedo
-  enseñarte su fuente.
+- **Las cifras de empresas en valor absoluto** (dinero, peticiones, clientes), por buenas que sean: no son mías. De mi
+  trabajo en ellas, solo porcentajes y plazos, y solo si están en mi CV.
 - **Cualquier número que no esté también en mi CV.** Si no lo sostengo en los dos sitios, no lo sostengo en ninguno.
 - **Los adjetivos que no se pueden comprobar.**
 
