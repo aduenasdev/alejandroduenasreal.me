@@ -44,7 +44,7 @@ export const portada = {
   entrada:
     'Diseño cómo se trabaja con agentes de IA sin perder el control: cada cambio, lo escriba una persona o un agente, pasa por revisión, pruebas y evaluación antes de salir, y siempre hay vuelta atrás. 12 años construyendo software; hoy Machine Learning Developer en Pangeanic, donde también hago de arquitecto de IA y de software, y antes Team Leader de 6 equipos y más de 15 personas en una plataforma nacional con más de 45 M de pasajeros al año.',
   cintaUno: ['Agentes en producción', 'LLMOps', 'Evaluación', 'Observabilidad', 'Guardrails', 'Coste por petición', 'MCP', 'RAG'],
-  cintaDos: ['AWS Bedrock', 'Azure OpenAI', 'Vertex AI', 'LiteLLM', 'Langfuse', 'Docker', 'CI/CD', 'Python', 'LangGraph', 'Next.js'],
+  cintaDos: ['LiteLLM', 'vLLM', 'Langfuse', 'LangGraph', 'Python', 'Docker', 'CI/CD', 'AWS Bedrock', 'Azure OpenAI', 'Vertex AI', 'Next.js'],
 };
 
 export type Capa = 'producto' | 'liderazgo' | 'ia';
@@ -62,7 +62,7 @@ export const capitulos: { ano: string; fecha: string; puesto: string; donde: str
   { ano: '2009', fecha: '2009 → 2014', puesto: 'Licenciatura en Ciencias de la Computación', donde: 'Universidad Central «Marta Abreu» de Las Villas', texto: 'Algoritmos, redes, bases de datos e ingeniería de software.', capas: [], suma: ['La base'] },
   { ano: '2014', fecha: 'sep 2014 → feb 2021', puesto: 'Desarrollador full-stack y móvil', donde: 'SITRANS', texto: 'App Android de Viajando (Java → Kotlin) y su plataforma web; ciclo completo, del análisis al despliegue.', capas: ['producto'], suma: ['+ Producto full-stack y móvil'] },
   { ano: '2021', fecha: 'feb 2021 → ene 2024', puesto: 'Team Leader', donde: 'SITRANS · Viajando', texto: 'Al frente de 6 equipos y más de 15 personas (desarrollo, QA, soporte e infraestructura) en la plataforma nacional de pasajes: arquitectura y dirección técnica, entregas, pagos y antifraude, en coordinación con el operador y el ministerio.', capas: ['producto', 'liderazgo'], suma: ['+ Liderazgo de 6 equipos', '45 M de pasajeros al año'] },
-  { ano: '2022', fecha: 'mar 2022 → ene 2024', puesto: 'Ingeniero y consultor independiente', donde: 'Clientes de EE. UU., México y Panamá', texto: 'Logística para la Zona Libre de Colón (Spring Boot, Next.js, AWS con Terraform), un SaaS de viajes con más de 86.000 hoteles y un SaaS sobre WordPress para una constructora de EE. UU., con plugins propios para pagos e integraciones y la infraestructura a mi cargo. Preventa, propuestas y PoC.', capas: ['producto'], suma: ['+ Preventa, PoC y DevOps'] },
+  { ano: '2022', fecha: 'mar 2022 → ene 2024', puesto: 'Ingeniero y consultor independiente', donde: 'Clientes de México y Panamá', texto: 'Logística para la Zona Libre de Colón (Spring Boot, Node.js, Python y Next.js; AWS con Terraform, Docker y CI/CD) y un SaaS de viajes con más de 86.000 hoteles (PHP/Symfony y Vue.js). Preventa técnica: propuesta de arquitectura, estimación y PoC.', capas: ['producto'], suma: ['+ Preventa, PoC y DevOps'] },
   { ano: '2024', fecha: 'mar 2024 → abr 2026', puesto: 'Desarrollador de aplicaciones', donde: 'Pangeanic · externo, remoto', texto: 'Entré para hacerme cargo de servicios en producción: mantener, ampliar y dar soporte a los servicios en Java/Spring Boot, construir APIs nuevas en Java y Next.js, y desarrollar la web en Next.js y React. Migré APIs de Java 8 a Java 21 (Jakarta), con Docker en AWS, y puse al día la infraestructura y los despliegues.', capas: ['producto', 'ia'], suma: ['+ Migración Java 8 → 21'] },
   { ano: '2025', fecha: 'jun 2025 → jun 2026', puesto: 'Consultor de IA y desarrollador full-stack', donde: 'FTChart · EE. UU., remoto', texto: 'IA clínica para médicos: un agente RAG que elige entre búsqueda semántica, BM25 y por metadatos; respuestas que citan la página exacta, y guardrails que fallan en cerrado. Diseñada con los requisitos de HIPAA; API en .NET Core y un servidor MCP en uso.', capas: ['producto', 'ia'], suma: ['+ Agentes y guardrails en producción'] },
   { ano: '2026', fecha: 'abr 2026 → hoy', puesto: 'Machine Learning Developer', donde: 'Pangeanic · plantilla', texto: 'También arquitecto de IA y de software. LLM, RAG y agentes en producción; LLMOps multimodelo (vLLM, LiteLLM, Langfuse); ajuste fino de motores NMT (PyTorch); servicio de ficheros reescrito en Python/FastAPI; interfaces en Next.js; personas y agentes de código por el mismo camino (reglas, permisos, revisión y CI).', capas: ['producto', 'ia'], suma: ['+ LLM, RAG y agentes en producción'] },
@@ -87,15 +87,32 @@ export const entrega = {
   retorno: 'Lo que falla en producción vuelve a la especificación como prueba nueva.',
 };
 
-export const trabajos: { sello: string; titulo: string; url?: string; contexto: string; hecho: string; stack: string[]; tinta: 'senal' | 'prod' | 'lid' | 'ia' }[] = [
+export type Cifra = { valor: string; texto: string };
+
+export const trabajos: { sello: string; titulo: string; url?: string; contexto: string; hecho: string; cifras?: Cifra[]; stack: string[]; tinta: 'senal' | 'prod' | 'lid' | 'ia' }[] = [
   { sello: 'Ahora', titulo: 'LLM y agentes en producción', contexto: 'Pangeanic, desde 2024.',
-    hecho: 'Integración de LLM en flujos de producción con recuperación de contexto (RAG), varios modelos por petición, trazas de cada llamada y evaluación con un banco fijo antes de cada cambio. Agrupar las llamadas al LLM las recortó un 86 % y el coste del juez un 69 %; un agente con 5 herramientas pasó del 18 % al 99 % de aciertos, y una herramienta web llegó del primer commit a producción en 27 días. Despliegues sin corte en AWS y agentes de código con revisión, pruebas y permisos.',
+    hecho: 'LLM en flujos de producción con RAG y varios modelos por petición, trazas de cada llamada y evaluación con un banco fijo antes de cada cambio. Despliegues sin corte en AWS y agentes de código con revisión, pruebas y permisos.',
+    cifras: [
+      { valor: '−86 %', texto: 'llamadas al LLM, al agruparlas' },
+      { valor: '−69 %', texto: 'coste del juez' },
+      { valor: '18 → 99 %', texto: 'aciertos de un agente con 5 herramientas' },
+      { valor: '27 días', texto: 'del primer commit a producción de una herramienta web' },
+    ],
     stack: ['Python', 'LangGraph', 'LiteLLM', 'vLLM', 'Langfuse', 'Next.js'], tinta: 'senal' },
   { sello: 'EE. UU.', titulo: 'FTChart · IA clínica con respuestas verificables', url: 'https://ftchart.com/', contexto: 'Consultor de IA y desarrollador full-stack, de junio de 2025 a junio de 2026. Plataforma para médicos de EE. UU., en producción y diseñada con los requisitos de HIPAA.',
-    hecho: 'Un agente RAG que, para cada pregunta, elige entre búsqueda semántica, por palabras clave (BM25) y por metadatos del historial. Guardrails con nombre: cada afirmación cita la página exacta de la que sale; el modelo lo elige la aplicación y, si ninguno es de confianza, la pregunta no sale; los datos del paciente se tokenizan antes de llegar a un modelo remoto; la salida del modelo se sanea como entrada no fiable, y una persona revisa cada nota de IA antes de archivarla. API en .NET Core (ASP.NET Core, C#) y un servidor MCP en uso. Más de 7.500 pruebas automáticas antes de cada versión.',
+    hecho: 'Un agente RAG que, para cada pregunta, elige entre búsqueda semántica, por palabras clave (BM25) y por metadatos del historial. Guardrails con nombre: cada afirmación cita la página exacta de la que sale; el modelo lo elige la aplicación y, si ninguno es de confianza, la pregunta no sale; los datos del paciente se tokenizan antes de llegar a un modelo remoto; la salida del modelo se sanea como entrada no fiable, y una persona revisa cada nota de IA antes de archivarla. API en .NET Core (ASP.NET Core, C#) y un servidor MCP en uso.',
+    cifras: [
+      { valor: '+7.500', texto: 'pruebas automáticas antes de cada versión' },
+    ],
     stack: ['RAG agéntico', 'Búsqueda híbrida', 'Next.js', 'TypeScript', '.NET Core', 'MCP', 'pgvector', 'Gemini en Vertex AI', 'AWS Bedrock', 'Azure OpenAI'], tinta: 'ia' },
-  { sello: '2021 → 2024', titulo: 'Viajando · billetes para todo un país', contexto: 'Plataforma oficial de billetes de autobús y tren de Cuba, más de 45 M de pasajeros al año.',
-    hecho: 'Como Team Leader de 6 equipos y más de 15 personas: más de 20 servicios de API integrados en una sola plataforma nacional, con 154 puntos de venta en 6 regiones; pagos integrados, controles contra la reventa, colas automáticas y la app Android migrada de Java a Kotlin sin parar el servicio.',
+  { sello: '2021 → 2024', titulo: 'Viajando · billetes para todo un país', contexto: 'Plataforma oficial de billetes de autobús y tren de Cuba.',
+    hecho: 'Como Team Leader de 6 equipos y más de 15 personas: una sola plataforma nacional con pagos integrados, controles contra la reventa, colas automáticas y la app Android migrada de Java a Kotlin sin parar el servicio.',
+    cifras: [
+      { valor: '+45 M', texto: 'pasajeros al año' },
+      { valor: '+20', texto: 'servicios de API integrados' },
+      { valor: '154', texto: 'puntos de venta' },
+      { valor: '6', texto: 'regiones con servidores' },
+    ],
     stack: ['Java / Spring Boot', 'Kafka', 'RabbitMQ', 'Kotlin', 'PHP', 'Python', 'Android'], tinta: 'lid' },
   { sello: 'En equipo', titulo: 'Vaquify · gestión ganadera sin señal', url: 'https://vaquify.com/', contexto: 'Software para fincas ganaderas, en producción.',
     hecho: 'Partos, servicios y ordeño se registran con o sin cobertura, y la aplicación calcula los indicadores del rebaño. Rediseño del frontend para teléfono, tableta y escritorio, y despliegues en producción.',
