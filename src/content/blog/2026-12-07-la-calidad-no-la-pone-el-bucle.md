@@ -5,6 +5,8 @@ fecha: 2026-12-07
 slug: la-calidad-no-la-pone-el-bucle
 tipo: analisis
 serie: Agentes en producción
+portada: ../../assets/blog/la-calidad-no-la-pone-el-bucle.webp
+portadaAlt: "Ilustración isométrica: una figura camina en un bucle en el centro, rodeada por tres murallas con una puerta cada una, y una hoja de trabajo sale por las tres puertas."
 etiquetas: [agentes, calidad, tests, hooks, Claude Code]
 borrador: false
 ---

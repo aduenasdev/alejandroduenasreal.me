@@ -2,8 +2,9 @@
 
 Cada nota es **un fichero en español**: `src/content/blog/AAAA-MM-DD-<slug>.md`. El blog no tiene otros idiomas.
 
-La portada (opcional) va en `src/assets/blog/<slug>.webp` (1600×900, ilustración risográfica de dos tintas, sin texto)
-y se referencia con una ruta relativa en `portada`. Sin portada, la tarjeta muestra la trama del color del tipo.
+**Cada nota lleva su propia portada** (desde el 7 de diciembre de 2026): una ilustración única, pensada para esa nota,
+en `src/assets/blog/<slug>.webp` (1600×900, risográfica de dos tintas, sin texto), referenciada con una ruta relativa en
+`portada`. Su script va en `scripts/portadas/`. Las notas anteriores sin portada muestran la trama del color del tipo.
 
 ```markdown
 ---
@@ -13,7 +14,7 @@ fecha: 2026-12-07             # el día en que se publica
 slug: …                       # la URL /blog/<slug>/: [a-z0-9-], sin repetir
 tipo: guia                    # guia | opinion | analisis | caso
 serie: Agentes en producción  # opcional
-portada: ../../assets/blog/<slug>.webp   # opcional
+portada: ../../assets/blog/<slug>.webp   # obligatoria en las notas nuevas
 portadaAlt: …                 # obligatorio si hay portada
 etiquetas: [ … ]
 borrador: true                # se publica al pasarlo a false (o quitarlo)
