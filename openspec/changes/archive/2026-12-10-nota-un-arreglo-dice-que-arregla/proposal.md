@@ -6,8 +6,8 @@ completa la serie «Agentes en producción» con una medida desde GitHub, no des
 
 ## Qué cambia
 
-Nueva nota en español `src/content/blog/2026-12-11-un-arreglo-dice-que-arregla.md`
-(`tipo: analisis`, fecha `2026-12-11`, `borrador: false`), con su script y sus datos:
+Nueva nota en español `src/content/blog/2026-12-14-un-arreglo-dice-que-arregla.md`
+(`tipo: analisis`, fecha `2026-12-14`, `borrador: false`), con su script, sus datos y su portada (`scripts/portadas/arreglos.py` → `src/assets/blog/un-arreglo-dice-que-arregla.webp`):
 
 - **Tesis:** la cuenta que sale sola de GitHub (un arreglo que toca los mismos ficheros) mide lo caliente que está un
   fichero, no la calidad; la cuenta que vale exige que el arreglo nombre al PR que arregla, y hay que leerla.
@@ -27,4 +27,3 @@ Nueva nota en español `src/content/blog/2026-12-11-un-arreglo-dice-que-arregla.
 - Nombres de repositorios, títulos de PR, rutas o contenido: solo recuentos.
 - Nombres de clientes, de proyectos privados o de su código.
 - Los PR de otras personas: no se cuentan.
-- Portada ilustrada: la tarjeta usa la trama del tipo `analisis`.

@@ -1,10 +1,12 @@
 ---
 titulo: "Un arreglo tiene que decir qué arregla: 346 PR de agentes, medidos"
 descripcion: "La cuenta fácil de GitHub dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %. Y solo se mide donde hay rastro."
-fecha: 2026-12-11
+fecha: 2026-12-14
 slug: un-arreglo-dice-que-arregla
 tipo: analisis
 serie: Agentes en producción
+portada: ../../assets/blog/un-arreglo-dice-que-arregla.webp
+portadaAlt: "Ilustración isométrica: una rejilla de losas grises; cuatro losas verdes están unidas por un arco verde a la única losa que arreglan, que lleva su misma marca, y por hilos grises de puntos a las vecinas que solo comparten ficheros."
 etiquetas: [agentes, calidad, métricas, pull requests, Claude Code]
 borrador: false
 ---
