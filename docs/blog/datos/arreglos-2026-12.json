@@ -1,0 +1,203 @@
+{
+  "que_es": "PR de agentes fusionados en cinco repositorios y cuántos necesitaron un arreglo en los 7 días siguientes. Solo recuentos.",
+  "ventana": {
+    "desde": "2026-10-01",
+    "hasta": "2026-12-02",
+    "dias_para_el_arreglo": 7
+  },
+  "repositorios": 5,
+  "agentes": {
+    "fusionados": 386,
+    "con_codigo": 346,
+    "arreglados_despues": 108,
+    "porcentaje_arreglados": 31.2,
+    "con_identificador": 96,
+    "porcentaje_con_identificador": 27.7,
+    "arreglos_confirmados": 16,
+    "porcentaje_confirmados": 4.6,
+    "porcentaje_confirmados_entre_los_que_tienen_identificador": 14.6,
+    "lineas_codigo_mediana": 386.0,
+    "commits_tras_abrir_mediana": 0.0,
+    "porcentaje_con_spec": 22.3,
+    "porcentaje_con_pruebas": 76.9,
+    "por_tamano": {
+      "1-50": {
+        "con_codigo": 67,
+        "arreglados_despues": 13,
+        "porcentaje": 19.4,
+        "confirmados": 1,
+        "porcentaje_confirmados": 1.5,
+        "con_identificador": 18
+      },
+      "201-500": {
+        "con_codigo": 63,
+        "arreglados_despues": 24,
+        "porcentaje": 38.1,
+        "confirmados": 6,
+        "porcentaje_confirmados": 9.5,
+        "con_identificador": 22
+      },
+      "51-200": {
+        "con_codigo": 66,
+        "arreglados_despues": 19,
+        "porcentaje": 28.8,
+        "confirmados": 4,
+        "porcentaje_confirmados": 6.1,
+        "con_identificador": 15
+      },
+      ">500": {
+        "con_codigo": 150,
+        "arreglados_despues": 52,
+        "porcentaje": 34.7,
+        "confirmados": 5,
+        "porcentaje_confirmados": 3.3,
+        "con_identificador": 41
+      }
+    },
+    "por_especificacion": {
+      "con spec": {
+        "con_codigo": 75,
+        "arreglados_despues": 64,
+        "porcentaje": 85.3,
+        "confirmados": 14,
+        "porcentaje_confirmados": 18.7,
+        "con_identificador": 53
+      },
+      "sin spec": {
+        "con_codigo": 271,
+        "arreglados_despues": 44,
+        "porcentaje": 16.2,
+        "confirmados": 2,
+        "porcentaje_confirmados": 0.7,
+        "con_identificador": 43
+      }
+    },
+    "por_pruebas": {
+      "con pruebas": {
+        "con_codigo": 266,
+        "arreglados_despues": 88,
+        "porcentaje": 33.1,
+        "confirmados": 15,
+        "porcentaje_confirmados": 5.6,
+        "con_identificador": 82
+      },
+      "sin pruebas": {
+        "con_codigo": 80,
+        "arreglados_despues": 20,
+        "porcentaje": 25.0,
+        "confirmados": 1,
+        "porcentaje_confirmados": 1.2,
+        "con_identificador": 14
+      }
+    },
+    "por_commits_tras_abrir": {
+      "0": {
+        "con_codigo": 263,
+        "arreglados_despues": 59,
+        "porcentaje": 22.4,
+        "confirmados": 9,
+        "porcentaje_confirmados": 3.4,
+        "con_identificador": 55
+      },
+      "1-2": {
+        "con_codigo": 77,
+        "arreglados_despues": 48,
+        "porcentaje": 62.3,
+        "confirmados": 7,
+        "porcentaje_confirmados": 9.1,
+        "con_identificador": 39
+      },
+      "3+": {
+        "con_codigo": 6,
+        "arreglados_despues": 1,
+        "porcentaje": 16.7,
+        "confirmados": 0,
+        "porcentaje_confirmados": 0.0,
+        "con_identificador": 2
+      }
+    }
+  },
+  "por_repositorio": {
+    "repo 1": {
+      "con_codigo": 21,
+      "arreglados_despues": 11,
+      "porcentaje": 52.4,
+      "confirmados": 0,
+      "porcentaje_confirmados": 0.0,
+      "con_identificador": 0
+    },
+    "repo 2": {
+      "con_codigo": 167,
+      "arreglados_despues": 25,
+      "porcentaje": 15.0,
+      "confirmados": 0,
+      "porcentaje_confirmados": 0.0,
+      "con_identificador": 17
+    },
+    "repo 3": {
+      "con_codigo": 92,
+      "arreglados_despues": 69,
+      "porcentaje": 75.0,
+      "confirmados": 16,
+      "porcentaje_confirmados": 17.4,
+      "con_identificador": 77
+    },
+    "repo 4": {
+      "con_codigo": 47,
+      "arreglados_despues": 0,
+      "porcentaje": 0.0,
+      "confirmados": 0,
+      "porcentaje_confirmados": 0.0,
+      "con_identificador": 2
+    },
+    "repo 5": {
+      "con_codigo": 19,
+      "arreglados_despues": 3,
+      "porcentaje": 15.8,
+      "confirmados": 0,
+      "porcentaje_confirmados": 0.0,
+      "con_identificador": 0
+    }
+  },
+  "lectura_a_mano": {
+    "cuenta_facil_muestra": {
+      "parejas_leidas": 30,
+      "arreglo_del_pr_seguro": 5,
+      "arreglo_del_pr_probable": 2,
+      "nada_que_ver": 20,
+      "sin_decidir": 3
+    },
+    "cuenta_buena": {
+      "arreglos_que_nombran_el_pr": 25,
+      "descartados": 9,
+      "motivos_del_descarte": {
+        "terminaba_trabajo_previsto": 4,
+        "ampliaba_lo_hecho": 3,
+        "cambio_del_servidor": 1,
+        "cita_de_paso": 1
+      },
+      "arreglos_de_un_fallo_del_pr": 16
+    },
+    "quien_encontro_el_fallo": {
+      "revision_de_otro_agente": 11,
+      "hook_antes_del_push": 1,
+      "produccion": 1,
+      "el_pr_no_lo_dice": 3
+    },
+    "por_tamano_en_el_repo_con_numero": {
+      "1-50": {
+        "prs": 22,
+        "arreglados": 1
+      },
+      "51-500": {
+        "prs": 38,
+        "arreglados": 10
+      },
+      ">500": {
+        "prs": 32,
+        "arreglados": 5
+      }
+    }
+  },
+  "truncados_a_100_ficheros": 14
+}
