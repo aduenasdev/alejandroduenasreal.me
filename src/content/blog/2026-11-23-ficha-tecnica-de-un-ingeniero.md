@@ -5,6 +5,8 @@ fecha: 2026-11-23
 actualizada: 2026-12-17
 slug: ficha-tecnica-de-un-ingeniero
 tipo: opinion
+portada: ../../assets/blog/ficha-tecnica-de-un-ingeniero.webp
+portadaAlt: "Ilustración isométrica: sobre una mesa, una hoja técnica hecha solo de bloques, barras y una curva junto a un componente electrónico de tres patas, con hilos de puntos que unen sus bloques con un servidor, una lupa y un archivador."
 etiquetas: [cifras con fuente, métricas, agentes, transparencia]
 cierre: "¿Hace falta en tu equipo llevar agentes a producción sin perder el control?"
 borrador: false

@@ -5,6 +5,8 @@ fecha: 2026-11-24
 actualizada: 2026-12-17
 slug: mismas-barreras-personas-y-agentes
 tipo: guia
+portada: ../../assets/blog/mismas-barreras-personas-y-agentes.webp
+portadaAlt: "Ilustración isométrica: un robot y una persona avanzan por dos carriles paralelos y pasan por los mismos controles, una puerta con un libro abierto, un torniquete, una caja fuerte, una mesa con una lupa y un arco verde, tras el que los dos carriles se juntan."
 etiquetas: [agentes, revisión de código, permisos, especificación, métricas]
 cierre: "¿Quieres contrastarlo con lo que pasa en tu equipo?"
 borrador: false

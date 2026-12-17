@@ -5,6 +5,8 @@ fecha: 2026-12-03
 slug: agentes-de-codigo-en-90-dias
 tipo: guia
 serie: Agentes en producción
+portada: ../../assets/blog/agentes-de-codigo-en-90-dias.webp
+portadaAlt: "Ilustración isométrica: un pedestal con una regla y un gráfico de barras precede a tres terrazas escalonadas, cada una mayor que la anterior; en la primera, unas pocas personas y un robot trabajan tras una valla, y en la última, varios grupos de personas y robots dentro de un recinto amplio."
 etiquetas: [agentes, adopción, equipos, métricas, plan]
 cierre: "¿Estás haciendo algo parecido en tu equipo y quieres contrastarlo?"
 borrador: false
