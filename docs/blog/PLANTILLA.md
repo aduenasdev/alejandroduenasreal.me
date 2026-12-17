@@ -39,14 +39,14 @@ borrador: true                # se publica al pasarlo a false (o quitarlo)
 ## Colores de tipo
 
 El color de cada tipo sale de `colorTipo` en `src/blog.ts` y se ve en la etiqueta y en la trama de las tarjetas sin
-portada.
+portada. La marca de la etiqueta tiene además su forma (`formaTipo`): de noche guía y opinión son del mismo verde.
 
-| Tipo | Color |
-|---|---|
-| Guía | verde (`ia`: `#3fcf8e` de noche, `#0e7e4e` de día) |
-| Opinión | menta (`senal`: `#3fcf8e`) |
-| Análisis | gris (`prod`: `#989a99` de noche, `#a0a0a0` de día) |
-| Caso | tinta (`lid`: `#edefee` de noche, `#030303` de día) |
+| Tipo | Color | Forma |
+|---|---|---|
+| Guía | verde (`ia`: `#3fcf8e` de noche, `#0e7e4e` de día) | cuadrado |
+| Opinión | menta (`senal`: `#3fcf8e`) | círculo |
+| Análisis | gris (`prod`: `#989a99` de noche, `#8a8a8a` de día) | rombo |
+| Caso | tinta (`lid`: `#edefee` de noche, `#030303` de día) | triángulo |
 
 ## Portadas
 

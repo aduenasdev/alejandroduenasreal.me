@@ -1,0 +1,9 @@
+---
+// Marca del tipo de una nota: su color y su forma (cuadrado, círculo, rombo o triángulo), para no depender solo del color.
+import { colorTipo, formaTipo, type Tipo } from '../blog';
+
+interface Props { tipo: Tipo }
+const { tipo } = Astro.props;
+---
+
+<span class={`inline-block shrink-0 ${formaTipo[tipo]}`} style={`background: ${colorTipo[tipo]}`} aria-hidden="true"></span>
