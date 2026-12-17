@@ -36,6 +36,9 @@ jobs:
         run: >-
           python3 scripts/metricas.py --repo "$GITHUB_REPOSITORY" --dias 90 --regla todas --salida src/data/agentes.json
           || echo "::warning::No se pudieron calcular las cifras; se publica la última foto de src/data/agentes.json"
+      # El código que enseñan las notas, probado (y el de la nota, igual que el fichero probado)
+      - name: Pruebas del código de las notas
+        run: python3 scripts/mcp-arnes/probar_hooks.py
       - name: Tipos (astro check)
         run: npx astro check
       - name: Build
