@@ -124,6 +124,22 @@ html.js .respuesta:not(.activa) { display: none; }
 /* Cabecera con fondo propio y filas alternas: la tabla se lee también de día, donde el borde casi no se ve. */
 .articulo-cuerpo th { background: color-mix(in srgb, var(--borde) 45%, var(--fondo-2)); font-weight: 700; border-bottom-color: var(--tinta-3); }
 .articulo-cuerpo tbody tr:nth-child(even) { background: var(--fondo-2); }
+/* Gráficos de las notas: una fila por medida, con nombre, barra y cifra. HTML y CSS, sin JavaScript: el texto se lee a
+   cualquier ancho y los colores siguen al tema. Gris de contexto (--prod) y un solo verde (--ia) en la fila que importa. */
+.articulo-cuerpo .grafico { margin-block: 2em; }
+.grafico figcaption { font-family: var(--font-titular), sans-serif; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--tinta-2); }
+.grafico dl { margin-top: 1em; display: grid; gap: .9em; }
+.grafico dt { font-size: 16px; line-height: 1.35; }
+.grafico .destacada dt { font-weight: 700; }
+.grafico dd { margin-top: .35em; display: flex; align-items: center; gap: .75em; }
+.grafico .pista { flex: 1; min-width: 0; }
+.grafico .barra { display: block; height: 12px; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--prod); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.grafico .destacada .barra { background: var(--ia); }
+.grafico .cifra { flex: none; width: 7.5em; font-family: var(--font-titular), sans-serif; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (forced-colors: active) {
+  .grafico .barra { forced-color-adjust: none; background: CanvasText; }
+  .grafico .destacada .barra { background: Highlight; }
+}
 
 /* ── Impresión: la portada como CV ──────────────────────── */
 @media print {

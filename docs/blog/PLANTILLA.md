@@ -48,6 +48,28 @@ portada. La marca de la etiqueta tiene además su forma (`formaTipo`): de noche 
 | Análisis | gris (`prod`: `#989a99` de noche, `#8a8a8a` de día) | rombo |
 | Caso | tinta (`lid`: `#edefee` de noche, `#030303` de día) | triángulo |
 
+## Gráficos
+
+Un gráfico se escribe en HTML dentro del Markdown, con las clases de `.grafico` de `src/styles/global.css`. Lleva una
+fila por medida, con su nombre, su barra y su cifra. El texto es texto: se lee a cualquier ancho, sin JavaScript y en
+los dos temas.
+
+- Gris para el contexto y verde (`destacada`) solo en la fila que importa. Nada de un color por categoría: la paleta
+  tiene un solo verde y los grises no se distinguen entre sí.
+- El ancho de la barra es la parte del total que dice el pie del gráfico (`figcaption`).
+- Cada cifra del gráfico sale de los datos enlazados de la nota.
+- Sin líneas en blanco dentro del bloque: el Markdown lo cortaría.
+
+```html
+<figure class="grafico">
+<figcaption>Qué se mide y sobre cuántos casos.</figcaption>
+<dl>
+  <div><dt>Una medida de contexto</dt><dd><span class="pista"><span class="barra" style="width: 75%"></span></span><span class="cifra">69 · 75&nbsp;%</span></dd></div>
+  <div class="destacada"><dt>La medida que importa</dt><dd><span class="pista"><span class="barra" style="width: 17.4%"></span></span><span class="cifra">16 · 17&nbsp;%</span></dd></div>
+</dl>
+</figure>
+```
+
 ## Portadas
 
 Todas las portadas llevan las mismas dos tintas, sea cual sea el tipo: menta `#3fcf8e` y gris claro `#edefee` sobre
