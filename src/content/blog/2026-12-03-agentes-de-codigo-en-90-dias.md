@@ -5,7 +5,10 @@ fecha: 2026-12-03
 slug: agentes-de-codigo-en-90-dias
 tipo: guia
 serie: Agentes en producción
+portada: ../../assets/blog/agentes-de-codigo-en-90-dias.webp
+portadaAlt: "Ilustración isométrica: un pedestal con una regla y un gráfico de barras precede a tres terrazas escalonadas, cada una mayor que la anterior; en la primera, unas pocas personas y un robot trabajan tras una valla, y en la última, varios grupos de personas y robots dentro de un recinto amplio."
 etiquetas: [agentes, adopción, equipos, métricas, plan]
+cierre: "¿Estás haciendo algo parecido en tu equipo y quieres contrastarlo?"
 borrador: false
 ---
 
@@ -16,7 +19,7 @@ fases y con un criterio para pasar de una a otra.
 
 Esto es un plan, no un resultado. Parte la uso ya en esta web: reglas escritas, especificación, PR, CI y mi aprobación
 antes de publicar, y lo enseño en [Cómo se hace](/como-se-hace/). El resto es lo que pondría en un equipo, y los
-umbrales son criterio mío: cada equipo debería fijar los suyos antes de empezar.
+criterios para pasar de fase son míos: cada equipo debería fijar los suyos antes de empezar.
 
 ## Por qué hace falta un plan
 
@@ -91,5 +94,3 @@ Parar no es abandonar: se corrige la barrera que falló, se prueba y se retoma l
 
 El fondo es el mismo que en [Las mismas barreras para personas y agentes](/blog/mismas-barreras-personas-y-agentes/):
 un agente entra en el equipo como entraría una persona nueva, con reglas, permisos acotados y alguien que revisa.
-
-Si estás haciendo algo parecido en tu equipo y quieres contrastarlo, [hablemos](/#hablemos).

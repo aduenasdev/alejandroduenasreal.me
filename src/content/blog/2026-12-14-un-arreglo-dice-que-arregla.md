@@ -1,13 +1,15 @@
 ---
 titulo: "Un arreglo tiene que decir qué arregla: 346 PR de agentes, medidos"
-descripcion: "La cuenta fácil de GitHub dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %. Y solo se mide donde hay rastro."
+descripcion: "En el repositorio con número en cada PR (92), la cuenta fácil dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %."
 fecha: 2026-12-14
+actualizada: 2026-12-17
 slug: un-arreglo-dice-que-arregla
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/un-arreglo-dice-que-arregla.webp
 portadaAlt: "Ilustración isométrica: una rejilla de losas grises; cuatro losas verdes están unidas por un arco verde a la única losa que arreglan, que lleva su misma marca, y por hilos grises de puntos a las vecinas que solo comparten ficheros."
 etiquetas: [agentes, calidad, métricas, pull requests, Claude Code]
+cierre: "¿Tu equipo trabaja con agentes y quiere saber cuánto de lo que fusiona vuelve?"
 borrador: false
 ---
 
@@ -42,6 +44,16 @@ El [script](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scrip
 el repositorio de esta web: solo recuentos, sin títulos, sin rutas y sin nombres de repositorio.
 
 ## Lo que salió
+
+<figure class="grafico">
+<figcaption>En el repositorio que lleva número en cada PR: cuántos de sus 92 PR «necesitaron un arreglo», según cómo se cuente.</figcaption>
+<dl>
+  <div><dt>PR de agentes con código</dt><dd><span class="pista"><span class="barra" style="width: 100%"></span></span><span class="cifra">92</span></dd></div>
+  <div><dt>Cuenta fácil: un arreglo tocó sus ficheros</dt><dd><span class="pista"><span class="barra" style="width: 75%"></span></span><span class="cifra">69 · 75&nbsp;%</span></dd></div>
+  <div><dt>Cuenta buena: el arreglo lo nombra</dt><dd><span class="pista"><span class="barra" style="width: 21.7%"></span></span><span class="cifra">20 · 22&nbsp;%</span></dd></div>
+  <div class="destacada"><dt>Cuenta buena, tras leer cada arreglo</dt><dd><span class="pista"><span class="barra" style="width: 17.4%"></span></span><span class="cifra">16 · 17&nbsp;%</span></dd></div>
+</dl>
+</figure>
 
 | Medida | Los cinco repositorios | El que lleva número en cada PR |
 |---|---|---|
@@ -100,7 +112,6 @@ pequeños casi no vuelven.
 - **Siete días.** Un fallo que aparece más tarde no cuenta.
 - **Un arreglo se reconoce por su título o su rama** (`fix`, «arregla», «corrige»…). Uno que no lo diga no cuenta.
 - **La lectura de los arreglos es mía.** Quité 9 de 25 y conté de dónde venía cada fallo según lo que dice su PR.
+- **Las 30 parejas leídas no se pueden repetir exactas.** La muestra no guardó semilla ni la lista de las parejas.
 - **14 PR tocaron más de 100 ficheros** y GitHub solo da los 100 primeros. Afecta solo a la cuenta fácil.
 - **El 17 % es del repositorio con número en cada PR.** En los demás no sé la cifra, y eso es justo lo que cambio.
-
-Si tu equipo trabaja con agentes y quiere saber cuánto de lo que fusiona vuelve, [hablemos](/#hablemos).

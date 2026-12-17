@@ -74,3 +74,32 @@ llevar el script ni el token del beacon, y las vistas previas de `*.pages.dev` M
 #### Scenario: Sin rastro en el repositorio
 - **WHEN** se busca `cloudflareinsights` en `src/` y en `dist/`
 - **THEN** no aparece: el beacon solo lo añade Cloudflare en el dominio propio
+
+### Requirement: Sin CORS abierto
+Las respuestas del sitio MUST NOT llevar `Access-Control-Allow-Origin` y SHALL llevar
+`Cross-Origin-Opener-Policy: same-origin`.
+
+#### Scenario: Se pide la portada
+- **WHEN** se pide `/` en la vista previa de un PR o en producción
+- **THEN** la respuesta no lleva `Access-Control-Allow-Origin` y lleva `Cross-Origin-Opener-Policy: same-origin`
+
+### Requirement: Enlaces externos cada semana
+Un workflow programado SHALL comprobar cada semana los enlaces externos del sitio compilado, sin bloquear ningún PR.
+Si alguno está roto, el run MUST fallar y decir cuál.
+
+#### Scenario: Un enlace externo se rompe
+- **WHEN** una página enlazada deja de existir
+- **THEN** el siguiente run de `enlaces-externos` sale en rojo con ese enlace en el resumen, y los PR siguen pudiendo fusionarse
+
+### Requirement: Página de privacidad
+El sitio SHALL tener `/privacidad/`, enlazada desde el pie de todas las páginas e incluida en el sitemap. SHALL decir
+que no hay cookies ni formularios, qué mide Cloudflare Web Analytics, qué se guarda en el navegador (`tema`), quién
+más recibe la visita y cómo pedir que se borre un correo. Cada afirmación sobre un tercero MUST enlazar su fuente.
+
+#### Scenario: Desde cualquier página
+- **WHEN** se abre cualquier página del sitio
+- **THEN** el pie enlaza a `/privacidad/`, y en `/privacidad/` ese enlace lleva `aria-current="page"`
+
+#### Scenario: Sitemap
+- **WHEN** se lee `/sitemap.xml`
+- **THEN** incluye `/privacidad/` con la fecha de revisión de la página como `lastmod`

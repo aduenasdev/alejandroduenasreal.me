@@ -1,7 +1,10 @@
 <!doctype html>
 <!--
   Plantilla de public/og.png (1200×630). Se genera con código, no con IA de imágenes:
-  chrome --headless=new --hide-scrollbars --window-size=1200,630 --screenshot=public/og.png scripts/og.html
+    chrome --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=8000 --screenshot=og-bruto.png scripts/og.html
+    node scripts/og-comprimir.mjs og-bruto.png public/og.png
+  (sin --virtual-time-budget, Chrome hace la captura antes de que carguen las fuentes). Pensada para leerse también en
+  miniatura, a unos 500 px de ancho: nada por debajo de 20 px ni cortado por los bordes.
   Usa Google Fonts solo aquí (es una herramienta local, no se publica).
 -->
 <html lang="es">
@@ -12,26 +15,22 @@
 <style>
   * { margin: 0; box-sizing: border-box; }
   html, body { width: 1200px; height: 630px; overflow: hidden; background: #1b1d1c; color: #edefee; font-family: 'Sora', sans-serif; }
-  .lienzo { position: relative; width: 1200px; height: 630px; padding: 54px 64px; }
-  .marca { display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: 21px; letter-spacing: .06em; }
-  .marca svg { width: 40px; height: 40px; }
-  .pildora { display: inline-flex; align-items: center; gap: 10px; margin-top: 40px; border: 1.5px solid #343736; border-radius: 999px; padding: 9px 18px; font-size: 17px; font-weight: 600; color: #bcbdbc; }
-  .punto { width: 10px; height: 10px; border-radius: 50%; background: #3fcf8e; }
-  h1 { margin-top: 22px; font-size: 46px; font-weight: 600; line-height: 1.12; letter-spacing: -.015em; }
+  .lienzo { position: relative; width: 1200px; height: 630px; padding: 56px 64px; }
+  .marca { display: flex; align-items: center; gap: 14px; font-weight: 600; font-size: 24px; letter-spacing: .04em; }
+  .marca svg { width: 44px; height: 44px; }
+  .pildora { display: inline-flex; align-items: center; gap: 12px; margin-top: 36px; border: 2px solid #343736; border-radius: 999px; padding: 10px 22px; font-size: 21px; font-weight: 600; color: #bcbdbc; }
+  .punto { width: 12px; height: 12px; border-radius: 50%; background: #3fcf8e; }
+  h1 { margin-top: 24px; width: 750px; font-size: 50px; font-weight: 600; line-height: 1.12; letter-spacing: -.015em; }
   h1 em { font-style: normal; color: #3fcf8e; }
-  .foto { position: absolute; right: 64px; top: 54px; width: 300px; height: 330px; border-radius: 24px;
+  .foto { position: absolute; right: 64px; top: 56px; width: 296px; height: 356px; border-radius: 28px;
     background: radial-gradient(120% 90% at 50% 15%, #d6f9e6 0%, #a9f1ca 55%, #8ee5b6 100%); }
-  .ventana { position: absolute; left: 50%; top: 22px; width: 228px; height: 228px; transform: translateX(-50%); border-radius: 50%;
-    background: #effcf5; box-shadow: 0 0 0 5px #b9ecd0, 0 0 0 9px #6fcf9c; overflow: hidden; }
-  .pie { position: absolute; left: 20px; right: 20px; bottom: 18px; display: flex; justify-content: space-between; align-items: center;
-    background: #1b1d1c; border-radius: 999px; padding: 10px 16px; font-size: 13px; font-weight: 600; }
-  .pie b { color: #3fcf8e; display: flex; align-items: center; gap: 7px; font-weight: 600; }
-  .cinta { position: absolute; left: -40px; width: 1300px; white-space: nowrap; font-size: 24px; font-weight: 600; padding: 13px 0; }
-  .uno { top: 478px; background: #edefee; color: #1b1d1c; transform: rotate(-2.6deg); }
-  .dos { top: 520px; background: #3fcf8e; color: #1b1d1c; transform: rotate(1.8deg); }
-  .cinta span { margin: 0 14px; }
-  .uno i { color: #3fcf8e; font-style: normal; }
-  .dos i { font-style: normal; }
+  .ventana { position: absolute; left: 50%; top: 40px; width: 248px; height: 248px; transform: translateX(-50%); border-radius: 50%;
+    background: #effcf5; box-shadow: 0 0 0 6px #b9ecd0, 0 0 0 11px #6fcf9c; overflow: hidden; }
+  .base { position: absolute; left: 64px; right: 64px; bottom: 52px; display: flex; justify-content: space-between; align-items: center; }
+  .temas { display: flex; gap: 12px; }
+  .temas span { border-radius: 999px; padding: 10px 20px; font-size: 21px; font-weight: 600; background: #edefee; color: #1b1d1c; }
+  .temas span:first-child { background: #3fcf8e; }
+  .dominio { font-size: 22px; font-weight: 600; color: #bcbdbc; }
 </style>
 </head>
 <body>
@@ -50,14 +49,13 @@
       <circle cx="13" cy="34" r="3.2" stroke="#3fcf8e"/>
     </g>
   </g></svg>
-    Alejandro Dueñas
+    Alejandro Dueñas Real
   </div>
   <div class="pildora"><span class="punto"></span>Abierto a conversaciones · LLMOps y plataforma</div>
-  <h1>Hola, soy <em>Alejandro.</em><br>Diseño cómo se trabaja<br>con agentes de IA y llevo lo<br>que se construye a producción.</h1>
-
+  <h1>Hola, soy <em>Alejandro.</em><br>Diseño cómo se trabaja con agentes de IA y llevo lo que se construye a producción.</h1>
   <div class="foto">
     <div class="ventana">
-      <svg viewBox="0 0 200 200" width="228" height="228">
+      <svg viewBox="0 0 200 200" width="248" height="248">
         <defs>
           <pattern id="am" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(15)"><circle cx="3.5" cy="3.5" r="2.6" fill="#3fcf8e"/></pattern>
           <pattern id="az" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="2.5" cy="2.5" r="2.15" fill="#0e7e4e"/></pattern>
@@ -69,11 +67,11 @@
         </g>
       </svg>
     </div>
-    <div class="pie"><span>Remoto o híbrido</span><b><span class="punto"></span>Abierto</b></div>
   </div>
-
-  <div class="cinta uno"><span>Agentes en producción</span><i>◆</i><span>LLMOps</span><i>◆</i><span>Evaluación</span><i>◆</i><span>Observabilidad</span><i>◆</i><span>Guardrails</span><i>◆</i><span>Coste por petición</span><i>◆</i><span>MCP</span></div>
-  <div class="cinta dos"><span>AWS Bedrock</span><i>◆</i><span>Azure OpenAI</span><i>◆</i><span>Vertex AI</span><i>◆</i><span>LiteLLM</span><i>◆</i><span>Langfuse</span><i>◆</i><span>Docker</span><i>◆</i><span>CI/CD</span></div>
+  <div class="base">
+    <div class="temas"><span>Agentes en producción</span><span>LLMOps</span><span>Evaluación</span><span>MCP</span></div>
+    <div class="dominio">alejandroduenasreal.me</div>
+  </div>
 </div>
 </body>
 </html>

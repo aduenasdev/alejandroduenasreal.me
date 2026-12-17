@@ -79,3 +79,54 @@ La página SHALL incluir una sección «Medido» con las cifras de los PR fusion
 #### Scenario: Móvil
 - **WHEN** se ve la sección a 390 px
 - **THEN** las cifras van en una columna y no hay desbordamiento horizontal
+
+### Requirement: Mediana hasta fusionar legible
+La mediana hasta fusionar de «Medido» SHALL enseñarse en horas y, si baja de una hora, en minutos aproximados, porque
+`metricas.py` la redondea a décimas de hora.
+
+#### Scenario: Mediana por debajo de una hora
+- **WHEN** `metricas.py` da 0,3 horas de mediana hasta fusionar
+- **THEN** la sección enseña «≈ 18 min» y no «0,3 h»
+
+#### Scenario: Mediana de una hora o más
+- **WHEN** `metricas.py` da 2,5 horas de mediana hasta fusionar
+- **THEN** la sección enseña «2,5 h»
+
+### Requirement: La revisión, contada como es
+La página MUST NOT decir que los PR se revisan o fusionan en la misma sesión en que se abren: SHALL decir que se
+fusionan en otra sesión, tras mirar la vista previa y el diff.
+
+#### Scenario: Texto de «Medido»
+- **WHEN** se lee el párrafo bajo las cifras de «Medido»
+- **THEN** no aparece «en cuanto el agente los abre» y sí que los fusiono en otra sesión
+
+### Requirement: Datos estructurados de la página
+«Cómo se hace» SHALL llevar JSON-LD `WebPage` con nombre, descripción, URL, idioma `es-ES` y autor.
+
+#### Scenario: Validar el JSON-LD
+- **WHEN** se lee el JSON-LD de `/como-se-hace/`
+- **THEN** es JSON válido de tipo `WebPage` con `author` de tipo `Person`
+
+### Requirement: El workflow avisa de que se desplaza
+El bloque con `ci-cd.yml` SHALL decir en su cabecera cuántas líneas tiene y mostrar una sombra en el borde por donde
+queda contenido, sin JavaScript.
+
+#### Scenario: Bloque al principio
+- **WHEN** se abre `/como-se-hace/` y el bloque está sin desplazar
+- **THEN** su cabecera dice «· N líneas» y el borde inferior lleva sombra
+
+### Requirement: Llamada a mitad de página
+«Cómo se hace» SHALL ofrecer, después de «Medido», un enlace a «Hablemos» con una frase sobre el circuito. MUST NOT
+prometer un plazo de respuesta.
+
+#### Scenario: Leer hasta «Medido»
+- **WHEN** se llega al final de «Medido»
+- **THEN** el bloque siguiente enlaza a `/#hablemos` y no dice ningún plazo en horas o días
+
+### Requirement: Glosario
+«Cómo se hace» SHALL tener un glosario, enlazado desde su introducción, con al menos agente de código, OpenSpec, PR,
+fusionar, CI, vista previa, vuelta atrás y DORA. Lo que diga de un tercero MUST coincidir con su fuente enlazada.
+
+#### Scenario: Desde la introducción
+- **WHEN** se pulsa «glosario» en la introducción
+- **THEN** la página baja a la sección «Glosario», con los ocho términos

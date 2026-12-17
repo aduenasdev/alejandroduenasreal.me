@@ -1,6 +1,7 @@
 ---
 // «Cómo se hace»: el circuito real de la web, con datos del último despliegue inyectados en el build.
 import Base from '../layouts/Base.astro';
+import { perfil } from '../data/perfil';
 import Encabezado from '../components/Encabezado.astro';
 import Circuito from '../components/Circuito.astro';
 import { atribucion } from '../data/perfil';
@@ -9,6 +10,19 @@ import flujo from '../../.github/workflows/ci-cd.yml?raw';
 import medido from '../data/agentes.json';
 
 const repo = 'https://github.com/aduenasdev/alejandroduenasreal.me';
+const titulo = 'Cómo se hace esta web';
+const descripcion =
+  'El circuito real de esta web: especificación con OpenSpec, agentes de IA, comprobaciones en CI, vista previa por PR, despliegue automático y vuelta atrás.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: titulo,
+  description: descripcion,
+  url: new URL('/como-se-hace/', perfil.sitio).href,
+  inLanguage: 'es-ES',
+  author: { '@type': 'Person', name: perfil.nombre, url: perfil.sitio },
+};
+const lineasFlujo = flujo.trimEnd().split('\n').length;
 const commit = import.meta.env.PUBLIC_COMMIT;
 const ejecucion = import.meta.env.PUBLIC_RUN_URL;
 const fechaBuild = new Intl.DateTimeFormat('es-ES', {
@@ -51,11 +65,14 @@ const fechaCorta = (iso: string) =>
   new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const numero = (valor: number | null | undefined, unidad = '') =>
   valor === null || valor === undefined ? '—' : `${String(valor).replace('.', ',')}${unidad}`;
+// La mediana llega en décimas de hora: por debajo de una hora se lee mejor en minutos aproximados.
+const duracion = (horas: number | null | undefined) =>
+  horas === null || horas === undefined ? '—' : horas < 1 ? `≈ ${Math.round(horas * 60)} min` : numero(horas, ' h');
 const m = medido.agentes;
 const cifras = [
   { valor: numero(m.fusionados), que: 'PR fusionados', detalle: 'todos preparados por un agente y fusionados por mí' },
   { valor: numero(m.porcentaje_con_especificacion, ' %'), que: 'con especificación de OpenSpec', detalle: 'propuesta, specs y tareas en el mismo PR' },
-  { valor: numero(m.horas_hasta_fusionar_mediana, ' h'), que: 'hasta fusionar (mediana)', detalle: 'desde que se abre el PR hasta mi merge' },
+  { valor: duracion(m.horas_hasta_fusionar_mediana), que: 'hasta fusionar (mediana)', detalle: 'desde que se abre el PR hasta mi merge' },
   { valor: numero(m.commits_tras_abrir_mediana), que: 'commits de corrección por PR (mediana)', detalle: 'subidos después de abrir el PR' },
   { valor: numero(m.revertidos), que: 'PR revertidos después', detalle: 'lo más parecido a la tasa de fallos de DORA' },
   { valor: numero(m.cerrados_sin_fusionar), que: 'PR cerrados sin fusionar', detalle: 'trabajo que no llegó a entrar' },
@@ -67,12 +84,36 @@ const nota = [
   { paso: 'Redacción y verificación', hace: 'Cada cifra con su fuente y cada comando probado.', sale: 'la nota terminada' },
   { paso: 'Publicación', hace: 'Merge en otra sesión, cuando la nota está lista.', sale: 'la nota publicada' },
 ];
+// Glosario: las palabras que más salen en la página, para quien no programa. DORA, con lo que dice dora.dev.
+const glosario: { termino: string; definicion: string; enlace?: { texto: string; href: string } }[] = [
+  { termino: 'Agente de código', definicion: 'Un modelo de IA que lee el repositorio, ejecuta órdenes y escribe código, con los permisos que se le dan. Aquí, Claude Code.' },
+  {
+    termino: 'OpenSpec',
+    definicion: 'Una herramienta de código abierto para escribir qué debe hacer un cambio antes de programarlo: la propuesta, los requisitos con sus escenarios y las tareas.',
+    enlace: { texto: 'OpenSpec en GitHub ↗', href: 'https://github.com/Fission-AI/OpenSpec' },
+  },
+  { termino: 'PR (pull request)', definicion: 'La petición de unir una rama con cambios a la rama principal. En GitHub se ve qué cambia, se comenta y pasan las comprobaciones.' },
+  { termino: 'Fusionar (merge)', definicion: 'Aceptar un PR: sus cambios pasan a la rama principal. En esta web, fusionar es publicar.' },
+  {
+    termino: 'CI (integración continua)',
+    definicion: 'Las comprobaciones automáticas que corren en cada PR. Si una falla, el PR no se puede fusionar.',
+    enlace: { texto: 'Cuáles son, arriba', href: '#h-comprobaciones' },
+  },
+  { termino: 'Vista previa', definicion: 'La web con los cambios de un PR, publicada en su propia dirección para mirarla antes de fusionar.' },
+  {
+    termino: 'Vuelta atrás',
+    definicion: 'Volver a publicar la versión anterior si la nueva falla.',
+    enlace: { texto: 'Cómo funciona aquí, arriba', href: '#h-atras' },
+  },
+  {
+    termino: 'DORA',
+    definicion: 'Un programa de investigación dirigido por Google Cloud que estudia qué mejora la entrega y la operación de software. Mide la entrega con cinco métricas; una es la tasa de fallos de los cambios: la proporción de despliegues que hay que arreglar o deshacer enseguida.',
+    enlace: { texto: 'Las métricas, en dora.dev ↗', href: 'https://dora.dev/guides/dora-metrics/' },
+  },
+];
 ---
 
-<Base
-  titulo="Cómo se hace esta web"
-  descripcion="El circuito real de esta web: especificación con OpenSpec, agentes de IA, comprobaciones en CI, vista previa por PR, despliegue automático y vuelta atrás."
->
+<Base titulo={titulo} descripcion={descripcion} jsonLd={jsonLd}>
   <!-- 1. Cabecera y datos del último despliegue -->
   <section class="contenedor pt-10" aria-labelledby="h-como">
     <p class="etiqueta">Transparencia</p>
@@ -80,7 +121,8 @@ const nota = [
     <p class="mt-6 max-w-[62ch] text-[18px] text-tinta-2">
       Esta web la escribo y la programo con agentes de IA. Pero el circuito es el mismo que montaría en un equipo: nada
       llega a producción sin especificación, comprobaciones automáticas y mi aprobación. Aquí lo enseño con la propia web
-      como ejemplo.
+      como ejemplo. Si alguna palabra no te suena, está en el{' '}
+      <a href="#h-glosario" class="underline decoration-senal underline-offset-4 dia:decoration-enlace">glosario</a>, al final.
     </p>
 
     <dl class="despliegue mt-10 grid gap-px overflow-hidden rounded-[18px] border border-borde bg-borde sm:grid-cols-2 lg:grid-cols-4">
@@ -106,7 +148,7 @@ const nota = [
         {ejecucion ? (
           <dd class="mt-2.5">
             <a href={`${repo}/actions/workflows/ci-cd.yml`}>
-              <img src={`${repo}/actions/workflows/ci-cd.yml/badge.svg`} alt="Estado del workflow ci-cd en GitHub Actions" height="20" class="h-5 w-auto" />
+              <img src={`${repo}/actions/workflows/ci-cd.yml/badge.svg`} alt="Estado del workflow ci-cd en GitHub Actions" width="104" height="20" class="h-5 w-auto" />
             </a>
           </dd>
         ) : (
@@ -209,11 +251,23 @@ const nota = [
       <a href={`${repo}/blob/main/scripts/metricas.py`} class="underline decoration-senal underline-offset-4 dia:decoration-enlace">scripts/metricas.py</a>,
       y cualquiera puede contrastarlas con{' '}
       <a href={`${repo}/pulls?q=is%3Apr+is%3Amerged`} class="underline decoration-senal underline-offset-4 dia:decoration-enlace">los PR fusionados</a>.
-      La mediana hasta fusionar es baja porque casi todos los PR son cambios pequeños, y los reviso en la vista previa y en
-      el diff en cuanto el agente los abre. No es una revisión de horas ni la presento como tal: lo que impide fusionar algo
-      roto son las comprobaciones de la CI, no el tiempo que tarde yo.
+      La mediana hasta fusionar es baja porque casi todos los PR son cambios pequeños. Desde el 22 de noviembre de 2026
+      los fusiono en otra sesión, nunca en la que se abrió el PR, después de mirar la vista previa y el diff. Aun así, no
+      es una revisión de horas ni la presento como tal: lo que impide fusionar algo roto son las comprobaciones de la CI,
+      no el tiempo que tarde yo.
     </p>
   </section>
+
+  <!-- 4c. A mitad de página, para quien ya ha visto bastante: sin promesas de plazo -->
+  <aside class="contenedor pt-16" aria-label="Hablemos">
+    <div class="flex flex-col gap-5 rounded-[18px] border border-borde bg-fondo-2 p-6 md:flex-row md:items-center md:justify-between md:px-8">
+      <div>
+        <p class="font-display text-[20px] font-semibold leading-snug">¿Quieres este circuito para los agentes de tu equipo?</p>
+        <p class="mt-1.5 text-[15.5px] text-tinta-2">Una conversación de 30 minutos sobre tu equipo y lo que necesita.</p>
+      </div>
+      <a href="/#hablemos" class="pildora pildora-llena shrink-0 self-start md:self-center">Hablemos →</a>
+    </div>
+  </aside>
 
   <!-- 5. El despliegue, de verdad -->
   <section class="contenedor pt-24" aria-labelledby="h-despliegue">
@@ -225,10 +279,10 @@ const nota = [
     />
     <figure class="mt-12">
       <figcaption class="flex items-center justify-between gap-4 rounded-t-[18px] border border-b-0 border-borde bg-fondo-2 px-5 py-3 font-display text-[14px] font-semibold text-tinta-2">
-        <span>.github/workflows/ci-cd.yml</span>
+        <span>.github/workflows/ci-cd.yml <span class="font-normal">· {lineasFlujo} líneas</span></span>
         <a href={`${repo}/blob/main/.github/workflows/ci-cd.yml`} class="underline underline-offset-4">Ver en GitHub ↗</a>
       </figcaption>
-      <pre class="max-h-[520px] overflow-auto rounded-b-[18px] border border-borde bg-tarjeta p-5 text-[13.5px] leading-relaxed" tabindex="0" aria-label="Contenido de ci-cd.yml"><code>{flujo}</code></pre>
+      <pre class="desplazable-y max-h-[520px] overflow-auto rounded-b-[18px] border border-borde p-5 text-[13.5px] leading-relaxed" tabindex="0" aria-label="Contenido de ci-cd.yml"><code>{flujo}</code></pre>
     </figure>
     <ul class="mt-6 grid gap-4 md:grid-cols-3">
       <li class="tarjeta p-5"><p class="font-display font-semibold">Se compila una vez y se despliega ese mismo artefacto.</p><p class="mt-1.5 text-[15px] text-tinta-2">Lo que se probó es lo que se publica.</p></li>
@@ -305,10 +359,38 @@ const nota = [
     </div>
   </section>
 
+  <!-- 8b. Glosario -->
+  <section class="contenedor pt-24" aria-labelledby="h-glosario">
+    <Encabezado
+      id="h-glosario"
+      etiqueta="Glosario"
+      lineas={['Ocho palabras,', 'sin jerga.']}
+      texto="Las que más salen en esta página, para quien no programa."
+    />
+    <dl class="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
+      {
+        glosario.map((g) => (
+          <div class="border-t border-borde pt-5">
+            <dt class="font-display text-[17px] font-semibold">{g.termino}</dt>
+            <dd class="mt-2 text-[15.5px] text-tinta-2">
+              {g.definicion}
+              {g.enlace && (
+                <>
+                  {' '}
+                  <a href={g.enlace.href} class="whitespace-nowrap font-semibold text-tinta underline decoration-senal underline-offset-4 dia:decoration-enlace" set:text={g.enlace.texto} />
+                </>
+              )}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
   <!-- 9. Por qué lo cuento -->
   <section class="contenedor pt-24" aria-labelledby="h-porque">
     <div class="tarjeta relative overflow-hidden px-6 py-12 md:px-14 md:py-14">
-      <div class="trama pointer-events-none absolute -right-24 -top-24 size-[280px] rounded-full" aria-hidden="true"></div>
+      <div class="trama pointer-events-none absolute -right-16 -top-20 size-[160px] rounded-full md:-right-24 md:-top-24 md:size-[280px]" aria-hidden="true"></div>
       <div class="relative">
         <p class="etiqueta">Por qué lo cuento</p>
         <h2 id="h-porque" class="titulo-seccion max-w-[22ch]">La prueba más pequeña que puedo enseñar entera.</h2>
@@ -320,7 +402,7 @@ const nota = [
       </div>
     </div>
     <p class="creditos mt-6 max-w-[70ch] text-[14px] text-tinta-3">
-      Composición basada en <a href={atribucion.url} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="noopener" set:text={atribucion.obra} />, de {atribucion.autor} (Figma Community), con licencia
+      Composición basada en <a href={atribucion.url} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="noopener" set:text={atribucion.obra} />, de {atribucion.autor} (Figma Community), con licencia{' '}
       <a href={atribucion.licenciaUrl} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="license noopener" set:text={atribucion.licencia} />. {atribucion.cambios}
     </p>
   </section>

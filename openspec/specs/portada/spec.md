@@ -96,12 +96,13 @@ Imprimir la portada SHALL dar un CV en blanco y negro, sin decoración, en 3 pá
 - **THEN** salen 3 páginas como mucho, con el contacto bajo el titular y sin foto, cintas, preguntas ni botones
 
 ### Requirement: Contenido publicable
-La portada MUST NOT nombrar al empleador actual, sus productos, sus webs o sus clientes, ni inventar puestos ni
-poner una ciudad. De los clientes, solo FTChart.
+La portada MUST NOT nombrar los productos, las webs ni los clientes del empleador actual, ni inventar puestos ni poner
+una ciudad. El nombre del empleador sí se dice, como pide `identidad`. Solo FTChart, Vaquify y el proyecto propio
+soberquant pueden nombrarse y enlazarse.
 
 #### Scenario: Revisión del contenido
 - **WHEN** Alejandro revisa la vista previa de un PR
-- **THEN** la portada no nombra al empleador actual ni a clientes distintos de FTChart, y el puesto actual es el del CV
+- **THEN** la portada no nombra productos, webs ni clientes del empleador actual, no enlaza más proyectos que FTChart, Vaquify y soberquant, y el puesto actual es el del CV
 
 ### Requirement: Atribución
 El pie de todas las páginas SHALL llevar la atribución del diseño con su enlace.
@@ -117,3 +118,42 @@ La portada SHALL llevar JSON-LD `Person` con nombre, `jobTitle`, URL, imagen, pa
 #### Scenario: Validar el JSON-LD
 - **WHEN** se lee el `<script type="application/ld+json">` de la portada
 - **THEN** es JSON válido de tipo `Person` y `address` solo tiene `addressCountry: "ES"`
+
+### Requirement: Capítulos atenuados legibles
+En escritorio, los capítulos de la trayectoria que no están en el centro MAY atenuarse, pero su texto MUST seguir
+cumpliendo WCAG AA en los dos temas.
+
+#### Scenario: Capítulo lejos del centro
+- **WHEN** se ve la trayectoria a 1440 px con JavaScript, en noche o en día
+- **THEN** los capítulos que no están en el centro tienen opacidad 0,8 o más, y el texto de su cuerpo llega al menos a 4,5:1
+
+### Requirement: Página actual en los dos menús
+El menú de escritorio y el compacto (móvil y tableta) SHALL marcar la página actual con `aria-current="page"`.
+
+#### Scenario: En «Cómo se hace» a 390 px
+- **WHEN** se abre `/como-se-hace/` a 390 px
+- **THEN** el enlace «Cómo se hace» del menú compacto lleva `aria-current="page"`
+
+### Requirement: Trama sin tapar el texto
+Los círculos de trama decorativos de «Hablemos» (portada) y de «Por qué lo cuento» («Cómo se hace») MUST NOT tocar
+el texto de su bloque en ningún ancho.
+
+#### Scenario: Móvil y tableta
+- **WHEN** se abre `/` o `/como-se-hace/` a 390, 768, 1024, 1280 o 1440 px
+- **THEN** el círculo de trama queda fuera de las líneas de la etiqueta, el titular y el texto de su bloque
+
+### Requirement: Empleador y certificados en los datos estructurados
+El JSON-LD `Person` de la portada SHALL llevar `worksFor` con el nombre del empleador actual, sin URL, y
+`hasCredential` con cada certificado de «Formación», con su emisor y su URL de verificación.
+
+#### Scenario: Validar el JSON-LD de la portada
+- **WHEN** se lee el JSON-LD de `/`
+- **THEN** `worksFor.name` es «Pangeanic», `worksFor` no tiene `url` y `hasCredential` tiene cinco elementos con `url`
+
+### Requirement: Menú compacto en una línea
+En móvil y tableta, el menú compacto SHALL ocupar una sola línea. Si no cabe, se desplaza en horizontal, y el enlace
+que recibe el foco con el teclado MUST verse entero.
+
+#### Scenario: Móvil con teclado
+- **WHEN** se abre `/blog/` a 390 px y se recorre el menú con Tab
+- **THEN** el menú mide una línea de alto y cada enlace con foco queda entero dentro del menú

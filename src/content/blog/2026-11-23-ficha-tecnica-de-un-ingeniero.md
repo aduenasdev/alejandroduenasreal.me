@@ -2,9 +2,13 @@
 titulo: La ficha técnica de un ingeniero
 descripcion: Por qué mi web funciona como una hoja de datos. Cada cifra dice de dónde sale y si está medida o declarada; lo que no se puede comprobar no aparece.
 fecha: 2026-11-23
+actualizada: 2026-12-17
 slug: ficha-tecnica-de-un-ingeniero
 tipo: opinion
+portada: ../../assets/blog/ficha-tecnica-de-un-ingeniero.webp
+portadaAlt: "Ilustración isométrica: sobre una mesa, una hoja técnica hecha solo de bloques, barras y una curva junto a un componente electrónico de tres patas, con hilos de puntos que unen sus bloques con un servidor, una lupa y un archivador."
 etiquetas: [cifras con fuente, métricas, agentes, transparencia]
+cierre: "¿Hace falta en tu equipo llevar agentes a producción sin perder el control?"
 borrador: false
 ---
 
@@ -27,8 +31,8 @@ No todas las cifras se pueden comprobar igual, así que las separo en dos tipos.
 |---|---|---|
 | Más de 45 millones de viajeros al año en la plataforma de billetes que lideré | Declarada | CV de LinkedIn, experiencia en SITRANS |
 | 6 equipos y más de 15 personas coordinadas | Declarada | CV de LinkedIn, experiencia en SITRANS |
-| 16 PR fusionados en los últimos 90 días, todos con especificación de OpenSpec | Medida | [PR fusionados en GitHub](https://github.com/aduenasdev/alejandroduenasreal.me/pulls?q=is%3Apr+is%3Amerged) |
-| 0,7 horas de mediana desde que se abre un PR hasta que lo fusiono | Medida | [El script de métricas](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/metricas.py) |
+| 20 PR fusionados en 90 días a 22-11-2026, todos con especificación de OpenSpec | Medida | [PR fusionados en GitHub](https://github.com/aduenasdev/alejandroduenasreal.me/pulls?q=is%3Apr+is%3Amerged) |
+| 0,1 horas (unos 6 minutos) de mediana desde que se abre un PR hasta que lo fusiono, a 22-11-2026 | Medida | [El script de métricas](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/metricas.py) |
 | 0 PR revertidos después | Medida | [Sección «Medido» de «Cómo se hace»](/como-se-hace/) |
 
 Las tres medidas son del 22 de noviembre de 2026. En [Cómo se hace](/como-se-hace/) están siempre las del último despliegue.
@@ -79,6 +83,6 @@ se produce. En un equipo, la respuesta no es pedir fe, sino lo mismo que pido a 
 - cada cifra con su fuente;
 - las métricas, calculadas por una máquina que no tiene interés en que salgan bonitas.
 
-Es la regla que aplico a cualquier sistema de IA que construyo: **si no hay fuente, no hay respuesta.** Esta web es la
-prueba más pequeña que puedo enseñar entera. Si en tu equipo hace falta llevar agentes a producción sin perder el
-control, [hablemos](/#hablemos).
+Es la regla que aplico a cualquier sistema de IA que construyo:
+**[si no hay fuente, no hay respuesta](/blog/hola-soy-alejandro/).** Esta web es la prueba más pequeña que puedo
+enseñar entera.

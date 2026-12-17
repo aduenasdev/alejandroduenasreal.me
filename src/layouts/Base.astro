@@ -16,6 +16,8 @@ interface Props {
   tipoOg?: 'website' | 'article';
   /** RSS que se anuncia en <head>. */
   rss?: { titulo: string; href: string };
+  /** Imagen para compartir propia (URL absoluta); sin ella, la de la web. */
+  imagen?: { url: string; ancho: number; alto: number; alt: string };
 }
 
 const {
@@ -25,11 +27,12 @@ const {
   jsonLd,
   tipoOg = 'website',
   rss,
+  imagen,
 } = Astro.props;
 
 const tituloCompleto = titulo ? `${titulo} · ${perfil.nombre}` : `${perfil.nombre} · ${perfil.rol}`;
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
-const imagenOg = urlOg(Astro.site!);
+const og = imagen ?? { url: urlOg(Astro.site!), ancho: 1200, alto: 630, alt: `${perfil.nombre} · ${perfil.rol}` };
 const esInicio = Astro.url.pathname === '/';
 
 const menu: { texto: string; href: string }[] = [
@@ -77,14 +80,14 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />
-    <meta property="og:image" content={imagenOg} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${perfil.nombre} · ${perfil.rol}`} />
+    <meta property="og:image" content={og.url} />
+    <meta property="og:image:width" content={String(og.ancho)} />
+    <meta property="og:image:height" content={String(og.alto)} />
+    <meta property="og:image:alt" content={og.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={tituloCompleto} />
     <meta name="twitter:description" content={descripcion} />
-    <meta name="twitter:image" content={imagenOg} />
+    <meta name="twitter:image" content={og.url} />
 
     <Font cssVariable="--font-titular" preload={[{ weight: 600, style: 'normal' }]} />
     <Font cssVariable="--font-texto" preload={[{ weight: 400, style: 'normal' }]} />
@@ -132,8 +135,20 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
       </div>
       <!-- Móvil y tableta: el mismo menú en una fila compacta bajo la marca -->
       <nav aria-label="Principal (compacto)" class="menu-compacto w-full lg:hidden">
-        <ul class="flex flex-wrap gap-x-5 gap-y-1.5 font-display text-[14px] font-semibold">
-          {menu.map((m) => <li><a href={m.href} class="text-tinta-2 no-underline hover:text-tinta">{m.texto}</a></li>)}
+        <ul class="desplazable-x -mx-1 flex scroll-px-8 gap-x-5 overflow-x-auto whitespace-nowrap px-1 py-1.5 font-display text-[14px] font-semibold">
+          {
+            menu.map((m) => (
+              <li>
+                <a
+                  href={m.href}
+                  class="text-tinta-2 no-underline hover:text-tinta"
+                  aria-current={m.href === '/' && esInicio ? 'page' : Astro.url.pathname === m.href ? 'page' : undefined}
+                >
+                  {m.texto}
+                </a>
+              </li>
+            ))
+          }
         </ul>
       </nav>
     </header>
@@ -144,7 +159,10 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
 
     <footer class="pie contenedor mt-28 text-[14.5px] text-tinta-2">
       <div class="flex border-t border-borde py-10 flex-col gap-3 md:flex-row md:items-start md:justify-between md:gap-10">
-        <p class="font-display font-semibold text-tinta">© 2026 {perfil.nombre}</p>
+        <div class="flex flex-col gap-2">
+          <p class="font-display font-semibold text-tinta">© 2026 {perfil.nombre}</p>
+          <p><a href="/privacidad/" class="underline decoration-senal underline-offset-4 dia:decoration-enlace" aria-current={Astro.url.pathname === '/privacidad/' ? 'page' : undefined}>Privacidad</a></p>
+        </div>
         <div class="flex max-w-[64ch] flex-col gap-2 md:text-right">
           <p>
             Hecho con Astro y Tailwind. Textos y código escritos con agentes de IA, revisados y aprobados por mí ·{' '}
@@ -170,6 +188,11 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
           localStorage.setItem('tema', dia ? 'dia' : 'noche');
         } catch {}
         pinta();
+      });
+
+      // Menú compacto: el enlace que recibe el foco con el teclado se ve entero, aunque esté en la parte desplazada
+      document.querySelector('.menu-compacto ul')?.addEventListener('focusin', (e) => {
+        (e.target as HTMLElement).scrollIntoView({ block: 'nearest', inline: 'nearest' });
       });
     </script>
   </body>

@@ -2,12 +2,14 @@
 titulo: "La calidad no la pone el bucle: 812 comprobaciones de un agente, medidas"
 descripcion: "Un agente para cuando deja de pedir herramientas, no cuando el trabajo está bien. Medí qué comprueba el arnés que le pongo alrededor y por dónde se escapa."
 fecha: 2026-12-07
+actualizada: 2026-12-17
 slug: la-calidad-no-la-pone-el-bucle
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/la-calidad-no-la-pone-el-bucle.webp
 portadaAlt: "Ilustración isométrica: una figura camina en un bucle en el centro, rodeada por tres murallas con una puerta cada una, y una hoja de trabajo sale por las tres puertas."
 etiquetas: [agentes, calidad, tests, hooks, Claude Code]
+cierre: "¿Tu equipo trabaja con agentes y quiere saber qué comprueba de verdad su arnés?"
 borrador: false
 ---
 
@@ -16,14 +18,15 @@ de pedir. Ese final dice que **el agente ha terminado**, no que el trabajo esté
 hay alrededor del bucle: el arnés. Las instrucciones, los permisos, los hooks, los tests, la CI y la revisión.
 
 En [Quién para a un agente](/blog/quien-para-a-un-agente/) medí que el 87 % de mis tareas las cierra el propio agente.
-Esta vez quise ver la otra mitad: qué comprueba de verdad mi arnés antes de que ese «hecho» llegue a ningún sitio.
+Esta vez quise ver la otra cara: qué comprueba de verdad mi arnés antes de que ese «hecho» llegue a ningún sitio.
 
 ## Qué medí
 
 Mis sesiones de Claude Code del 7 de noviembre al 6 de diciembre de 2026: **84 sesiones y 1.501 tareas**. Cuento
-como tarea cada mensaje mío y todo lo que hace el agente hasta el siguiente. Cuento como **comprobación** cada orden
-que ejecuta tests, lint, tipos, build o validación de especificaciones: `npm test`, `npx tsc`, `pytest`,
-`openspec validate` y parecidas.
+como tarea cada mensaje mío y todo lo que hace el agente hasta el siguiente. Solo 159 de esas tareas (el 10,6 %)
+cambiaron código, y son la base de los porcentajes por tarea. Cuento como **comprobación** cada orden que ejecuta
+tests, lint, tipos, build o validación de especificaciones: `npm test`, `npx tsc`, `pytest`, `openspec validate` y
+parecidas.
 
 El [script que lo mide](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/medir-comprobaciones.py)
 y los [datos](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/docs/blog/datos/comprobaciones-2026-12.json)
@@ -111,5 +114,5 @@ Las dos últimas las cuento en [Las mismas barreras para personas y agentes](/bl
 - **«Después del último cambio» mira solo la misma tarea.** La CI no se cuenta.
 - **Un mutante se reconoce por la copia `.bak`** que guarda el agente antes de romper el fichero.
 - **Aparté las sesiones de prueba** de mis propias reglas, que no eran trabajo.
-
-Si tu equipo trabaja con agentes y quiere saber qué comprueba de verdad su arnés, [hablemos](/#hablemos).
+- **Solo cuentan las sesiones principales**, no los subagentes, que medí en
+  [Lo que vuelve de un subagente](/blog/lo-que-vuelve-de-un-subagente/).

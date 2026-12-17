@@ -16,7 +16,7 @@
 :root[data-theme='dia'] {
   --fondo: #fdfdfd; --fondo-2: #f4f5f4; --tarjeta: #ffffff; --borde: #dcdddc;
   --tinta: #030303; --tinta-2: #464646; --tinta-3: #696969;
-  --prod: #a0a0a0; --lid: #030303; --ia: #0e7e4e;
+  --prod: #8a8a8a; --lid: #030303; --ia: #0e7e4e;  /* barras y formas: 3:1 o más sobre el fondo */
   --senal: #3fcf8e; --enlace: #0e7e4e;
   --cinta: #030303; --cinta-tinta: #fdfdfd;
   color-scheme: light;
@@ -94,8 +94,8 @@ html:not(.js) .solo-js { display: none !important; }
 .cifra > span > span { height: 1em; }
 .t-barra { transition: width .6s cubic-bezier(.2,.8,.2,1); }
 @media (min-width: 1024px) {
-  .trayectoria.con-js .capitulo:not(.proximo) { opacity: .45; transition: opacity .4s, border-color .4s; }
-  .trayectoria.con-js .capitulo.proximo { opacity: .6; transition: opacity .4s; }
+  .trayectoria.con-js .capitulo:not(.proximo) { opacity: .8; transition: opacity .4s, border-color .4s; }
+  .trayectoria.con-js .capitulo.proximo { opacity: .8; transition: opacity .4s; }
   .trayectoria.con-js .capitulo[data-activo] { opacity: 1; }
   .trayectoria.con-js .capitulo:not(.proximo)[data-activo] { border-color: var(--tinta-3); }
 }
@@ -121,6 +121,44 @@ html.js .respuesta:not(.activa) { display: none; }
 .articulo-cuerpo blockquote { border-left: 3px solid var(--color-senal); padding-left: 1em; color: var(--tinta-2); }
 .articulo-cuerpo table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
 .articulo-cuerpo th, .articulo-cuerpo td { border-bottom: 1px solid var(--borde); padding: .5em .7em; text-align: left; }
+/* Cabecera con fondo propio y filas alternas: la tabla se lee también de día, donde el borde casi no se ve. */
+.articulo-cuerpo th { background: color-mix(in srgb, var(--borde) 45%, var(--fondo-2)); font-weight: 700; border-bottom-color: var(--tinta-3); }
+.articulo-cuerpo tbody tr:nth-child(even) { background: var(--fondo-2); }
+/* Gráficos de las notas: una fila por medida, con nombre, barra y cifra. HTML y CSS, sin JavaScript: el texto se lee a
+   cualquier ancho y los colores siguen al tema. Gris de contexto (--prod) y un solo verde (--ia) en la fila que importa. */
+.articulo-cuerpo .grafico { margin-block: 2em; }
+.grafico figcaption { font-family: var(--font-titular), sans-serif; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--tinta-2); }
+.grafico dl { margin-top: 1em; display: grid; gap: .9em; }
+.grafico dt { font-size: 16px; line-height: 1.35; }
+.grafico .destacada dt { font-weight: 700; }
+.grafico dd { margin-top: .35em; display: flex; align-items: center; gap: .75em; }
+.grafico .pista { flex: 1; min-width: 0; }
+.grafico .barra { display: block; height: 12px; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--prod); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.grafico .destacada .barra { background: var(--ia); }
+.grafico .cifra { flex: none; width: 7.5em; font-family: var(--font-titular), sans-serif; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Pista de desplazamiento sin JavaScript: una sombra en el borde por donde queda contenido. Las capas «local» se mueven
+   con el contenido y tapan la sombra al llegar al final. */
+.desplazable-y {
+  background:
+    linear-gradient(var(--tarjeta) 30%, transparent) top / 100% 48px no-repeat local,
+    linear-gradient(transparent, var(--tarjeta) 70%) bottom / 100% 48px no-repeat local,
+    radial-gradient(farthest-side at 50% 0, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) top / 100% 16px no-repeat scroll,
+    radial-gradient(farthest-side at 50% 100%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) bottom / 100% 16px no-repeat scroll,
+    var(--tarjeta);
+}
+.desplazable-x {
+  scrollbar-width: none;
+  background:
+    linear-gradient(to right, var(--fondo) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--fondo) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) right / 14px 100% no-repeat scroll;
+}
+.desplazable-x::-webkit-scrollbar { display: none; }
+@media (forced-colors: active) {
+  .grafico .barra { forced-color-adjust: none; background: CanvasText; }
+  .grafico .destacada .barra { background: Highlight; }
+}
 
 /* ── Impresión: la portada como CV ──────────────────────── */
 @media print {

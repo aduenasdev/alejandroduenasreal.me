@@ -2,12 +2,14 @@
 titulo: "Lo que vuelve de un subagente: 40 delegaciones medidas"
 descripcion: "Medí 40 subagentes de mis sesiones reales de Claude Code. Cargaron una mediana de 118.500 tokens y devolvieron unos 1.880. Y cuándo delegar no ahorra nada."
 fecha: 2026-11-28
+actualizada: 2026-12-17
 slug: lo-que-vuelve-de-un-subagente
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/lo-que-vuelve-de-un-subagente.webp
 portadaAlt: "Ilustración risográfica en verde y gris: un archivo enorme de estanterías y una sola nota pequeña que viaja por un camino de puntos hasta un escritorio."
 etiquetas: [agentes, subagentes, contexto, Claude Code, métricas]
+cierre: "¿Tú también mides cómo trabajan tus agentes?"
 borrador: false
 ---
 
@@ -40,7 +42,7 @@ herramientas usadas.
 
 ## Lo que salió
 
-| Tipo de subagente | Delegaciones | Contexto máximo (mediana) | Informe (mediana) | Contexto entre informe (mediana) |
+| Tipo de subagente | Delegaciones | Contexto máximo (mediana) | Informe (mediana) | Contexto entre informe (mediana de las proporciones) |
 |---|---|---|---|---|
 | Leer páginas web (`web-fetch`) | 32 | 113.700 tokens | 1.830 tokens | 69 a 1 |
 | Explorar código o investigar (`Explore`, `general-purpose`) | 5 | 143.600 tokens | 2.490 tokens | 58 a 1 |
@@ -51,7 +53,7 @@ En los 37 subagentes normales:
 
 - el contexto máximo fue de 10.300 a 487.200 tokens (la mitad, entre 44.200 y 193.700);
 - el informe nunca pasó de unos 4.200 tokens;
-- 36 de 37 devolvieron al menos 20 veces menos de lo que cargaron;
+- 36 de 37 devolvieron un informe al menos 20 veces más pequeño que su contexto máximo;
 - 21 pasaron de 100.000 tokens de contexto, y 9, de 200.000. Sin delegar, cada uno de esos 9 habría llenado buena parte
   de la conversación principal.
 
@@ -61,8 +63,9 @@ Delegar no ahorra tokens; los mueve. La mediana de tokens procesados por un suba
 los forks, de 22,1 millones. Esa cifra es tan grande porque cada turno vuelve a leer toda la conversación, y la mayoría
 son lecturas de caché, que se cobran más baratas.
 
-Lo que sí gana la conversación principal es sitio: recibe unos 1.880 tokens en lugar de 118.500. Y cada turno siguiente
-cuesta menos, porque no arrastra lo leído.
+Lo que sí gana la conversación principal es sitio: recibe unos 1.880 tokens en lugar de 118.500. Son las dos medianas
+por separado (unos 63 a 1); el 68 a 1 de la tabla es la mediana de las proporciones, subagente a subagente. Y cada
+turno siguiente cuesta menos, porque no arrastra lo leído.
 
 Hay dos detalles que cambian la cuenta:
 
@@ -95,5 +98,3 @@ Hay dos detalles que cambian la cuenta:
 
 Son datos de trabajo real, no de un experimento: sirven para ver el orden de magnitud, no para comparar con y sin
 subagente.
-
-Si tú también mides cómo trabajan tus agentes, [hablemos](/#hablemos).

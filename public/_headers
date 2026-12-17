@@ -1,11 +1,18 @@
+# Cloudflare Pages añade «Access-Control-Allow-Origin: *» a todo; la web no lo necesita y se quita con «!».
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
+  ! Access-Control-Allow-Origin
   Content-Security-Policy: default-src 'self'; img-src 'self' data: https://github.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'
 
 /_astro/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# La URL de og.png lleva ?v=<hash de su contenido> (src/og.ts): si cambia la imagen, cambia la URL.
+/og.png
   Cache-Control: public, max-age=31536000, immutable
 
 https://:project.pages.dev/*
