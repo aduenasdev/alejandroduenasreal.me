@@ -136,6 +136,25 @@ html.js .respuesta:not(.activa) { display: none; }
 .grafico .barra { display: block; height: 12px; min-width: 2px; border-radius: 0 4px 4px 0; background: var(--prod); print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 .grafico .destacada .barra { background: var(--ia); }
 .grafico .cifra { flex: none; width: 7.5em; font-family: var(--font-titular), sans-serif; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+/* Pista de desplazamiento sin JavaScript: una sombra en el borde por donde queda contenido. Las capas «local» se mueven
+   con el contenido y tapan la sombra al llegar al final. */
+.desplazable-y {
+  background:
+    linear-gradient(var(--tarjeta) 30%, transparent) top / 100% 48px no-repeat local,
+    linear-gradient(transparent, var(--tarjeta) 70%) bottom / 100% 48px no-repeat local,
+    radial-gradient(farthest-side at 50% 0, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) top / 100% 16px no-repeat scroll,
+    radial-gradient(farthest-side at 50% 100%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) bottom / 100% 16px no-repeat scroll,
+    var(--tarjeta);
+}
+.desplazable-x {
+  scrollbar-width: none;
+  background:
+    linear-gradient(to right, var(--fondo) 30%, transparent) left / 40px 100% no-repeat local,
+    linear-gradient(to left, var(--fondo) 30%, transparent) right / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) left / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) right / 14px 100% no-repeat scroll;
+}
+.desplazable-x::-webkit-scrollbar { display: none; }
 @media (forced-colors: active) {
   .grafico .barra { forced-color-adjust: none; background: CanvasText; }
   .grafico .destacada .barra { background: Highlight; }

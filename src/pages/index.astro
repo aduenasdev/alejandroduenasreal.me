@@ -28,6 +28,15 @@ const jsonLd = {
   address: { '@type': 'PostalAddress', addressCountry: 'ES' },
   sameAs: [perfil.linkedin, perfil.github],
   knowsAbout: conocimientos,
+  // El empleador, sin web: la web no enlaza a Pangeanic (AGENTS.md).
+  worksFor: { '@type': 'Organization', name: 'Pangeanic' },
+  hasCredential: formacion.map((f) => ({
+    '@type': 'EducationalOccupationalCredential',
+    name: f.titulo,
+    credentialCategory: 'certificate',
+    recognizedBy: { '@type': 'Organization', name: f.emisor.split(' · ')[0] },
+    url: f.url,
+  })),
 };
 ---
 

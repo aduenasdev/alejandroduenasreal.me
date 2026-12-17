@@ -135,7 +135,7 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
       </div>
       <!-- Móvil y tableta: el mismo menú en una fila compacta bajo la marca -->
       <nav aria-label="Principal (compacto)" class="menu-compacto w-full lg:hidden">
-        <ul class="flex flex-wrap gap-x-5 gap-y-1.5 font-display text-[14px] font-semibold">
+        <ul class="desplazable-x -mx-1 flex scroll-px-8 gap-x-5 overflow-x-auto whitespace-nowrap px-1 py-1.5 font-display text-[14px] font-semibold">
           {
             menu.map((m) => (
               <li>
@@ -185,6 +185,11 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
           localStorage.setItem('tema', dia ? 'dia' : 'noche');
         } catch {}
         pinta();
+      });
+
+      // Menú compacto: el enlace que recibe el foco con el teclado se ve entero, aunque esté en la parte desplazada
+      document.querySelector('.menu-compacto ul')?.addEventListener('focusin', (e) => {
+        (e.target as HTMLElement).scrollIntoView({ block: 'nearest', inline: 'nearest' });
       });
     </script>
   </body>
