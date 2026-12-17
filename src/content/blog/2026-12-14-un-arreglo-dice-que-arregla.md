@@ -1,6 +1,6 @@
 ---
 titulo: "Un arreglo tiene que decir qué arregla: 346 PR de agentes, medidos"
-descripcion: "La cuenta fácil de GitHub dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %. Y solo se mide donde hay rastro."
+descripcion: "En el repositorio con número en cada PR (92), la cuenta fácil dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %."
 fecha: 2026-12-14
 slug: un-arreglo-dice-que-arregla
 tipo: analisis
@@ -100,6 +100,7 @@ pequeños casi no vuelven.
 - **Siete días.** Un fallo que aparece más tarde no cuenta.
 - **Un arreglo se reconoce por su título o su rama** (`fix`, «arregla», «corrige»…). Uno que no lo diga no cuenta.
 - **La lectura de los arreglos es mía.** Quité 9 de 25 y conté de dónde venía cada fallo según lo que dice su PR.
+- **Las 30 parejas leídas no se pueden repetir exactas.** La muestra no guardó semilla ni la lista de las parejas.
 - **14 PR tocaron más de 100 ficheros** y GitHub solo da los 100 primeros. Afecta solo a la cuenta fácil.
 - **El 17 % es del repositorio con número en cada PR.** En los demás no sé la cifra, y eso es justo lo que cambio.
 

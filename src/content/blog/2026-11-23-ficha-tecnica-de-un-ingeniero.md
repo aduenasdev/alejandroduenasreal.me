@@ -79,6 +79,6 @@ se produce. En un equipo, la respuesta no es pedir fe, sino lo mismo que pido a 
 - cada cifra con su fuente;
 - las métricas, calculadas por una máquina que no tiene interés en que salgan bonitas.
 
-Es la regla que aplico a cualquier sistema de IA que construyo: **si no hay fuente, no hay respuesta.** Esta web es la
-prueba más pequeña que puedo enseñar entera. Si en tu equipo hace falta llevar agentes a producción sin perder el
-control, [hablemos](/#hablemos).
+Es la regla que aplico a cualquier sistema de IA que construyo:
+**[si no hay fuente, no hay respuesta](/blog/hola-soy-alejandro/).** Esta web es la prueba más pequeña que puedo
+enseñar entera. Si en tu equipo hace falta llevar agentes a producción sin perder el control, [hablemos](/#hablemos).
