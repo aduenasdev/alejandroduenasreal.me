@@ -28,7 +28,8 @@ borrador: true                # se publica al pasarlo a false (o quitarlo)
 
 1. **Al menos una nota por semana, sin tope.** Si hay dos listas, se publican las dos. El build solo falla si dos notas
    comparten `slug`.
-2. **Cifras con fuente.** Cada nota lleva al menos una cifra con su fuente enlazada y un diagrama o una tabla. Lo que no
+2. **Cifras con fuente.** Las notas de análisis y de caso llevan al menos una cifra con su fuente enlazada. Las guías y
+   las opiniones pueden ir sin cifras propias, con sus fuentes enlazadas. Todas llevan un diagrama o una tabla. Lo que no
    se puede medir se dice como opinión.
 3. **Nada de datos de clientes ni de empresas** (ver las reglas de contenido en `AGENTS.md`).
 4. **Cada nota es un cambio de OpenSpec** (`skip_specs: true`): la propuesta lleva la tesis, la estructura y las
