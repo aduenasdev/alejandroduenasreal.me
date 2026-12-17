@@ -27,8 +27,8 @@ No todas las cifras se pueden comprobar igual, así que las separo en dos tipos.
 |---|---|---|
 | Más de 45 millones de viajeros al año en la plataforma de billetes que lideré | Declarada | CV de LinkedIn, experiencia en SITRANS |
 | 6 equipos y más de 15 personas coordinadas | Declarada | CV de LinkedIn, experiencia en SITRANS |
-| 16 PR fusionados en los últimos 90 días, todos con especificación de OpenSpec | Medida | [PR fusionados en GitHub](https://github.com/aduenasdev/alejandroduenasreal.me/pulls?q=is%3Apr+is%3Amerged) |
-| 0,7 horas de mediana desde que se abre un PR hasta que lo fusiono | Medida | [El script de métricas](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/metricas.py) |
+| 20 PR fusionados en 90 días a 22-11-2026, todos con especificación de OpenSpec | Medida | [PR fusionados en GitHub](https://github.com/aduenasdev/alejandroduenasreal.me/pulls?q=is%3Apr+is%3Amerged) |
+| 0,1 horas (unos 6 minutos) de mediana desde que se abre un PR hasta que lo fusiono, a 22-11-2026 | Medida | [El script de métricas](https://github.com/aduenasdev/alejandroduenasreal.me/blob/main/scripts/metricas.py) |
 | 0 PR revertidos después | Medida | [Sección «Medido» de «Cómo se hace»](/como-se-hace/) |
 
 Las tres medidas son del 22 de noviembre de 2026. En [Cómo se hace](/como-se-hace/) están siempre las del último despliegue.
