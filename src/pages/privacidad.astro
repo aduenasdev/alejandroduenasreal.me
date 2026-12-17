@@ -1,0 +1,75 @@
+---
+// «Privacidad»: qué datos toca una visita y quién los ve. Solo lo que dicen las fuentes enlazadas o el propio código.
+import Base from '../layouts/Base.astro';
+import { perfil } from '../data/perfil';
+import { privacidadActualizada } from '../data/privacidad';
+import { fechaLarga } from '../blog';
+
+const titulo = 'Privacidad';
+const descripcion =
+  'Qué pasa con tus datos al visitar esta web: sin cookies, sin formularios y con analítica de Cloudflare que no identifica a nadie.';
+---
+
+<Base titulo={titulo} descripcion={descripcion}>
+  <article class="contenedor pt-10">
+    <p class="etiqueta">Privacidad</p>
+    <h1 class="mt-3 font-display text-[clamp(40px,5vw,66px)] font-semibold leading-[1.08] tracking-[-.015em]">Tus datos, en esta web</h1>
+    <p class="mt-6 max-w-[62ch] text-[18px] text-tinta-2">
+      Esta web no usa cookies, no tiene formularios ni cuentas y no vende ni cede nada. Esto es todo lo que pasa con tus
+      datos al visitarla.
+    </p>
+    <p class="mt-3 text-[14.5px] text-tinta-2">
+      Actualizado el <time datetime={privacidadActualizada.toISOString().slice(0, 10)}>{fechaLarga(privacidadActualizada)}</time>.
+    </p>
+
+    <div class="articulo-cuerpo mt-12 max-w-[68ch]">
+      <h2>Lo que se mide</h2>
+      <p>
+        Cuento las visitas con <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>. Según
+        Cloudflare, no usa cookies ni ningún otro dato guardado en tu navegador, y no identifica a nadie por su IP ni por
+        su navegador. Mide con la API de rendimiento del navegador y{' '}
+        <a href="https://developers.cloudflare.com/web-analytics/faq/">no guarda la parte de la dirección que va tras «?»</a>.
+      </p>
+      <p>
+        Yo solo veo cifras agregadas, como las visitas de cada página. Cloudflare guarda los datos completos 7 días y
+        después solo un resumen. Las vistas previas de cada cambio, en <code>pages.dev</code>, no se miden.
+      </p>
+
+      <h2>Lo que se guarda en tu navegador</h2>
+      <p>
+        Solo una cosa, y solo si cambias entre noche y día: tu elección, para recordarla en la siguiente visita. Se guarda
+        en tu navegador (<code>localStorage</code>, con la clave <code>tema</code>) y no sale de él. Se borra al borrar los
+        datos de este sitio.
+      </p>
+
+      <h2>Quién más ve tu visita</h2>
+      <ul>
+        <li>
+          <strong>Cloudflare</strong>, que sirve la web: como cualquier servidor, recibe tu IP al enviarte cada página.
+          Lo que hace con ella lo cuenta su <a href="https://www.cloudflare.com/privacypolicy/">política de privacidad</a>.
+        </li>
+        <li>
+          <strong>GitHub</strong>, solo en <a href="/como-se-hace/">«Cómo se hace»</a>: la insignia del estado del
+          despliegue se carga desde <code>github.com</code>.
+        </li>
+        <li>Nadie más. Las fuentes, los iconos y las imágenes se sirven desde este dominio.</li>
+      </ul>
+      <p>
+        Los enlaces a otras webs, como LinkedIn, GitHub o Coursera, solo te llevan allí si los pulsas. Desde ese momento
+        rigen sus normas.
+      </p>
+
+      <h2>Si me escribes</h2>
+      <p>
+        Tu correo llega a mi buzón de Gmail y lo uso solo para contestarte. Si quieres que lo borre, dímelo y lo borro.
+      </p>
+
+      <h2>Quién responde</h2>
+      <p>
+        {perfil.nombre}, en España. Para cualquier duda sobre tus datos:{' '}
+        <a href={`mailto:${perfil.correo}`} set:text={perfil.correo} />. Si crees que no los he tratado bien, puedes
+        reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.
+      </p>
+    </div>
+  </article>
+</Base>

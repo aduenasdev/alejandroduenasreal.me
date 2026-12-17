@@ -2,6 +2,7 @@
 import type { APIRoute } from 'astro';
 import { comprobarReglas, urlEntrada } from '../blog';
 import { rutaBlog } from '../i18n';
+import { privacidadActualizada } from '../data/privacidad';
 
 export const GET: APIRoute = async ({ site }) => {
   const notas = await comprobarReglas();
@@ -11,6 +12,7 @@ export const GET: APIRoute = async ({ site }) => {
   const urls: { loc: string; lastmod: string }[] = [
     { loc: abs('/'), lastmod: hoy },
     { loc: abs('/como-se-hace/'), lastmod: hoy },
+    { loc: abs('/privacidad/'), lastmod: dia(privacidadActualizada) },
   ];
   // El índice del blog solo se indexa si hay alguna nota publicada
   const ultima = (e: (typeof notas)[number]) => e.data.actualizada ?? e.data.fecha;
