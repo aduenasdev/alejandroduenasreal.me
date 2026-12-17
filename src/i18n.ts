@@ -10,7 +10,12 @@ export const textos = {
   tituloBlog: 'Notas de ingeniería',
   descripcionBlog:
     'Al menos una nota por semana sobre IA en producción, agentes de código y cómo trabajar con ellos sin perder el control.',
+  por: 'Por',
   publicado: 'Publicado el',
+  actualizado: 'Actualizado el',
+  etiquetas: 'Etiquetas',
+  relacionadas: 'Relacionadas',
+  suscribirse: 'Suscríbete por RSS',
   minutos: 'min de lectura',
   leer: 'Leer nota →',
   todas: '← Todas las notas',

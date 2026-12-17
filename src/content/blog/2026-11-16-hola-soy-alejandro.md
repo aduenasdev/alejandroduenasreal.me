@@ -5,6 +5,7 @@ fecha: 2026-11-16
 slug: hola-soy-alejandro
 tipo: opinion
 etiquetas: [presentación, IA en producción, liderazgo, agentes]
+cierre: "¿Tu equipo necesita a alguien que lleve la IA a producción sin perder el control?"
 borrador: false
 ---
 
@@ -73,5 +74,3 @@ Es una web estática hecha con Astro y Tailwind. Cada cambio empieza con una esp
 rama y un pull request. Lo reviso en una vista previa y, cuando lo fusiono, se despliega solo en Cloudflare Pages. Es el
 mismo camino que describo arriba, aplicado a mi propia web: lo cuento entero en [Cómo se hace](/como-se-hace/), y el
 código está en [GitHub](https://github.com/aduenasdev/alejandroduenasreal.me).
-
-Si tu equipo necesita a alguien que lleve la IA a producción sin perder el control, [hablemos](/#hablemos).

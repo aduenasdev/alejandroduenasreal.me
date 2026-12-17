@@ -1,0 +1,63 @@
+## MODIFIED Requirements
+
+### Requirement: Tarjetas
+Cada nota SHALL mostrarse en una tarjeta con la portada (o la trama del color de su tipo), el tipo, la serie si la
+hay, la fecha corta con año, los minutos de lectura, el título y la descripción.
+
+#### Scenario: Nota sin portada
+- **WHEN** una nota no tiene `portada`
+- **THEN** su tarjeta muestra un círculo en trama del color de su tipo
+
+#### Scenario: Fecha con año
+- **WHEN** se abre `/blog/`
+- **THEN** la tarjeta de la nota del 23-11-2026 dice «23 nov 2026»
+
+### Requirement: JSON-LD
+Cada nota SHALL llevar `BlogPosting` con título, descripción, fecha de publicación, fecha de modificación, idioma, autor, imagen y URL.
+
+#### Scenario: Validar el JSON-LD de una nota
+- **WHEN** se lee el JSON-LD de una nota
+- **THEN** es de tipo `BlogPosting` con `headline`, `description`, `datePublished`, `dateModified`, `inLanguage`, `author`, `image` y `url`
+
+## ADDED Requirements
+
+### Requirement: Firma y fechas
+Cada nota SHALL mostrar bajo el título la firma con el nombre del autor enlazado a la portada, la fecha de publicación
+y, si la nota tiene `actualizada`, la fecha de actualización. El build MUST fallar si `actualizada` es anterior a
+`fecha`.
+
+#### Scenario: Nota corregida
+- **WHEN** una nota tiene `fecha: 2026-11-23` y `actualizada: 2026-12-17`
+- **THEN** la página dice «Por Alejandro Dueñas Real · Publicado el 23 de noviembre de 2026 · Actualizado el 17 de diciembre de 2026» y el JSON-LD lleva `dateModified` del 17-12
+
+#### Scenario: Fecha de actualización imposible
+- **WHEN** una nota tiene `actualizada` anterior a `fecha`
+- **THEN** `npm run build` falla diciendo qué nota es
+
+### Requirement: Imagen para compartir de cada nota
+Una nota con `portada` SHALL usar como imagen para compartir su portada recortada a 1200×630, en `og:image`,
+`twitter:image` y el JSON-LD. Una nota sin portada SHALL usar `og.png`.
+
+#### Scenario: Nota con portada
+- **WHEN** se lee el `<head>` de una nota con portada
+- **THEN** `og:image` apunta a un JPEG de 1200×630 sacado de su portada, con `og:image:alt` igual a `portadaAlt`
+
+### Requirement: Una sola llamada al final
+Cada nota SHALL terminar con una sola llamada a `/#hablemos`: la caja final con la frase de `cierre` o, sin ella, «¿Te
+ha servido?». El cuerpo de la nota MUST NOT llevar su propio enlace final a `/#hablemos`.
+
+#### Scenario: Nota con cierre
+- **WHEN** se abre una nota con `cierre`
+- **THEN** la caja final enseña esa frase y el botón «Hablemos →», y no hay otro enlace a `/#hablemos` justo antes
+
+### Requirement: Etiquetas, relacionadas y RSS a la vista
+Cada nota SHALL mostrar sus etiquetas y hasta tres notas relacionadas (primero de la misma serie, luego por etiquetas
+en común), sin repetir la anterior ni la siguiente. El índice SHALL enlazar el RSS con un texto visible.
+
+#### Scenario: Nota de una serie
+- **WHEN** se abre una nota de la serie «Agentes en producción» con otras notas en la serie
+- **THEN** aparece «Relacionadas» con notas de esa serie que no son la anterior ni la siguiente
+
+#### Scenario: Índice
+- **WHEN** se abre `/blog/`
+- **THEN** hay un enlace visible «Suscríbete por RSS» a `/blog/rss.xml`

@@ -11,12 +11,14 @@ en `src/assets/blog/<slug>.webp` (1600×900, risográfica de dos tintas, sin tex
 titulo: …                     # ≤ 90 caracteres
 descripcion: …                # ≤ 160 caracteres
 fecha: 2026-12-07             # el día en que se publica
+actualizada: 2026-12-20       # opcional: el día de la última corrección (nunca antes de `fecha`)
 slug: …                       # la URL /blog/<slug>/: [a-z0-9-], sin repetir
 tipo: guia                    # guia | opinion | analisis | caso
 serie: Agentes en producción  # opcional
 portada: ../../assets/blog/<slug>.webp   # obligatoria en las notas nuevas
 portadaAlt: …                 # obligatorio si hay portada
 etiquetas: [ … ]
+cierre: …                     # opcional, ≤ 200: la frase de la llamada final (sin enlace; el botón lo pone la plantilla)
 borrador: true                # se publica al pasarlo a false (o quitarlo)
 ---
 ```
@@ -30,6 +32,9 @@ borrador: true                # se publica al pasarlo a false (o quitarlo)
 3. **Nada de datos de clientes ni de empresas** (ver las reglas de contenido en `AGENTS.md`).
 4. **Cada nota es un cambio de OpenSpec** (`skip_specs: true`): la propuesta lleva la tesis, la estructura y las
    fuentes; Alejandro aprueba el alcance y publica con su merge.
+5. **Una sola llamada al final.** La nota no termina con su propio «hablemos»: la frase va en `cierre` y la plantilla la
+   pone junto al botón «Hablemos →». Sin `cierre`, sale «¿Te ha servido?».
+6. **Si se corrige una cifra o un dato después de publicar**, se pone `actualizada` con el día de la corrección.
 
 ## Colores de tipo
 

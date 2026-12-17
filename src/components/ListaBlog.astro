@@ -13,6 +13,11 @@ const notas = await publicadas();
     <p class="etiqueta">{t.notas}</p>
     <h1 id="h-blog" class="titulo-seccion">{t.tituloBlog}</h1>
     <p class="mt-5 max-w-[60ch] text-tinta-2">{t.descripcionBlog}</p>
+    {notas.length > 0 && (
+      <p class="mt-4">
+        <a href={`${rutaBlog}rss.xml`} class="font-display text-[15px] font-semibold underline decoration-senal decoration-2 underline-offset-4 dia:decoration-enlace">{t.suscribirse}</a>
+      </p>
+    )}
     {
       notas.length ? (
         <ul class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">

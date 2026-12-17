@@ -6,6 +6,7 @@ slug: quien-para-a-un-agente
 tipo: analisis
 serie: Agentes en producción
 etiquetas: [agentes, revisión, permisos, métricas, Claude Code]
+cierre: "¿Tu equipo trabaja con agentes y quiere saber quién cierra de verdad sus tareas?"
 borrador: false
 ---
 
@@ -94,5 +95,3 @@ llegaba a lo mismo que la regla quería evitar. Para saberlo hay que revisar el 
 - **No se puede repetir exacto.** Ya no conservo las transcripciones de las dos sesiones más antiguas. Los recuentos del
   repositorio son los del 28 de noviembre con esas dos correcciones.
 - **«Después del fallo» mira solo la siguiente llamada,** no si el agente acabó consiguiendo lo que quería.
-
-Si tu equipo trabaja con agentes y quiere saber quién cierra de verdad sus tareas, [hablemos](/#hablemos).
