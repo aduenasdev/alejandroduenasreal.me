@@ -6,6 +6,8 @@ actualizada: 2026-12-17
 slug: quien-para-a-un-agente
 tipo: analisis
 serie: Agentes en producción
+portada: ../../assets/blog/quien-para-a-un-agente.webp
+portadaAlt: "Ilustración isométrica: una cinta transportadora lleva cajas hacia un brazo robótico que sella casi todas en verde; antes de llegar, unas pocas se desvían a una mesa donde espera una persona, y después una se detiene contra una barrera a rayas."
 etiquetas: [agentes, revisión, permisos, métricas, Claude Code]
 cierre: "¿Tu equipo trabaja con agentes y quiere saber quién cierra de verdad sus tareas?"
 borrador: false
