@@ -4,6 +4,8 @@ descripcion: Quién soy, hacia dónde voy, cómo leer esta web y las tres reglas
 fecha: 2026-11-16
 slug: hola-soy-alejandro
 tipo: opinion
+portada: ../../assets/blog/hola-soy-alejandro.webp
+portadaAlt: "Ilustración isométrica: un camino de puntos sale de una pequeña estación con un autobús y un tren, sube por tres plataformas escalonadas y llega a un escritorio con una lámpara, un cuaderno abierto y una pila de hojas en blanco."
 etiquetas: [presentación, IA en producción, liderazgo, agentes]
 cierre: "¿Tu equipo necesita a alguien que lleve la IA a producción sin perder el control?"
 borrador: false
