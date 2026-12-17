@@ -1,6 +1,7 @@
 ---
 // «Cómo se hace»: el circuito real de la web, con datos del último despliegue inyectados en el build.
 import Base from '../layouts/Base.astro';
+import { perfil } from '../data/perfil';
 import Encabezado from '../components/Encabezado.astro';
 import Circuito from '../components/Circuito.astro';
 import { atribucion } from '../data/perfil';
@@ -9,6 +10,19 @@ import flujo from '../../.github/workflows/ci-cd.yml?raw';
 import medido from '../data/agentes.json';
 
 const repo = 'https://github.com/aduenasdev/alejandroduenasreal.me';
+const titulo = 'Cómo se hace esta web';
+const descripcion =
+  'El circuito real de esta web: especificación con OpenSpec, agentes de IA, comprobaciones en CI, vista previa por PR, despliegue automático y vuelta atrás.';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: titulo,
+  description: descripcion,
+  url: new URL('/como-se-hace/', perfil.sitio).href,
+  inLanguage: 'es-ES',
+  author: { '@type': 'Person', name: perfil.nombre, url: perfil.sitio },
+};
+const lineasFlujo = flujo.trimEnd().split('\n').length;
 const commit = import.meta.env.PUBLIC_COMMIT;
 const ejecucion = import.meta.env.PUBLIC_RUN_URL;
 const fechaBuild = new Intl.DateTimeFormat('es-ES', {
@@ -72,10 +86,7 @@ const nota = [
 ];
 ---
 
-<Base
-  titulo="Cómo se hace esta web"
-  descripcion="El circuito real de esta web: especificación con OpenSpec, agentes de IA, comprobaciones en CI, vista previa por PR, despliegue automático y vuelta atrás."
->
+<Base titulo={titulo} descripcion={descripcion} jsonLd={jsonLd}>
   <!-- 1. Cabecera y datos del último despliegue -->
   <section class="contenedor pt-10" aria-labelledby="h-como">
     <p class="etiqueta">Transparencia</p>
@@ -109,7 +120,7 @@ const nota = [
         {ejecucion ? (
           <dd class="mt-2.5">
             <a href={`${repo}/actions/workflows/ci-cd.yml`}>
-              <img src={`${repo}/actions/workflows/ci-cd.yml/badge.svg`} alt="Estado del workflow ci-cd en GitHub Actions" height="20" class="h-5 w-auto" />
+              <img src={`${repo}/actions/workflows/ci-cd.yml/badge.svg`} alt="Estado del workflow ci-cd en GitHub Actions" width="104" height="20" class="h-5 w-auto" />
             </a>
           </dd>
         ) : (
@@ -229,10 +240,10 @@ const nota = [
     />
     <figure class="mt-12">
       <figcaption class="flex items-center justify-between gap-4 rounded-t-[18px] border border-b-0 border-borde bg-fondo-2 px-5 py-3 font-display text-[14px] font-semibold text-tinta-2">
-        <span>.github/workflows/ci-cd.yml</span>
+        <span>.github/workflows/ci-cd.yml <span class="font-normal">· {lineasFlujo} líneas</span></span>
         <a href={`${repo}/blob/main/.github/workflows/ci-cd.yml`} class="underline underline-offset-4">Ver en GitHub ↗</a>
       </figcaption>
-      <pre class="max-h-[520px] overflow-auto rounded-b-[18px] border border-borde bg-tarjeta p-5 text-[13.5px] leading-relaxed" tabindex="0" aria-label="Contenido de ci-cd.yml"><code>{flujo}</code></pre>
+      <pre class="desplazable-y max-h-[520px] overflow-auto rounded-b-[18px] border border-borde p-5 text-[13.5px] leading-relaxed" tabindex="0" aria-label="Contenido de ci-cd.yml"><code>{flujo}</code></pre>
     </figure>
     <ul class="mt-6 grid gap-4 md:grid-cols-3">
       <li class="tarjeta p-5"><p class="font-display font-semibold">Se compila una vez y se despliega ese mismo artefacto.</p><p class="mt-1.5 text-[15px] text-tinta-2">Lo que se probó es lo que se publica.</p></li>
