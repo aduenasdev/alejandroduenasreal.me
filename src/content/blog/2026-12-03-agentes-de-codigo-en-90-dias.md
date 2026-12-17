@@ -16,7 +16,7 @@ fases y con un criterio para pasar de una a otra.
 
 Esto es un plan, no un resultado. Parte la uso ya en esta web: reglas escritas, especificación, PR, CI y mi aprobación
 antes de publicar, y lo enseño en [Cómo se hace](/como-se-hace/). El resto es lo que pondría en un equipo, y los
-umbrales son criterio mío: cada equipo debería fijar los suyos antes de empezar.
+criterios para pasar de fase son míos: cada equipo debería fijar los suyos antes de empezar.
 
 ## Por qué hace falta un plan
 

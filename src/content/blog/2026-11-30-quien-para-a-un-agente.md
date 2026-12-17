@@ -84,7 +84,8 @@ llegaba a lo mismo que la regla quería evitar. Para saberlo hay que revisar el 
 
 - **Es una persona y un mes.** Mis tareas son de webs, documentación, revisión y búsqueda; otro tipo de trabajo daría
   otras cifras.
-- **«Terminada» no es «bien hecha».** Mido quién cerró la tarea, no si el resultado era correcto.
+- **«Terminada» no es «bien hecha».** Mido quién cerró la tarea, no si el resultado era correcto. Qué lo comprueba
+  lo medí después, en [La calidad no la pone el bucle](/blog/la-calidad-no-la-pone-el-bucle/).
 - **La clasificación es automática.** Una tarea que acaba en una frase con interrogación cuenta como pregunta, aunque
   sea retórica; un fallo se clasifica por el texto del error.
 - **Aparté 17 sesiones** de una sola tarea, que eran pruebas automáticas de mis propias reglas y no trabajo.

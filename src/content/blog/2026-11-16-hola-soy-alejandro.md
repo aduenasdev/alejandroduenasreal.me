@@ -20,8 +20,8 @@ en Cuba. De 2021 a 2024 fui Team Leader de Viajando, la plataforma oficial de bi
 operador y el ministerio.
 
 Después trabajé como independiente para clientes de Estados Unidos, México y Panamá. Entre esos proyectos está
-**FTChart**, IA clínica para médicos cuyas respuestas citan la página del historial de la que salen. Desde 2024 llevo
-**modelos de lenguaje y agentes a producción**.
+**[FTChart](https://ftchart.com/)**, IA clínica para médicos cuyas respuestas citan la página del historial de la que
+salen. Desde 2024 llevo **modelos de lenguaje y agentes a producción**.
 
 ## Hacia dónde voy
 
@@ -51,18 +51,20 @@ cualquier sistema de IA que construyo: **si no hay fuente, no hay respuesta**.
 ## Qué vas a encontrar cada semana
 
 Al menos una nota por semana, en español, sobre IA en producción, agentes de código y cómo se organiza un equipo para
-trabajar con ellos sin perder el control. Algunas de las próximas:
+trabajar con ellos sin perder el control. Algunos temas que tengo en la lista, sin fecha:
 
-- Lo que aprendí liderando la plataforma de billetes de un país.
-- Cómo adoptaría agentes de código en un equipo en 90 días.
-- Inyección de instrucciones por MCP: ataques y defensas.
-- El AI Act y los agentes: medir agentes, no personas.
-- Cuánto cuesta de verdad una tarea de un agente.
+- Lo que aprendí liderando la plataforma de billetes de un país (pendiente).
+- Cómo adoptaría agentes de código en un equipo en 90 días: ya publicada, como
+  [Cómo metería agentes de código en un equipo en 90 días](/blog/agentes-de-codigo-en-90-dias/).
+- Inyección de instrucciones por MCP: ataques y defensas (pendiente).
+- El AI Act y los agentes: medir agentes, no personas (pendiente).
+- Cuánto cuesta de verdad una tarea de un agente (pendiente).
 
 ## Las tres reglas con las que escribo
 
 1. **Al menos una nota por semana.** Si hay más que contar, publico más.
-2. **Cifras con fuente.** Lo que se puede medir lleva de dónde sale. Lo que no, lo digo como opinión.
+2. **[Cifras con fuente](/blog/ficha-tecnica-de-un-ingeniero/).** Lo que se puede medir lleva de dónde sale. Lo que no,
+   lo digo como opinión.
 3. **Nada de datos de clientes ni de empresas.** Hablo de cómo trabajo y de lo que he aprendido, no de lo que no es mío.
 
 ## Cómo está hecha
