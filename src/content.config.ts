@@ -19,6 +19,9 @@ const blog = defineCollection({
       etiquetas: z.array(z.string()).default([]),
       cierre: z.string().max(200).optional(), // la frase de la llamada final; sin ella, «¿Te ha servido?»
       borrador: z.boolean().default(false),
+    }).refine((d) => !d.portada || Boolean(d.portadaAlt?.trim()), {
+      message: 'portadaAlt es obligatorio cuando la nota lleva portada.',
+      path: ['portadaAlt'],
     }),
 });
 

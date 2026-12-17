@@ -4,7 +4,8 @@ Cada nota es **un fichero en español**: `src/content/blog/AAAA-MM-DD-<slug>.md`
 
 **Cada nota lleva su propia portada** (desde el 7 de diciembre de 2026): una ilustración única, pensada para esa nota,
 en `src/assets/blog/<slug>.webp` (1600×900, risográfica de dos tintas, sin texto), referenciada con una ruta relativa en
-`portada`. Su script va en `scripts/portadas/`. Las notas anteriores sin portada muestran la trama del color del tipo.
+`portada`. Si se hace con código, su script va en `scripts/portadas/`. Las notas anteriores sin portada muestran la
+trama del color del tipo.
 
 ```markdown
 ---
@@ -75,9 +76,21 @@ los dos temas.
 Todas las portadas llevan las mismas dos tintas, sea cual sea el tipo: menta `#3fcf8e` y gris claro `#edefee` sobre
 papel noche `#1b1d1c`, con trama de puntos y grano. Sin texto, sin neón y sin degradados.
 
-Se hacen con código, no con IA de imágenes. Ejemplo: `scripts/portadas/subagente.py`.
+Se hacen con código o, desde el 16 de diciembre de 2026, con IA de imágenes.
+
+**Con código** (ejemplo: `scripts/portadas/subagente.py`):
 
 1. `python scripts/portadas/<slug>.py > portada.svg`
 2. Rasterizar a 1600×900 con Chrome sin ventana: una página que solo tenga `<img src="portada.svg">`, abierta con
    `--headless=new --window-size=1600,900 --screenshot`.
 3. Pasar a WebP con sharp (`quality: 82`) en `src/assets/blog/<slug>.webp`.
+
+**Con IA de imágenes:**
+
+1. Pedirla en 16:9 con las dos tintas, el papel noche, la trama de puntos y el grano en la instrucción, y sin ninguna
+   letra.
+2. Revisarla a mano: que no haya texto escondido, que solo salgan las dos tintas y que la escena diga lo mismo que la
+   nota.
+3. Pasar a WebP con sharp (1600×900, `quality: 82`) en `src/assets/blog/<slug>.webp`. No lleva script.
+
+Lo que lleva texto exacto (la imagen para compartir, los diagramas) se sigue haciendo con código.
