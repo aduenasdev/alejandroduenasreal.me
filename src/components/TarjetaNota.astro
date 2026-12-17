@@ -3,6 +3,7 @@
 import { Image } from 'astro:assets';
 import { colorTipo, fechaCorta, minutosLectura, urlEntrada, type Entrada } from '../blog';
 import { textos as t } from '../i18n';
+import MarcaTipo from './MarcaTipo.astro';
 
 interface Props { entrada: Entrada; nivel?: 'h2' | 'h3' }
 const { entrada, nivel = 'h2' } = Astro.props;
@@ -27,13 +28,13 @@ const Titulo = nivel;
   <div class="flex flex-1 flex-col p-6">
     <p class="flex flex-wrap items-center gap-x-3 gap-y-1 font-display text-[13px] font-semibold text-tinta-2">
       <span class="inline-flex items-center gap-1.5 rounded-full border border-borde px-2.5 py-0.5 text-tinta">
-        <span class="size-2 rounded-full" style={`background: ${colorTipo[tipo]}`} aria-hidden="true"></span>{t.tipos[tipo]}
+        <MarcaTipo tipo={tipo} />{t.tipos[tipo]}
       </span>
       <time datetime={fecha.toISOString().slice(0, 10)}>{fechaCorta(fecha)}</time>
       <span>{minutosLectura(entrada.body)} {t.minutos}</span>
     </p>
     <Titulo class="mt-3 font-display text-[20px] font-semibold leading-snug">
-      <a href={urlEntrada(entrada)} class="no-underline after:absolute after:inset-0">{titulo}</a>
+      <a href={urlEntrada(entrada)} class="no-underline decoration-senal decoration-2 underline-offset-4 after:absolute after:inset-0 group-hover:underline dia:decoration-enlace">{titulo}</a>
     </Titulo>
     <p class="mt-2 line-clamp-2 text-[15.5px] text-tinta-2">{descripcion}</p>
     <p class="mt-auto pt-5 font-display text-[14px] font-semibold text-tinta-2 group-hover:text-tinta" aria-hidden="true">{t.leer}</p>

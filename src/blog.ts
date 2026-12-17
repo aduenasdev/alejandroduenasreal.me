@@ -21,6 +21,13 @@ export const fechaLarga = (d: Date) =>
 
 /** Color de cada tipo de nota (solo para formas, nunca para texto). */
 export const colorTipo: Record<Tipo, string> = { guia: 'var(--ia)', opinion: 'var(--color-senal)', analisis: 'var(--prod)', caso: 'var(--lid)' };
+/** Forma de la marca de cada tipo: de noche guía y opinión comparten verde, así que la forma los distingue. */
+export const formaTipo: Record<Tipo, string> = {
+  guia: 'size-2',
+  opinion: 'size-2 rounded-full',
+  analisis: 'size-2.5 [clip-path:polygon(50%_0,100%_50%,50%_100%,0_50%)]',
+  caso: 'size-2.5 [clip-path:polygon(50%_0,100%_100%,0_100%)]',
+};
 
 /** La regla del blog: sin slugs repetidos (si no, el build falla). Puede haber varias notas la misma semana. */
 export const comprobarReglas = async () => {

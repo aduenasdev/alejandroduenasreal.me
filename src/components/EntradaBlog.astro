@@ -3,7 +3,8 @@
 import { Image, getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { fechaCorta, fechaLarga, minutosLectura, publicadas, urlEntrada, colorTipo, type Entrada } from '../blog';
+import { fechaCorta, fechaLarga, minutosLectura, publicadas, urlEntrada, type Entrada } from '../blog';
+import MarcaTipo from './MarcaTipo.astro';
 import { urlOg } from '../og';
 import { rutaBlog, textos as t } from '../i18n';
 import { perfil } from '../data/perfil';
@@ -53,7 +54,7 @@ const jsonLd = {
     <p><a href={rutaBlog} class="font-display text-[14.5px] font-semibold text-tinta-2 no-underline hover:text-tinta">{t.todas}</a></p>
     <p class="mt-8 flex flex-wrap items-center gap-3 font-display text-[13px] font-semibold">
       <span class="inline-flex items-center gap-1.5 rounded-full border border-borde px-2.5 py-0.5">
-        <span class="size-2 rounded-full" style={`background: ${colorTipo[tipo]}`} aria-hidden="true"></span>{t.tipos[tipo]}
+        <MarcaTipo tipo={tipo} />{t.tipos[tipo]}
       </span>
       {serie && <span class="text-tinta-2">{serie}</span>}
     </p>

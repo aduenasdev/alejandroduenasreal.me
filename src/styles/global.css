@@ -16,7 +16,7 @@
 :root[data-theme='dia'] {
   --fondo: #fdfdfd; --fondo-2: #f4f5f4; --tarjeta: #ffffff; --borde: #dcdddc;
   --tinta: #030303; --tinta-2: #464646; --tinta-3: #696969;
-  --prod: #a0a0a0; --lid: #030303; --ia: #0e7e4e;
+  --prod: #8a8a8a; --lid: #030303; --ia: #0e7e4e;  /* barras y formas: 3:1 o más sobre el fondo */
   --senal: #3fcf8e; --enlace: #0e7e4e;
   --cinta: #030303; --cinta-tinta: #fdfdfd;
   color-scheme: light;
@@ -121,6 +121,9 @@ html.js .respuesta:not(.activa) { display: none; }
 .articulo-cuerpo blockquote { border-left: 3px solid var(--color-senal); padding-left: 1em; color: var(--tinta-2); }
 .articulo-cuerpo table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
 .articulo-cuerpo th, .articulo-cuerpo td { border-bottom: 1px solid var(--borde); padding: .5em .7em; text-align: left; }
+/* Cabecera con fondo propio y filas alternas: la tabla se lee también de día, donde el borde casi no se ve. */
+.articulo-cuerpo th { background: color-mix(in srgb, var(--borde) 45%, var(--fondo-2)); font-weight: 700; border-bottom-color: var(--tinta-3); }
+.articulo-cuerpo tbody tr:nth-child(even) { background: var(--fondo-2); }
 
 /* ── Impresión: la portada como CV ──────────────────────── */
 @media print {
