@@ -8,5 +8,9 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
+# La URL de og.png lleva ?v=<hash de su contenido> (src/og.ts): si cambia la imagen, cambia la URL.
+/og.png
+  Cache-Control: public, max-age=31536000, immutable
+
 https://:project.pages.dev/*
   X-Robots-Tag: noindex
