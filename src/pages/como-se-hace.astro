@@ -84,6 +84,33 @@ const nota = [
   { paso: 'Redacción y verificación', hace: 'Cada cifra con su fuente y cada comando probado.', sale: 'la nota terminada' },
   { paso: 'Publicación', hace: 'Merge en otra sesión, cuando la nota está lista.', sale: 'la nota publicada' },
 ];
+// Glosario: las palabras que más salen en la página, para quien no programa. DORA, con lo que dice dora.dev.
+const glosario: { termino: string; definicion: string; enlace?: { texto: string; href: string } }[] = [
+  { termino: 'Agente de código', definicion: 'Un modelo de IA que lee el repositorio, ejecuta órdenes y escribe código, con los permisos que se le dan. Aquí, Claude Code.' },
+  {
+    termino: 'OpenSpec',
+    definicion: 'Una herramienta de código abierto para escribir qué debe hacer un cambio antes de programarlo: la propuesta, los requisitos con sus escenarios y las tareas.',
+    enlace: { texto: 'OpenSpec en GitHub ↗', href: 'https://github.com/Fission-AI/OpenSpec' },
+  },
+  { termino: 'PR (pull request)', definicion: 'La petición de unir una rama con cambios a la rama principal. En GitHub se ve qué cambia, se comenta y pasan las comprobaciones.' },
+  { termino: 'Fusionar (merge)', definicion: 'Aceptar un PR: sus cambios pasan a la rama principal. En esta web, fusionar es publicar.' },
+  {
+    termino: 'CI (integración continua)',
+    definicion: 'Las comprobaciones automáticas que corren en cada PR. Si una falla, el PR no se puede fusionar.',
+    enlace: { texto: 'Cuáles son, arriba', href: '#h-comprobaciones' },
+  },
+  { termino: 'Vista previa', definicion: 'La web con los cambios de un PR, publicada en su propia dirección para mirarla antes de fusionar.' },
+  {
+    termino: 'Vuelta atrás',
+    definicion: 'Volver a publicar la versión anterior si la nueva falla.',
+    enlace: { texto: 'Cómo funciona aquí, arriba', href: '#h-atras' },
+  },
+  {
+    termino: 'DORA',
+    definicion: 'Un programa de investigación dirigido por Google Cloud que estudia qué mejora la entrega y la operación de software. Mide la entrega con cinco métricas; una es la tasa de fallos de los cambios: la proporción de despliegues que hay que arreglar o deshacer enseguida.',
+    enlace: { texto: 'Las métricas, en dora.dev ↗', href: 'https://dora.dev/guides/dora-metrics/' },
+  },
+];
 ---
 
 <Base titulo={titulo} descripcion={descripcion} jsonLd={jsonLd}>
@@ -94,7 +121,8 @@ const nota = [
     <p class="mt-6 max-w-[62ch] text-[18px] text-tinta-2">
       Esta web la escribo y la programo con agentes de IA. Pero el circuito es el mismo que montaría en un equipo: nada
       llega a producción sin especificación, comprobaciones automáticas y mi aprobación. Aquí lo enseño con la propia web
-      como ejemplo.
+      como ejemplo. Si alguna palabra no te suena, está en el{' '}
+      <a href="#h-glosario" class="underline decoration-senal underline-offset-4 dia:decoration-enlace">glosario</a>, al final.
     </p>
 
     <dl class="despliegue mt-10 grid gap-px overflow-hidden rounded-[18px] border border-borde bg-borde sm:grid-cols-2 lg:grid-cols-4">
@@ -230,6 +258,17 @@ const nota = [
     </p>
   </section>
 
+  <!-- 4c. A mitad de página, para quien ya ha visto bastante: sin promesas de plazo -->
+  <aside class="contenedor pt-16" aria-label="Hablemos">
+    <div class="flex flex-col gap-5 rounded-[18px] border border-borde bg-fondo-2 p-6 md:flex-row md:items-center md:justify-between md:px-8">
+      <div>
+        <p class="font-display text-[20px] font-semibold leading-snug">¿Quieres este circuito para los agentes de tu equipo?</p>
+        <p class="mt-1.5 text-[15.5px] text-tinta-2">Una conversación de 30 minutos sobre tu equipo y lo que necesita.</p>
+      </div>
+      <a href="/#hablemos" class="pildora pildora-llena shrink-0 self-start md:self-center">Hablemos →</a>
+    </div>
+  </aside>
+
   <!-- 5. El despliegue, de verdad -->
   <section class="contenedor pt-24" aria-labelledby="h-despliegue">
     <Encabezado
@@ -318,6 +357,34 @@ const nota = [
         </tbody>
       </table>
     </div>
+  </section>
+
+  <!-- 8b. Glosario -->
+  <section class="contenedor pt-24" aria-labelledby="h-glosario">
+    <Encabezado
+      id="h-glosario"
+      etiqueta="Glosario"
+      lineas={['Ocho palabras,', 'sin jerga.']}
+      texto="Las que más salen en esta página, para quien no programa."
+    />
+    <dl class="mt-12 grid gap-x-10 gap-y-8 md:grid-cols-2">
+      {
+        glosario.map((g) => (
+          <div class="border-t border-borde pt-5">
+            <dt class="font-display text-[17px] font-semibold">{g.termino}</dt>
+            <dd class="mt-2 text-[15.5px] text-tinta-2">
+              {g.definicion}
+              {g.enlace && (
+                <>
+                  {' '}
+                  <a href={g.enlace.href} class="whitespace-nowrap font-semibold text-tinta underline decoration-senal underline-offset-4 dia:decoration-enlace" set:text={g.enlace.texto} />
+                </>
+              )}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
   </section>
 
   <!-- 9. Por qué lo cuento -->
