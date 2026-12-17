@@ -45,6 +45,16 @@ el repositorio de esta web: solo recuentos, sin títulos, sin rutas y sin nombre
 
 ## Lo que salió
 
+<figure class="grafico">
+<figcaption>En el repositorio que lleva número en cada PR: cuántos de sus 92 PR «necesitaron un arreglo», según cómo se cuente.</figcaption>
+<dl>
+  <div><dt>PR de agentes con código</dt><dd><span class="pista"><span class="barra" style="width: 100%"></span></span><span class="cifra">92</span></dd></div>
+  <div><dt>Cuenta fácil: un arreglo tocó sus ficheros</dt><dd><span class="pista"><span class="barra" style="width: 75%"></span></span><span class="cifra">69 · 75&nbsp;%</span></dd></div>
+  <div><dt>Cuenta buena: el arreglo lo nombra</dt><dd><span class="pista"><span class="barra" style="width: 21.7%"></span></span><span class="cifra">20 · 22&nbsp;%</span></dd></div>
+  <div class="destacada"><dt>Cuenta buena, tras leer cada arreglo</dt><dd><span class="pista"><span class="barra" style="width: 17.4%"></span></span><span class="cifra">16 · 17&nbsp;%</span></dd></div>
+</dl>
+</figure>
+
 | Medida | Los cinco repositorios | El que lleva número en cada PR |
 |---|---|---|
 | PR de agentes con código | 346 | 92 |

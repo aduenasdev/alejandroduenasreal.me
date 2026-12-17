@@ -2,6 +2,7 @@
 titulo: "Quién para a un agente: 1.184 tareas medidas"
 descripcion: "Medí quién cierra cada tarea en un mes de trabajo con un agente de código. El 87 % las cierra él mismo: por eso «hecho» no es la última palabra."
 fecha: 2026-11-30
+actualizada: 2026-12-17
 slug: quien-para-a-un-agente
 tipo: analisis
 serie: Agentes en producción
@@ -27,13 +28,16 @@ repositorio de esta web: una fila por sesión, solo con recuentos, sin rutas, si
 
 ## Quién cierra la tarea
 
-| Cómo acabó la tarea | Tareas | % |
-|---|---|---|
-| El agente la da por terminada | 1.030 | 87,0 |
-| El agente se para a preguntarme algo | 134 | 11,3 |
-| La interrumpo yo a mitad | 13 | 1,1 |
-| La corta una regla (permiso o bloqueo) | 5 | 0,4 |
-| Le digo que no a una acción y ahí queda | 2 | 0,2 |
+<figure class="grafico">
+<figcaption>Cómo acabaron las 1.184 tareas. Cada barra es su parte del total.</figcaption>
+<dl>
+  <div class="destacada"><dt>El agente la da por terminada</dt><dd><span class="pista"><span class="barra" style="width: 87%"></span></span><span class="cifra">1.030 · 87,0&nbsp;%</span></dd></div>
+  <div><dt>El agente se para a preguntarme algo</dt><dd><span class="pista"><span class="barra" style="width: 11.3%"></span></span><span class="cifra">134 · 11,3&nbsp;%</span></dd></div>
+  <div><dt>La interrumpo yo a mitad</dt><dd><span class="pista"><span class="barra" style="width: 1.1%"></span></span><span class="cifra">13 · 1,1&nbsp;%</span></dd></div>
+  <div><dt>La corta una regla (permiso o bloqueo)</dt><dd><span class="pista"><span class="barra" style="width: 0.4%"></span></span><span class="cifra">5 · 0,4&nbsp;%</span></dd></div>
+  <div><dt>Le digo que no a una acción y ahí queda</dt><dd><span class="pista"><span class="barra" style="width: 0.2%"></span></span><span class="cifra">2 · 0,2&nbsp;%</span></dd></div>
+</dl>
+</figure>
 
 Casi nueve de cada diez tareas las cierra el agente diciendo que ya está. Y no tiene nada de malo: es para lo que lo
 uso. Lo que significa es otra cosa: **ese «hecho» es una opinión del agente, no una comprobación.** Si nada lo
