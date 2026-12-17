@@ -1,7 +1,7 @@
 ---
 titulo: "MCP dentro del arnés: qué pondría según lo que busques"
 descripcion: "Un servidor MCP le da al agente herramientas fuera del repositorio. Cinco cosas que se suelen querer y qué pondría en cada una: su coste y lo que no arregla."
-fecha: 2026-12-23
+fecha: 2026-12-17
 slug: mcp-dentro-del-arnes
 tipo: guia
 serie: Agentes en producción
@@ -150,10 +150,6 @@ lo dice su anotación.
   personal de nadie.
 - **Confirmación después de leer fuera.** Si la sesión ha leído contenido externo, cualquier acción que envíe algo la
   confirma una persona.
-
-En [FTChart](https://ftchart.com/), IA clínica para médicos, los guardrails van en esa línea: los datos del paciente se
-tokenizan antes de llegar a un modelo remoto, la salida del modelo se sanea como entrada no fiable y una persona revisa
-cada nota de IA antes de archivarla.
 
 **Lo que cuesta.** Fricción: flujos partidos en dos sesiones y más confirmaciones.
 
