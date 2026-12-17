@@ -16,9 +16,9 @@ trama de puntos y grano, sin texto y sin metadatos, generadas con Gemini (Nano B
 - **`src/assets/blog/ficha-tecnica-de-un-ingeniero.webp`** (1344×756, 100 KB): sobre una mesa, una hoja técnica hecha
   solo de bloques, barras y una curva junto a un componente electrónico de tres patas, con hilos de puntos que unen sus
   bloques con un servidor, una lupa y un archivador.
-- **`src/assets/blog/mismas-barreras-personas-y-agentes.webp`** (1344×756, 126 KB): una persona y un robot avanzan por
-  dos carriles paralelos y pasan por los mismos controles (libro abierto ante un pórtico, torniquete, caja fuerte, mesa
-  con lupa y arco verde) antes de juntarse en un solo carril.
+- **`src/assets/blog/mismas-barreras-personas-y-agentes.webp`** (1344×756, 80 KB): un robot y una persona avanzan por
+  dos carriles paralelos y pasan por los mismos controles (puerta con libro abierto, torniquete, caja fuerte, mesa con
+  lupa y arco verde) antes de juntarse en un solo carril.
 - **`src/assets/blog/agentes-de-codigo-en-90-dias.webp`** (1344×756, 125 KB): un pedestal con regla y gráfico de barras
   precede a tres terrazas escalonadas con banderín verde, donde equipos de personas y robots crecen dentro de un recinto
   vallado.
