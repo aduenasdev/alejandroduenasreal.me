@@ -96,12 +96,13 @@ Imprimir la portada SHALL dar un CV en blanco y negro, sin decoración, en 3 pá
 - **THEN** salen 3 páginas como mucho, con el contacto bajo el titular y sin foto, cintas, preguntas ni botones
 
 ### Requirement: Contenido publicable
-La portada MUST NOT nombrar al empleador actual, sus productos, sus webs o sus clientes, ni inventar puestos ni
-poner una ciudad. De los clientes, solo FTChart.
+La portada MUST NOT nombrar los productos, las webs ni los clientes del empleador actual, ni inventar puestos ni poner
+una ciudad. El nombre del empleador sí se dice, como pide `identidad`. Solo FTChart, Vaquify y el proyecto propio
+soberquant pueden nombrarse y enlazarse.
 
 #### Scenario: Revisión del contenido
 - **WHEN** Alejandro revisa la vista previa de un PR
-- **THEN** la portada no nombra al empleador actual ni a clientes distintos de FTChart, y el puesto actual es el del CV
+- **THEN** la portada no nombra productos, webs ni clientes del empleador actual, no enlaza más proyectos que FTChart, Vaquify y soberquant, y el puesto actual es el del CV
 
 ### Requirement: Atribución
 El pie de todas las páginas SHALL llevar la atribución del diseño con su enlace.
