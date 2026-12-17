@@ -6,6 +6,7 @@ slug: agentes-de-codigo-en-90-dias
 tipo: guia
 serie: Agentes en producción
 etiquetas: [agentes, adopción, equipos, métricas, plan]
+cierre: "¿Estás haciendo algo parecido en tu equipo y quieres contrastarlo?"
 borrador: false
 ---
 
@@ -91,5 +92,3 @@ Parar no es abandonar: se corrige la barrera que falló, se prueba y se retoma l
 
 El fondo es el mismo que en [Las mismas barreras para personas y agentes](/blog/mismas-barreras-personas-y-agentes/):
 un agente entra en el equipo como entraría una persona nueva, con reglas, permisos acotados y alguien que revisa.
-
-Si estás haciendo algo parecido en tu equipo y quieres contrastarlo, [hablemos](/#hablemos).

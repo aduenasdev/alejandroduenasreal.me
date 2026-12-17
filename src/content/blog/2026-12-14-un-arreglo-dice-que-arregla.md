@@ -2,12 +2,14 @@
 titulo: "Un arreglo tiene que decir qué arregla: 346 PR de agentes, medidos"
 descripcion: "En el repositorio con número en cada PR (92), la cuenta fácil dice que hubo que arreglar el 75 % de los PR de mis agentes; leyendo los arreglos, el 17 %."
 fecha: 2026-12-14
+actualizada: 2026-12-17
 slug: un-arreglo-dice-que-arregla
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/un-arreglo-dice-que-arregla.webp
 portadaAlt: "Ilustración isométrica: una rejilla de losas grises; cuatro losas verdes están unidas por un arco verde a la única losa que arreglan, que lleva su misma marca, y por hilos grises de puntos a las vecinas que solo comparten ficheros."
 etiquetas: [agentes, calidad, métricas, pull requests, Claude Code]
+cierre: "¿Tu equipo trabaja con agentes y quiere saber cuánto de lo que fusiona vuelve?"
 borrador: false
 ---
 
@@ -103,5 +105,3 @@ pequeños casi no vuelven.
 - **Las 30 parejas leídas no se pueden repetir exactas.** La muestra no guardó semilla ni la lista de las parejas.
 - **14 PR tocaron más de 100 ficheros** y GitHub solo da los 100 primeros. Afecta solo a la cuenta fácil.
 - **El 17 % es del repositorio con número en cada PR.** En los demás no sé la cifra, y eso es justo lo que cambio.
-
-Si tu equipo trabaja con agentes y quiere saber cuánto de lo que fusiona vuelve, [hablemos](/#hablemos).

@@ -2,9 +2,11 @@
 titulo: La ficha técnica de un ingeniero
 descripcion: Por qué mi web funciona como una hoja de datos. Cada cifra dice de dónde sale y si está medida o declarada; lo que no se puede comprobar no aparece.
 fecha: 2026-11-23
+actualizada: 2026-12-17
 slug: ficha-tecnica-de-un-ingeniero
 tipo: opinion
 etiquetas: [cifras con fuente, métricas, agentes, transparencia]
+cierre: "¿Hace falta en tu equipo llevar agentes a producción sin perder el control?"
 borrador: false
 ---
 
@@ -81,4 +83,4 @@ se produce. En un equipo, la respuesta no es pedir fe, sino lo mismo que pido a 
 
 Es la regla que aplico a cualquier sistema de IA que construyo:
 **[si no hay fuente, no hay respuesta](/blog/hola-soy-alejandro/).** Esta web es la prueba más pequeña que puedo
-enseñar entera. Si en tu equipo hace falta llevar agentes a producción sin perder el control, [hablemos](/#hablemos).
+enseñar entera.

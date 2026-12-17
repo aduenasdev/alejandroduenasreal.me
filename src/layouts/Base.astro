@@ -16,6 +16,8 @@ interface Props {
   tipoOg?: 'website' | 'article';
   /** RSS que se anuncia en <head>. */
   rss?: { titulo: string; href: string };
+  /** Imagen para compartir propia (URL absoluta); sin ella, la de la web. */
+  imagen?: { url: string; ancho: number; alto: number; alt: string };
 }
 
 const {
@@ -25,11 +27,12 @@ const {
   jsonLd,
   tipoOg = 'website',
   rss,
+  imagen,
 } = Astro.props;
 
 const tituloCompleto = titulo ? `${titulo} · ${perfil.nombre}` : `${perfil.nombre} · ${perfil.rol}`;
 const canonica = new URL(Astro.url.pathname, Astro.site).href;
-const imagenOg = urlOg(Astro.site!);
+const og = imagen ?? { url: urlOg(Astro.site!), ancho: 1200, alto: 630, alt: `${perfil.nombre} · ${perfil.rol}` };
 const esInicio = Astro.url.pathname === '/';
 
 const menu: { texto: string; href: string }[] = [
@@ -77,14 +80,14 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
     <meta property="og:title" content={tituloCompleto} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonica} />
-    <meta property="og:image" content={imagenOg} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${perfil.nombre} · ${perfil.rol}`} />
+    <meta property="og:image" content={og.url} />
+    <meta property="og:image:width" content={String(og.ancho)} />
+    <meta property="og:image:height" content={String(og.alto)} />
+    <meta property="og:image:alt" content={og.alt} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={tituloCompleto} />
     <meta name="twitter:description" content={descripcion} />
-    <meta name="twitter:image" content={imagenOg} />
+    <meta name="twitter:image" content={og.url} />
 
     <Font cssVariable="--font-titular" preload={[{ weight: 600, style: 'normal' }]} />
     <Font cssVariable="--font-texto" preload={[{ weight: 400, style: 'normal' }]} />

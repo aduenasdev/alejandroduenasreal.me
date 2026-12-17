@@ -10,9 +10,9 @@ export const publicadas = async () =>
 export const urlEntrada = (e: Entrada) => `${rutaBlog}${e.data.slug}/`;
 export const minutosLectura = (texto = '') => Math.max(1, Math.round(texto.split(/\s+/).filter(Boolean).length / 220));
 
-/** Fecha corta: «lun 23 nov». */
+/** Fecha corta, con año: «23 nov 2026». */
 export const fechaCorta = (d: Date) =>
-  new Intl.DateTimeFormat(textos.locale, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
+  new Intl.DateTimeFormat(textos.locale, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
     .format(d)
     .replace(/[,.]/g, '');
 /** Fecha larga: «23 de noviembre de 2026». */
@@ -28,6 +28,8 @@ export const comprobarReglas = async () => {
   const slugs = new Set<string>();
   for (const e of todas) {
     if (slugs.has(e.data.slug)) throw new Error(`Blog: el slug «${e.data.slug}» está repetido.`);
+    if (e.data.actualizada && e.data.actualizada < e.data.fecha)
+      throw new Error(`Blog: «${e.data.slug}» tiene \`actualizada\` anterior a \`fecha\`.`);
     slugs.add(e.data.slug);
   }
   return todas;

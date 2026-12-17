@@ -2,12 +2,14 @@
 titulo: "Lo que vuelve de un subagente: 40 delegaciones medidas"
 descripcion: "Medí 40 subagentes de mis sesiones reales de Claude Code. Cargaron una mediana de 118.500 tokens y devolvieron unos 1.880. Y cuándo delegar no ahorra nada."
 fecha: 2026-11-28
+actualizada: 2026-12-17
 slug: lo-que-vuelve-de-un-subagente
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/lo-que-vuelve-de-un-subagente.webp
 portadaAlt: "Ilustración risográfica en verde y gris: un archivo enorme de estanterías y una sola nota pequeña que viaja por un camino de puntos hasta un escritorio."
 etiquetas: [agentes, subagentes, contexto, Claude Code, métricas]
+cierre: "¿Tú también mides cómo trabajan tus agentes?"
 borrador: false
 ---
 
@@ -96,5 +98,3 @@ Hay dos detalles que cambian la cuenta:
 
 Son datos de trabajo real, no de un experimento: sirven para ver el orden de magnitud, no para comparar con y sin
 subagente.
-
-Si tú también mides cómo trabajan tus agentes, [hablemos](/#hablemos).

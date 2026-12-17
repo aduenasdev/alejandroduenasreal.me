@@ -2,12 +2,14 @@
 titulo: "La calidad no la pone el bucle: 812 comprobaciones de un agente, medidas"
 descripcion: "Un agente para cuando deja de pedir herramientas, no cuando el trabajo está bien. Medí qué comprueba el arnés que le pongo alrededor y por dónde se escapa."
 fecha: 2026-12-07
+actualizada: 2026-12-17
 slug: la-calidad-no-la-pone-el-bucle
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/la-calidad-no-la-pone-el-bucle.webp
 portadaAlt: "Ilustración isométrica: una figura camina en un bucle en el centro, rodeada por tres murallas con una puerta cada una, y una hoja de trabajo sale por las tres puertas."
 etiquetas: [agentes, calidad, tests, hooks, Claude Code]
+cierre: "¿Tu equipo trabaja con agentes y quiere saber qué comprueba de verdad su arnés?"
 borrador: false
 ---
 
@@ -114,5 +116,3 @@ Las dos últimas las cuento en [Las mismas barreras para personas y agentes](/bl
 - **Aparté las sesiones de prueba** de mis propias reglas, que no eran trabajo.
 - **Solo cuentan las sesiones principales**, no los subagentes, que medí en
   [Lo que vuelve de un subagente](/blog/lo-que-vuelve-de-un-subagente/).
-
-Si tu equipo trabaja con agentes y quiere saber qué comprueba de verdad su arnés, [hablemos](/#hablemos).

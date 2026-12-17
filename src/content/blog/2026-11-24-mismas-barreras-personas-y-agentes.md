@@ -2,9 +2,11 @@
 titulo: Las mismas barreras para personas y agentes
 descripcion: "Lo que hace seguro dejar trabajar a un agente de código no es el modelo, son las barreras que lo rodean: las mismas que ya pones a las personas."
 fecha: 2026-11-24
+actualizada: 2026-12-17
 slug: mismas-barreras-personas-y-agentes
 tipo: guia
 etiquetas: [agentes, revisión de código, permisos, especificación, métricas]
+cierre: "¿Quieres contrastarlo con lo que pasa en tu equipo?"
 borrador: false
 ---
 
@@ -91,5 +93,3 @@ agente pasa por ellas. Mi apuesta es que fallará en tres sitios:
 - los permisos, porque el agente usa los del desarrollador;
 - los secretos, porque nadie mira lo que escribe;
 - la revisión, porque se fusiona sin leer «porque lo ha hecho la IA».
-
-Si quieres contrastarlo con lo que pasa en tu equipo, [hablemos](/#hablemos).
