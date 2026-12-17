@@ -51,11 +51,14 @@ const fechaCorta = (iso: string) =>
   new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const numero = (valor: number | null | undefined, unidad = '') =>
   valor === null || valor === undefined ? '—' : `${String(valor).replace('.', ',')}${unidad}`;
+// La mediana llega en décimas de hora: por debajo de una hora se lee mejor en minutos aproximados.
+const duracion = (horas: number | null | undefined) =>
+  horas === null || horas === undefined ? '—' : horas < 1 ? `≈ ${Math.round(horas * 60)} min` : numero(horas, ' h');
 const m = medido.agentes;
 const cifras = [
   { valor: numero(m.fusionados), que: 'PR fusionados', detalle: 'todos preparados por un agente y fusionados por mí' },
   { valor: numero(m.porcentaje_con_especificacion, ' %'), que: 'con especificación de OpenSpec', detalle: 'propuesta, specs y tareas en el mismo PR' },
-  { valor: numero(m.horas_hasta_fusionar_mediana, ' h'), que: 'hasta fusionar (mediana)', detalle: 'desde que se abre el PR hasta mi merge' },
+  { valor: duracion(m.horas_hasta_fusionar_mediana), que: 'hasta fusionar (mediana)', detalle: 'desde que se abre el PR hasta mi merge' },
   { valor: numero(m.commits_tras_abrir_mediana), que: 'commits de corrección por PR (mediana)', detalle: 'subidos después de abrir el PR' },
   { valor: numero(m.revertidos), que: 'PR revertidos después', detalle: 'lo más parecido a la tasa de fallos de DORA' },
   { valor: numero(m.cerrados_sin_fusionar), que: 'PR cerrados sin fusionar', detalle: 'trabajo que no llegó a entrar' },
@@ -209,9 +212,10 @@ const nota = [
       <a href={`${repo}/blob/main/scripts/metricas.py`} class="underline decoration-senal underline-offset-4 dia:decoration-enlace">scripts/metricas.py</a>,
       y cualquiera puede contrastarlas con{' '}
       <a href={`${repo}/pulls?q=is%3Apr+is%3Amerged`} class="underline decoration-senal underline-offset-4 dia:decoration-enlace">los PR fusionados</a>.
-      La mediana hasta fusionar es baja porque casi todos los PR son cambios pequeños, y los reviso en la vista previa y en
-      el diff en cuanto el agente los abre. No es una revisión de horas ni la presento como tal: lo que impide fusionar algo
-      roto son las comprobaciones de la CI, no el tiempo que tarde yo.
+      La mediana hasta fusionar es baja porque casi todos los PR son cambios pequeños. Desde el 22 de noviembre de 2026
+      los fusiono en otra sesión, nunca en la que se abrió el PR, después de mirar la vista previa y el diff. Aun así, no
+      es una revisión de horas ni la presento como tal: lo que impide fusionar algo roto son las comprobaciones de la CI,
+      no el tiempo que tarde yo.
     </p>
   </section>
 
@@ -320,7 +324,7 @@ const nota = [
       </div>
     </div>
     <p class="creditos mt-6 max-w-[70ch] text-[14px] text-tinta-3">
-      Composición basada en <a href={atribucion.url} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="noopener" set:text={atribucion.obra} />, de {atribucion.autor} (Figma Community), con licencia
+      Composición basada en <a href={atribucion.url} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="noopener" set:text={atribucion.obra} />, de {atribucion.autor} (Figma Community), con licencia{' '}
       <a href={atribucion.licenciaUrl} class="underline decoration-borde underline-offset-4 hover:decoration-senal" rel="license noopener" set:text={atribucion.licencia} />. {atribucion.cambios}
     </p>
   </section>

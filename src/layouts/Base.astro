@@ -133,7 +133,19 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
       <!-- Móvil y tableta: el mismo menú en una fila compacta bajo la marca -->
       <nav aria-label="Principal (compacto)" class="menu-compacto w-full lg:hidden">
         <ul class="flex flex-wrap gap-x-5 gap-y-1.5 font-display text-[14px] font-semibold">
-          {menu.map((m) => <li><a href={m.href} class="text-tinta-2 no-underline hover:text-tinta">{m.texto}</a></li>)}
+          {
+            menu.map((m) => (
+              <li>
+                <a
+                  href={m.href}
+                  class="text-tinta-2 no-underline hover:text-tinta"
+                  aria-current={m.href === '/' && esInicio ? 'page' : Astro.url.pathname === m.href ? 'page' : undefined}
+                >
+                  {m.texto}
+                </a>
+              </li>
+            ))
+          }
         </ul>
       </nav>
     </header>

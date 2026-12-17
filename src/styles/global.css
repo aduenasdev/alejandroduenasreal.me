@@ -94,8 +94,8 @@ html:not(.js) .solo-js { display: none !important; }
 .cifra > span > span { height: 1em; }
 .t-barra { transition: width .6s cubic-bezier(.2,.8,.2,1); }
 @media (min-width: 1024px) {
-  .trayectoria.con-js .capitulo:not(.proximo) { opacity: .45; transition: opacity .4s, border-color .4s; }
-  .trayectoria.con-js .capitulo.proximo { opacity: .6; transition: opacity .4s; }
+  .trayectoria.con-js .capitulo:not(.proximo) { opacity: .8; transition: opacity .4s, border-color .4s; }
+  .trayectoria.con-js .capitulo.proximo { opacity: .8; transition: opacity .4s; }
   .trayectoria.con-js .capitulo[data-activo] { opacity: 1; }
   .trayectoria.con-js .capitulo:not(.proximo)[data-activo] { border-color: var(--tinta-3); }
 }
