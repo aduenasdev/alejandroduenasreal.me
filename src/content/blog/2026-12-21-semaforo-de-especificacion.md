@@ -1,5 +1,5 @@
 ---
-titulo: "Cuánta especificación necesita cada cambio: un semáforo, probado en 50 PR"
+titulo: "Cuánta especificación necesita cada cambio: un semáforo, aplicado hacia atrás a 50 PR"
 descripcion: "Pasé por un semáforo de cuatro niveles los 50 PR de un mes de esta web, hechos con agentes y OpenSpec: qué sobró, qué faltó y dónde falló la regla."
 fecha: 2026-12-21
 slug: semaforo-de-especificacion
@@ -39,9 +39,12 @@ automáticas de cada PR) a partir de los ficheros y las líneas que toca el PR (
 | Nivel | Cuándo | Qué lleva |
 |---|---|---|
 | 0 · nada | Documentación, formato, dependencias o hasta 20 líneas de código | Nada |
-| 1 · ficha | Un arreglo o un cambio pequeño | Una ficha en el PR: el problema y cómo se comprueba |
+| 1 · ficha | De 21 a 300 líneas de código, en 10 ficheros o menos | Una ficha en el PR: el problema y cómo se comprueba |
 | 2 · especificación | Más de 300 líneas o de 10 ficheros de código | Un cambio de OpenSpec, validado antes de programar y archivado al fusionar |
-| 3 · zona roja | Datos, seguridad, pagos, infraestructura, CI | Lo del nivel 2, más un diseño con alternativas y vuelta atrás, aprobado antes de programar |
+| 3 · zona roja | Datos, seguridad, pagos, infraestructura, CI | Lo del nivel 2, más un diseño con alternativas y plan de reversión, aprobado antes de programar |
+
+Al contar líneas, el comprobador deja fuera la propia especificación (OpenSpec), el Markdown, la documentación, los
+lockfiles y las pruebas. Si contara la especificación, escribir más subiría el nivel que decide cuánta hay que escribir.
 
 La ficha de nivel 1 no es otro documento: son unas líneas en la descripción del propio PR. Así habría quedado la de
 un cambio real de esta web, el que quitó el tope de una nota por semana (#26):
@@ -49,8 +52,10 @@ un cambio real de esta web, el que quitó el tope de una nota por semana (#26):
 ```text
 Nivel de especificación: 1
 Problema: el build falla si dos notas caen en la misma semana, aunque las dos estén listas.
-CUANDO hay dos notas con fechas de la misma semana y slugs distintos ENTONCES el build publica las dos.
-CUANDO dos notas comparten slug ENTONCES el build falla y dice cuál.
+CUANDO hay dos notas con fechas de la misma semana y slugs distintos,
+ENTONCES el build publica las dos.
+CUANDO dos notas comparten slug,
+ENTONCES el build falla y dice cuál.
 ```
 
 Para el nivel 2 uso [OpenSpec](https://github.com/Fission-AI/OpenSpec), porque es ligero, vive en el repositorio y
@@ -103,14 +108,15 @@ están en el repositorio de esta web. Los PR son públicos: cualquiera puede rep
 **40 de los 50 cambios (el 80 %) no necesitaban más que una ficha en el PR.** Salvo uno, los hice todos con un
 cambio de OpenSpec. En 17 escribí además requisitos y escenarios en OpenSpec que el semáforo por defecto no pedía: en
 el nivel 0 no pide nada, y en el 1 basta la ficha. Por ejemplo, cambiar el título de un capítulo (#39) o añadir los
-iconos para los buscadores (#18).
+iconos para los buscadores (#18). Fueron 330 líneas de requisitos y escenarios, una mediana de 14 por PR: poco texto,
+pero cada línea hay que escribirla, leerla al revisar y mantenerla. El tiempo que costó no lo tengo medido.
 
 **Faltó en 2.** Dos PR de nivel 2 entraron sin requisitos: el primero de todos, que montaba el proyecto, y la nota
 [Un arreglo tiene que decir qué arregla](/blog/un-arreglo-dice-que-arregla/), que traía dos scripts, el de la medida
 y el de su portada, con 411 líneas entre los dos.
 
 **La zona roja, a medias.** Los 4 PR de nivel 3 tocaban la CI y los 4 llevaron requisitos y escenarios. Solo uno
-incluyó un diseño con alternativas y vuelta atrás, y en ninguno quedó escrita una aprobación del diseño antes de
+incluyó un diseño con alternativas y plan de reversión, y en ninguno quedó escrita una aprobación del diseño antes de
 programar: los aprobé todos al revisar y fusionar el PR.
 
 ## Dónde falló el semáforo
@@ -151,6 +157,12 @@ mismas barreras para personas y agentes.
 
 Y cuando la regla se equivoca, como aquí con Astro 7 o con la analítica, no se discute en cada PR: el tech lead
 ajusta la política en su propio PR, y desde ese momento la CI la aplica a todos por igual.
+
+Falta una salida de emergencia, o el primer incidente se lleva la política por delante. Un arreglo urgente en la zona
+roja, un viernes por la noche, no puede esperar a un diseño aprobado. Yo lo dejaría así: entra con «urgente» en el
+título, lo aprueba quien esté de guardia, el PR explica por qué no esperó, y el diseño y la especificación llegan en
+otro PR en los dos días laborables siguientes. En esta web ya existe la primera parte: solo un arreglo urgente de
+producción, con «urgente» en el título, se fusiona sin esperar a otra sesión.
 
 ## Límites de estos datos
 
