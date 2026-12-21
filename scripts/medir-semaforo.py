@@ -10,7 +10,7 @@ Necesita `gh` con sesión en GitHub; solo usa la biblioteca estándar de Python.
 Qué hace con cada PR fusionado (sin bots):
 - Calcula el **nivel mínimo** con la política por defecto de abajo, a partir de los ficheros y las líneas del diff:
   0 sin especificación · 1 ficha en el PR · 2 cambio de OpenSpec · 3 además diseño y aprobación previa.
-- Mira qué hizo de verdad con OpenSpec:
+- Mira qué hizo de verdad con OpenSpec (y cuenta las líneas añadidas en los `specs/` de su propio cambio):
   - «con specs»: crea su propio cambio (un `proposal.md` nuevo) y trae requisitos y escenarios (`specs/`);
   - «sin specs»: crea su propio cambio, pero sin `specs/` (`skip_specs`);
   - «ninguno»: no crea un cambio propio (renombrar al archivar o corregir uno anterior no cuenta).
@@ -93,12 +93,14 @@ def ficheros_del_pr(repo: str, numero: int, cabeza: str) -> list[dict]:
         pagina += 1
 
 
-def openspec_propio(ficheros: list[dict]) -> str:
-    nuevos = [f["filename"] for f in ficheros if f["status"] == "added" and f["filename"].startswith("openspec/changes/")]
-    carpetas = {r.removesuffix("/proposal.md") for r in nuevos if r.endswith("/proposal.md")}
+def openspec_propio(ficheros: list[dict]) -> tuple[str, int]:
+    """Qué hizo el PR con OpenSpec y cuántas líneas de requisitos y escenarios (``specs/`` de su propio cambio) trajo."""
+    nuevos = [f for f in ficheros if f["status"] == "added" and f["filename"].startswith("openspec/changes/")]
+    carpetas = {f["filename"].removesuffix("/proposal.md") for f in nuevos if f["filename"].endswith("/proposal.md")}
     if not carpetas:
-        return "ninguno"
-    return "con specs" if any(r.startswith(c + "/specs/") for c in carpetas for r in nuevos) else "sin specs"
+        return "ninguno", 0
+    specs = [f for f in nuevos if any(f["filename"].startswith(c + "/specs/") for c in carpetas)]
+    return ("con specs" if specs else "sin specs"), sum(f["additions"] for f in specs)
 
 
 def main() -> None:
@@ -121,8 +123,9 @@ def main() -> None:
         ficheros = ficheros_del_pr(repo, pr["number"], pr["headRefOid"])
         cambios = [(f["filename"], f["additions"] + f["deletions"]) for f in ficheros]
         nivel, motivo = nivel_minimo(cambios)
+        openspec, lineas_specs = openspec_propio(ficheros)
         filas.append({"pr": pr["number"], "fusionado": pr["mergedAt"][:10], "nivel": nivel, "motivo": motivo,
-                      "openspec": openspec_propio(ficheros), "lineas": sum(n for _, n in cambios),
+                      "openspec": openspec, "lineas_specs": lineas_specs, "lineas": sum(n for _, n in cambios),
                       "ficheros": len(cambios)})
 
     if not filas:
@@ -133,6 +136,8 @@ def main() -> None:
     print("OpenSpec propio:", dict(collections.Counter(f["openspec"] for f in filas)))
     for (n, o), k in sorted(collections.Counter((f["nivel"], f["openspec"]) for f in filas).items()):
         print(f"  nivel {n}  {o:10} {k}")
+    de_mas = [f for f in filas if f["nivel"] <= 1 and f["openspec"] == "con specs"]
+    print(f"Nivel 0 o 1 con specs: {len(de_mas)} PR, {sum(f['lineas_specs'] for f in de_mas)} líneas de requisitos y escenarios")
     for f in filas:
         if f["nivel"] >= 2 or f["openspec"] == "ninguno":
             print(f"  #{f['pr']}: nivel {f['nivel']}, {f['openspec']}, {f['motivo']}")
