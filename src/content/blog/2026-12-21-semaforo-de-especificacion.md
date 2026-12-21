@@ -5,9 +5,11 @@ fecha: 2026-12-21
 slug: semaforo-de-especificacion
 tipo: analisis
 serie: Agentes en producción
+portada: ../../assets/blog/semaforo-de-especificacion.webp
+portadaAlt: "Ilustración isométrica: una cinta de cajas pasa junto a un semáforo de cuatro luces y se abre en cuatro carriles que luego vuelven a unirse. Por el primero pasan muchas cajas pequeñas bajo un arco libre; en el segundo, cada caja recibe una ficha; en el tercero, un taco de hojas; en el cuarto se detienen ante una barrera a rayas junto a una persona que revisa un plano."
 etiquetas: [OpenSpec, especificación, agentes, revisión, CI, liderazgo técnico]
 cierre: "¿Tu equipo trabaja con agentes y especifica todo por costumbre o nada por prisa?"
-borrador: true
+borrador: false
 ---
 
 Con agentes, escribir código es barato. Lo caro es saber qué hay que escribir y comprobar que se hizo. Por eso
