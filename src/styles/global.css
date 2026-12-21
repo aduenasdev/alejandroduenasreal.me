@@ -84,8 +84,8 @@ html:not(.js) .solo-js { display: none !important; }
 /* ── Cintas ─────────────────────────────────────────────── */
 .cinta { font-family: var(--font-titular), ui-sans-serif, sans-serif; font-weight: 600; font-size: 19px; white-space: nowrap; }
 @media (min-width: 768px) { .cinta { font-size: 24px; } }
-.pista { display: flex; width: max-content; animation: cinta 40s linear infinite; }
-.pista-inversa { animation-duration: 46s; animation-direction: reverse; }
+.cinta-pista { display: flex; width: max-content; animation: cinta 40s linear infinite; }
+.cinta-pista-inversa { animation-duration: 46s; animation-direction: reverse; }
 @keyframes cinta { from { transform: translateX(0); } to { transform: translateX(-25%); } }
 
 /* ── Trayectoria ────────────────────────────────────────── */
@@ -118,6 +118,8 @@ html.js .respuesta:not(.activa) { display: none; }
 .articulo-cuerpo code { background: var(--fondo-2); border: 1px solid var(--borde); border-radius: 6px; padding: .1em .35em; font-size: .88em; }
 .articulo-cuerpo pre { overflow-x: auto; background: var(--fondo-2); border: 1px solid var(--borde); border-radius: 14px; padding: 1em 1.2em; font-size: 15px; line-height: 1.55; }
 .articulo-cuerpo pre code { background: none; border: 0; padding: 0; }
+/* Los bloques `text` son prosa con formato (una ficha, un mensaje): parten las líneas en vez de desplazarse. */
+.articulo-cuerpo pre[data-language="text"] { white-space: pre-wrap; overflow-wrap: break-word; }
 .articulo-cuerpo blockquote { border-left: 3px solid var(--color-senal); padding-left: 1em; color: var(--tinta-2); }
 .articulo-cuerpo table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
 .articulo-cuerpo th, .articulo-cuerpo td { border-bottom: 1px solid var(--borde); padding: .5em .7em; text-align: left; }
