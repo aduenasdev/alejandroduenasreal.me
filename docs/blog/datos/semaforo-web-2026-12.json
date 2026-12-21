@@ -1,0 +1,452 @@
+[
+ {
+  "pr": 1,
+  "fusionado": "2026-11-21",
+  "nivel": 2,
+  "motivo": "412 líneas de código en 13 ficheros",
+  "openspec": "sin specs",
+  "lineas": 7274,
+  "ficheros": 22
+ },
+ {
+  "pr": 2,
+  "fusionado": "2026-11-21",
+  "nivel": 3,
+  "motivo": "toca la zona roja: .github/workflows/ci-cd.yml",
+  "openspec": "con specs",
+  "lineas": 317,
+  "ficheros": 9
+ },
+ {
+  "pr": 3,
+  "fusionado": "2026-11-21",
+  "nivel": 2,
+  "motivo": "846 líneas de código en 14 ficheros",
+  "openspec": "con specs",
+  "lineas": 1047,
+  "ficheros": 18
+ },
+ {
+  "pr": 4,
+  "fusionado": "2026-11-21",
+  "nivel": 2,
+  "motivo": "327 líneas de código en 13 ficheros",
+  "openspec": "con specs",
+  "lineas": 501,
+  "ficheros": 18
+ },
+ {
+  "pr": 5,
+  "fusionado": "2026-11-21",
+  "nivel": 2,
+  "motivo": "349 líneas de código en 7 ficheros",
+  "openspec": "con specs",
+  "lineas": 466,
+  "ficheros": 11
+ },
+ {
+  "pr": 6,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 127,
+  "ficheros": 4
+ },
+ {
+  "pr": 7,
+  "fusionado": "2026-11-21",
+  "nivel": 2,
+  "motivo": "215 líneas de código en 14 ficheros",
+  "openspec": "con specs",
+  "lineas": 390,
+  "ficheros": 22
+ },
+ {
+  "pr": 11,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 8236,
+  "ficheros": 6
+ },
+ {
+  "pr": 12,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "ninguno",
+  "lineas": 10,
+  "ficheros": 7
+ },
+ {
+  "pr": 13,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 68,
+  "ficheros": 9
+ },
+ {
+  "pr": 14,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 49,
+  "ficheros": 5
+ },
+ {
+  "pr": 16,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 30,
+  "ficheros": 4
+ },
+ {
+  "pr": 18,
+  "fusionado": "2026-11-21",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 37,
+  "ficheros": 7
+ },
+ {
+  "pr": 20,
+  "fusionado": "2026-11-22",
+  "nivel": 3,
+  "motivo": "toca la zona roja: .github/workflows/ci-cd.yml",
+  "openspec": "con specs",
+  "lineas": 549,
+  "ficheros": 10
+ },
+ {
+  "pr": 21,
+  "fusionado": "2026-11-22",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 121,
+  "ficheros": 4
+ },
+ {
+  "pr": 23,
+  "fusionado": "2026-11-22",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 80,
+  "ficheros": 8
+ },
+ {
+  "pr": 24,
+  "fusionado": "2026-11-22",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 30,
+  "ficheros": 4
+ },
+ {
+  "pr": 25,
+  "fusionado": "2026-11-22",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 44,
+  "ficheros": 4
+ },
+ {
+  "pr": 26,
+  "fusionado": "2026-11-22",
+  "nivel": 1,
+  "motivo": "26 líneas de código",
+  "openspec": "con specs",
+  "lineas": 132,
+  "ficheros": 13
+ },
+ {
+  "pr": 27,
+  "fusionado": "2026-11-24",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 135,
+  "ficheros": 4
+ },
+ {
+  "pr": 28,
+  "fusionado": "2026-11-27",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 37,
+  "ficheros": 4
+ },
+ {
+  "pr": 29,
+  "fusionado": "2026-11-28",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 50,
+  "ficheros": 6
+ },
+ {
+  "pr": 31,
+  "fusionado": "2026-11-28",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 57,
+  "ficheros": 5
+ },
+ {
+  "pr": 32,
+  "fusionado": "2026-11-28",
+  "nivel": 1,
+  "motivo": "158 líneas de código",
+  "openspec": "sin specs",
+  "lineas": 660,
+  "ficheros": 8
+ },
+ {
+  "pr": 33,
+  "fusionado": "2026-11-28",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 38,
+  "ficheros": 5
+ },
+ {
+  "pr": 35,
+  "fusionado": "2026-11-30",
+  "nivel": 1,
+  "motivo": "127 líneas de código",
+  "openspec": "sin specs",
+  "lineas": 1468,
+  "ficheros": 6
+ },
+ {
+  "pr": 36,
+  "fusionado": "2026-12-03",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 128,
+  "ficheros": 4
+ },
+ {
+  "pr": 37,
+  "fusionado": "2026-12-03",
+  "nivel": 1,
+  "motivo": "32 líneas de código",
+  "openspec": "con specs",
+  "lineas": 99,
+  "ficheros": 9
+ },
+ {
+  "pr": 39,
+  "fusionado": "2026-12-03",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 42,
+  "ficheros": 6
+ },
+ {
+  "pr": 40,
+  "fusionado": "2026-12-07",
+  "nivel": 1,
+  "motivo": "165 líneas de código",
+  "openspec": "sin specs",
+  "lineas": 2091,
+  "ficheros": 6
+ },
+ {
+  "pr": 41,
+  "fusionado": "2026-12-07",
+  "nivel": 1,
+  "motivo": "123 líneas de código",
+  "openspec": "sin specs",
+  "lineas": 161,
+  "ficheros": 7
+ },
+ {
+  "pr": 42,
+  "fusionado": "2026-12-14",
+  "nivel": 2,
+  "motivo": "411 líneas de código en 3 ficheros",
+  "openspec": "sin specs",
+  "lineas": 764,
+  "ficheros": 8
+ },
+ {
+  "pr": 43,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 269,
+  "ficheros": 6
+ },
+ {
+  "pr": 44,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "32 líneas de código",
+  "openspec": "con specs",
+  "lineas": 158,
+  "ficheros": 11
+ },
+ {
+  "pr": 45,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 113,
+  "ficheros": 11
+ },
+ {
+  "pr": 46,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "100 líneas de código",
+  "openspec": "con specs",
+  "lineas": 302,
+  "ficheros": 21
+ },
+ {
+  "pr": 47,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "61 líneas de código",
+  "openspec": "con specs",
+  "lineas": 133,
+  "ficheros": 9
+ },
+ {
+  "pr": 48,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "35 líneas de código",
+  "openspec": "con specs",
+  "lineas": 175,
+  "ficheros": 17
+ },
+ {
+  "pr": 49,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 143,
+  "ficheros": 9
+ },
+ {
+  "pr": 50,
+  "fusionado": "2026-12-17",
+  "nivel": 3,
+  "motivo": "toca la zona roja: .github/workflows/enlaces-externos.yml",
+  "openspec": "con specs",
+  "lineas": 248,
+  "ficheros": 15
+ },
+ {
+  "pr": 51,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "84 líneas de código",
+  "openspec": "con specs",
+  "lineas": 149,
+  "ficheros": 9
+ },
+ {
+  "pr": 52,
+  "fusionado": "2026-12-17",
+  "nivel": 1,
+  "motivo": "69 líneas de código",
+  "openspec": "con specs",
+  "lineas": 142,
+  "ficheros": 6
+ },
+ {
+  "pr": 53,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 44,
+  "ficheros": 4
+ },
+ {
+  "pr": 54,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 45,
+  "ficheros": 4
+ },
+ {
+  "pr": 55,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 55,
+  "ficheros": 6
+ },
+ {
+  "pr": 56,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 56,
+  "ficheros": 6
+ },
+ {
+  "pr": 57,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 65,
+  "ficheros": 11
+ },
+ {
+  "pr": 58,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "con specs",
+  "lineas": 80,
+  "ficheros": 7
+ },
+ {
+  "pr": 59,
+  "fusionado": "2026-12-17",
+  "nivel": 0,
+  "motivo": "cambio pequeño o solo documentación y dependencias",
+  "openspec": "sin specs",
+  "lineas": 38,
+  "ficheros": 4
+ },
+ {
+  "pr": 60,
+  "fusionado": "2026-12-17",
+  "nivel": 3,
+  "motivo": "toca la zona roja: .github/workflows/ci-cd.yml",
+  "openspec": "con specs",
+  "lineas": 969,
+  "ficheros": 15
+ }
+]
