@@ -133,15 +133,15 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
         </button>
         <a href="/#hablemos" class="pildora pildora-llena hidden md:inline-flex">Hablemos</a>
       </div>
-      <!-- Móvil y tableta: el mismo menú en una fila compacta bajo la marca -->
+      <!-- Móvil y tableta: el mismo menú bajo la marca, entero: si no cabe en una fila, ocupa dos -->
       <nav aria-label="Principal (compacto)" class="menu-compacto w-full lg:hidden">
-        <ul class="desplazable-x -mx-1 flex scroll-px-8 gap-x-5 overflow-x-auto whitespace-nowrap px-1 py-1.5 font-display text-[14px] font-semibold">
+        <ul class="flex flex-wrap gap-x-5 gap-y-1 whitespace-nowrap font-display text-[14px] font-semibold">
           {
             menu.map((m) => (
               <li>
                 <a
                   href={m.href}
-                  class="text-tinta-2 no-underline hover:text-tinta"
+                  class="inline-block py-1 text-tinta-2 no-underline hover:text-tinta"
                   aria-current={m.href === '/' && esInicio ? 'page' : Astro.url.pathname === m.href ? 'page' : undefined}
                 >
                   {m.texto}
@@ -188,11 +188,6 @@ menu.push({ texto: 'Cómo se hace', href: '/como-se-hace/' });
           localStorage.setItem('tema', dia ? 'dia' : 'noche');
         } catch {}
         pinta();
-      });
-
-      // Menú compacto: el enlace que recibe el foco con el teclado se ve entero, aunque esté en la parte desplazada
-      document.querySelector('.menu-compacto ul')?.addEventListener('focusin', (e) => {
-        (e.target as HTMLElement).scrollIntoView({ block: 'nearest', inline: 'nearest' });
       });
     </script>
   </body>

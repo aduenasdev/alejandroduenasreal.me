@@ -121,11 +121,17 @@ html.js .respuesta:not(.activa) { display: none; }
 /* Los bloques `text` son prosa con formato (una ficha, un mensaje): parten las líneas en vez de desplazarse. */
 .articulo-cuerpo pre[data-language="text"] { white-space: pre-wrap; overflow-wrap: break-word; }
 .articulo-cuerpo blockquote { border-left: 3px solid var(--color-senal); padding-left: 1em; color: var(--tinta-2); }
-.articulo-cuerpo table { width: 100%; border-collapse: collapse; font-size: 16px; display: block; overflow-x: auto; }
+.articulo-cuerpo .tabla { overflow-x: auto; }
+.articulo-cuerpo table { width: 100%; border-collapse: collapse; font-size: 16px; }
 .articulo-cuerpo th, .articulo-cuerpo td { border-bottom: 1px solid var(--borde); padding: .5em .7em; text-align: left; }
-/* Cabecera con fondo propio y filas alternas: la tabla se lee también de día, donde el borde casi no se ve. */
-.articulo-cuerpo th { background: color-mix(in srgb, var(--borde) 45%, var(--fondo-2)); font-weight: 700; border-bottom-color: var(--tinta-3); }
-.articulo-cuerpo tbody tr:nth-child(even) { background: var(--fondo-2); }
+@media (max-width: 480px) {
+  .articulo-cuerpo table { font-size: 15px; }
+  .articulo-cuerpo th, .articulo-cuerpo td { padding-inline: .5em; }
+}
+/* Cabecera con fondo propio y filas alternas: la tabla se lee también de día, donde el borde casi no se ve. Los fondos son
+   translúcidos para que se vea debajo la sombra de «queda contenido». */
+.articulo-cuerpo th { background: color-mix(in srgb, var(--tinta) 9%, transparent); font-weight: 700; border-bottom-color: var(--tinta-3); }
+.articulo-cuerpo tbody tr:nth-child(even) { background: color-mix(in srgb, var(--tinta) 4%, transparent); }
 /* Gráficos de las notas: una fila por medida, con nombre, barra y cifra. HTML y CSS, sin JavaScript: el texto se lee a
    cualquier ancho y los colores siguen al tema. Gris de contexto (--prod) y un solo verde (--ia) en la fila que importa. */
 .articulo-cuerpo .grafico { margin-block: 2em; }
@@ -148,15 +154,20 @@ html.js .respuesta:not(.activa) { display: none; }
     radial-gradient(farthest-side at 50% 100%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) bottom / 100% 16px no-repeat scroll,
     var(--tarjeta);
 }
-.desplazable-x {
-  scrollbar-width: none;
-  background:
-    linear-gradient(to right, var(--fondo) 30%, transparent) left / 40px 100% no-repeat local,
-    linear-gradient(to left, var(--fondo) 30%, transparent) right / 40px 100% no-repeat local,
-    radial-gradient(farthest-side at 0 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) left / 14px 100% no-repeat scroll,
-    radial-gradient(farthest-side at 100% 50%, color-mix(in srgb, var(--tinta) 22%, transparent), transparent) right / 14px 100% no-repeat scroll;
+.articulo-cuerpo .tabla, .articulo-cuerpo pre {
+  --tapa: var(--fondo); --sombra: color-mix(in srgb, var(--tinta) 35%, transparent);
+  background-image:
+    linear-gradient(to right, var(--tapa) 40%, transparent),
+    linear-gradient(to left, var(--tapa) 40%, transparent),
+    linear-gradient(to right, var(--sombra), transparent),
+    linear-gradient(to left, var(--sombra), transparent);
+  background-position: left, right, left, right;
+  background-size: 56px 100%, 56px 100%, 22px 100%, 22px 100%;
+  background-repeat: no-repeat;
+  background-attachment: local, local, scroll, scroll;
 }
-.desplazable-x::-webkit-scrollbar { display: none; }
+/* El código va siempre sobre el fondo oscuro de su tema (github-dark), también de día. */
+.articulo-cuerpo pre { --tapa: #24292e; --sombra: rgb(237 239 238 / .35); }
 @media (forced-colors: active) {
   .grafico .barra { forced-color-adjust: none; background: CanvasText; }
   .grafico .destacada .barra { background: Highlight; }
