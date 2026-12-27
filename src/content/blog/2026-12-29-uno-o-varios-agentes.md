@@ -6,7 +6,7 @@ slug: uno-o-varios-agentes
 tipo: analisis
 serie: Agentes en producción
 portada: ../../assets/blog/uno-o-varios-agentes.webp
-portadaAlt: "Ilustración isométrica: una plataforma grande con una persona en su mesa y, unidas a ella por caminos de puntos por los que viaja una hoja, tres pequeñas con una figura cada una: entre pilas de papel, ante un arco de control y junto a unos bloques a medio montar."
+portadaAlt: "Ilustración isométrica: una figura grande trabaja en una mesa llena de papeles y bloques, sobre una plataforma que ocupa casi toda la escena. A la derecha, unidos por caminos de puntos, tres encargos pequeños: un libro abierto, una lupa con una marca de verificación y una ventana de código con dos bloques."
 etiquetas: [agentes, subagentes, multiagente, Claude Code, métricas]
 cierre: "¿Tu equipo trabaja con agentes y quiere saber cuándo le compensa delegar?"
 borrador: false
@@ -140,7 +140,7 @@ que hago. No he medido si con ellas sale mejor.
 
 - **Una persona, una herramienta y un mes.** Mis proyectos y mi forma de trabajar, no un experimento.
 - **Sin comparación.** No repetí ninguna tarea con y sin subagentes, que es justo lo que pide la guía antes de quitar
-  uno. Las cifras dicen cuándo delegué y cuánto costó, no si acerté.
+  uno. Las cifras dicen cuándo delegué y cuántos tokens se llevó, no si acerté.
 - **La finalidad es mía.** La saqué de la descripción de cada encargo con reglas sencillas. «Investigar o redactar» es
   lo que no encaja en las otras reglas, así que puede llevar trabajo de otro tipo.
 - **Tokens, no euros.** El precio cambia con el modelo y con cuánto es caché, y no lo he calculado.
