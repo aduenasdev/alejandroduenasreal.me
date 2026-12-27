@@ -8,13 +8,17 @@ contactarle), con pruebas comprobables y sin contenido que no pueda publicarse.
 ## Requirements
 
 ### Requirement: Presentación inmediata
-La portada SHALL mostrar, sin hacer scroll en escritorio: la etiqueta «Abierto a conversaciones · LLMOps y
-plataforma», el H1 «Hola, soy Alejandro. Diseño y opero agentes de IA en producción.», el párrafo de entrada,
-«Hablemos», «Ver mi trabajo» y la tarjeta de la foto.
+La portada SHALL mostrar, sin hacer scroll en móvil, tableta y escritorio: el nombre, la ubicación («Valencia · remoto o
+híbrido»), el estado («Abierto a liderazgo técnico e IA aplicada»), el H1 que fija `identidad`, el párrafo de entrada y
+los botones «Escríbeme» y «Ver mi trabajo». En escritorio SHALL verse también la tarjeta de la foto.
 
 #### Scenario: Escritorio
 - **WHEN** se abre a 1440×900
 - **THEN** se ven todos esos elementos sin hacer scroll
+
+#### Scenario: Móvil pequeño
+- **WHEN** se abre a 360×740 o a 390×844
+- **THEN** los botones «Escríbeme» y «Ver mi trabajo» se ven enteros sin hacer scroll
 
 ### Requirement: Orden de secciones
 La portada SHALL seguir este orden: Portada, Cintas, Qué hago, Cómo trabajo, Trayectoria, Trabajo, Preguntas,
@@ -96,9 +100,9 @@ Imprimir la portada SHALL dar un CV en blanco y negro, sin decoración, en 3 pá
 - **THEN** salen 3 páginas como mucho, con el contacto bajo el titular y sin foto, cintas, preguntas ni botones
 
 ### Requirement: Contenido publicable
-La portada MUST NOT nombrar los productos, las webs ni los clientes del empleador actual, ni inventar puestos ni poner
-una ciudad. El nombre del empleador sí se dice, como pide `identidad`. Solo FTChart, Vaquify y el proyecto propio
-soberquant pueden nombrarse y enlazarse.
+La portada MUST NOT nombrar los productos, las webs ni los clientes del empleador actual, ni inventar puestos ni dar
+una dirección: la ubicación es la ciudad, Valencia. El nombre del empleador sí se dice, como pide `identidad`. Solo
+FTChart, Vaquify y el proyecto propio soberquant pueden nombrarse y enlazarse.
 
 #### Scenario: Revisión del contenido
 - **WHEN** Alejandro revisa la vista previa de un PR
@@ -112,12 +116,12 @@ El pie de todas las páginas SHALL llevar la atribución del diseño con su enla
 - **THEN** el pie enlaza a `https://www.figma.com/community/file/1325338426202374850`
 
 ### Requirement: Datos estructurados
-La portada SHALL llevar JSON-LD `Person` con nombre, `jobTitle`, URL, imagen, país (`ES`, sin ciudad), `sameAs`
+La portada SHALL llevar JSON-LD `Person` con nombre, `jobTitle`, URL, imagen, ciudad y país (`Valencia`, `ES`), `sameAs`
 (LinkedIn y GitHub) y `knowsAbout`.
 
 #### Scenario: Validar el JSON-LD
 - **WHEN** se lee el `<script type="application/ld+json">` de la portada
-- **THEN** es JSON válido de tipo `Person` y `address` solo tiene `addressCountry: "ES"`
+- **THEN** es JSON válido de tipo `Person` y `address` solo tiene `addressLocality: "Valencia"` y `addressCountry: "ES"`
 
 ### Requirement: Capítulos atenuados legibles
 En escritorio, los capítulos de la trayectoria que no están en el centro MAY atenuarse, pero su texto MUST seguir
@@ -150,10 +154,14 @@ El JSON-LD `Person` de la portada SHALL llevar `worksFor` con el nombre del empl
 - **WHEN** se lee el JSON-LD de `/`
 - **THEN** `worksFor.name` es «Pangeanic», `worksFor` no tiene `url` y `hasCredential` tiene cinco elementos con `url`
 
-### Requirement: Menú compacto en una línea
-En móvil y tableta, el menú compacto SHALL ocupar una sola línea. Si no cabe, se desplaza en horizontal, y el enlace
-que recibe el foco con el teclado MUST verse entero.
+### Requirement: Menú compacto entero
+En móvil y tableta, el menú compacto SHALL enseñar todos sus enlaces a la vez, sin desplazamiento horizontal. Si no caben
+en una línea, SHALL ocupar dos como mucho. Cada enlace MUST medir al menos 24 px de alto.
 
-#### Scenario: Móvil con teclado
-- **WHEN** se abre `/blog/` a 390 px y se recorre el menú con Tab
-- **THEN** el menú mide una línea de alto y cada enlace con foco queda entero dentro del menú
+#### Scenario: Móvil
+- **WHEN** se abre `/blog/` a 360 px o a 390 px
+- **THEN** se ven enteros los seis enlaces, también «Notas» y «Cómo se hace», en dos líneas como mucho
+
+#### Scenario: Tableta
+- **WHEN** se abre `/blog/` a 768 px
+- **THEN** los seis enlaces caben en una línea
