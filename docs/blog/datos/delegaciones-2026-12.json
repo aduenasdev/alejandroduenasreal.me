@@ -1,0 +1,1751 @@
+{
+ "periodo": [
+  "2026-11-21",
+  "2026-12-20"
+ ],
+ "sesiones": [
+  {
+   "tokens": 559305519,
+   "sin_cache_leida": 7935023,
+   "salida": 914882,
+   "subagentes": 1,
+   "tokens_sub": 2672717
+  },
+  {
+   "tokens": 451791940,
+   "sin_cache_leida": 8126031,
+   "salida": 1174302,
+   "subagentes": 5,
+   "tokens_sub": 4290786
+  },
+  {
+   "tokens": 420953025,
+   "sin_cache_leida": 3967205,
+   "salida": 607226,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 417239292,
+   "sin_cache_leida": 4359049,
+   "salida": 559500,
+   "subagentes": 1,
+   "tokens_sub": 337534
+  },
+  {
+   "tokens": 311050886,
+   "sin_cache_leida": 3264151,
+   "salida": 826781,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 259438709,
+   "sin_cache_leida": 4348389,
+   "salida": 1164372,
+   "subagentes": 18,
+   "tokens_sub": 17239044
+  },
+  {
+   "tokens": 258161486,
+   "sin_cache_leida": 3491252,
+   "salida": 637518,
+   "subagentes": 18,
+   "tokens_sub": 216318723
+  },
+  {
+   "tokens": 161774088,
+   "sin_cache_leida": 1421218,
+   "salida": 261847,
+   "subagentes": 4,
+   "tokens_sub": 317225
+  },
+  {
+   "tokens": 161090064,
+   "sin_cache_leida": 1274532,
+   "salida": 169195,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 151903622,
+   "sin_cache_leida": 3048081,
+   "salida": 697119,
+   "subagentes": 12,
+   "tokens_sub": 4490360
+  },
+  {
+   "tokens": 148679320,
+   "sin_cache_leida": 1287363,
+   "salida": 198362,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 110876386,
+   "sin_cache_leida": 1289728,
+   "salida": 294999,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 109571063,
+   "sin_cache_leida": 1819039,
+   "salida": 353180,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 105507724,
+   "sin_cache_leida": 1449142,
+   "salida": 311052,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 97640593,
+   "sin_cache_leida": 1464171,
+   "salida": 264114,
+   "subagentes": 1,
+   "tokens_sub": 8998978
+  },
+  {
+   "tokens": 96385068,
+   "sin_cache_leida": 686959,
+   "salida": 156952,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 88638895,
+   "sin_cache_leida": 2720045,
+   "salida": 305298,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 81467428,
+   "sin_cache_leida": 1458947,
+   "salida": 228428,
+   "subagentes": 3,
+   "tokens_sub": 89349741
+  },
+  {
+   "tokens": 63249959,
+   "sin_cache_leida": 1312156,
+   "salida": 182960,
+   "subagentes": 1,
+   "tokens_sub": 20151
+  },
+  {
+   "tokens": 62323745,
+   "sin_cache_leida": 1282356,
+   "salida": 383440,
+   "subagentes": 4,
+   "tokens_sub": 7145821
+  },
+  {
+   "tokens": 60886402,
+   "sin_cache_leida": 767899,
+   "salida": 140707,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 58128890,
+   "sin_cache_leida": 1161625,
+   "salida": 106299,
+   "subagentes": 1,
+   "tokens_sub": 15018
+  },
+  {
+   "tokens": 57625188,
+   "sin_cache_leida": 1375861,
+   "salida": 367140,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 50832082,
+   "sin_cache_leida": 752204,
+   "salida": 280898,
+   "subagentes": 1,
+   "tokens_sub": 1016105
+  },
+  {
+   "tokens": 45587606,
+   "sin_cache_leida": 501213,
+   "salida": 116450,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 42041944,
+   "sin_cache_leida": 658054,
+   "salida": 99867,
+   "subagentes": 1,
+   "tokens_sub": 42224
+  },
+  {
+   "tokens": 39152301,
+   "sin_cache_leida": 589157,
+   "salida": 175897,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 35716727,
+   "sin_cache_leida": 411569,
+   "salida": 74080,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 30106862,
+   "sin_cache_leida": 677787,
+   "salida": 135465,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 28994527,
+   "sin_cache_leida": 452695,
+   "salida": 92725,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 27339167,
+   "sin_cache_leida": 421146,
+   "salida": 74293,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 25116959,
+   "sin_cache_leida": 779205,
+   "salida": 131931,
+   "subagentes": 4,
+   "tokens_sub": 195040
+  },
+  {
+   "tokens": 18597929,
+   "sin_cache_leida": 698835,
+   "salida": 97620,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 17322189,
+   "sin_cache_leida": 324482,
+   "salida": 63924,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 17309913,
+   "sin_cache_leida": 477534,
+   "salida": 61419,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 17008962,
+   "sin_cache_leida": 398498,
+   "salida": 57999,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 16611996,
+   "sin_cache_leida": 596340,
+   "salida": 193580,
+   "subagentes": 5,
+   "tokens_sub": 5035968
+  },
+  {
+   "tokens": 16291520,
+   "sin_cache_leida": 428468,
+   "salida": 93409,
+   "subagentes": 2,
+   "tokens_sub": 5229694
+  },
+  {
+   "tokens": 15505524,
+   "sin_cache_leida": 407017,
+   "salida": 43683,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 15382443,
+   "sin_cache_leida": 365380,
+   "salida": 135651,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 14186898,
+   "sin_cache_leida": 276411,
+   "salida": 75171,
+   "subagentes": 2,
+   "tokens_sub": 111339
+  },
+  {
+   "tokens": 13801925,
+   "sin_cache_leida": 340910,
+   "salida": 38538,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 13484796,
+   "sin_cache_leida": 584332,
+   "salida": 163332,
+   "subagentes": 11,
+   "tokens_sub": 8031840
+  },
+  {
+   "tokens": 13414156,
+   "sin_cache_leida": 489577,
+   "salida": 60895,
+   "subagentes": 1,
+   "tokens_sub": 17664
+  },
+  {
+   "tokens": 12804611,
+   "sin_cache_leida": 308530,
+   "salida": 62391,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 12247936,
+   "sin_cache_leida": 373155,
+   "salida": 95692,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 12076161,
+   "sin_cache_leida": 385092,
+   "salida": 40040,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 11812180,
+   "sin_cache_leida": 270948,
+   "salida": 43824,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 10534823,
+   "sin_cache_leida": 364312,
+   "salida": 38949,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 9994871,
+   "sin_cache_leida": 199754,
+   "salida": 43895,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 9521255,
+   "sin_cache_leida": 237300,
+   "salida": 36898,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 9185119,
+   "sin_cache_leida": 235871,
+   "salida": 55088,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 8999883,
+   "sin_cache_leida": 829716,
+   "salida": 20568,
+   "subagentes": 1,
+   "tokens_sub": 516673
+  },
+  {
+   "tokens": 8878328,
+   "sin_cache_leida": 294727,
+   "salida": 25208,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 8100844,
+   "sin_cache_leida": 261704,
+   "salida": 36688,
+   "subagentes": 4,
+   "tokens_sub": 897187
+  },
+  {
+   "tokens": 6784618,
+   "sin_cache_leida": 234033,
+   "salida": 57241,
+   "subagentes": 1,
+   "tokens_sub": 23695
+  },
+  {
+   "tokens": 6595364,
+   "sin_cache_leida": 209069,
+   "salida": 21712,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 6284128,
+   "sin_cache_leida": 183342,
+   "salida": 38402,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 5985724,
+   "sin_cache_leida": 176933,
+   "salida": 40945,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 5806795,
+   "sin_cache_leida": 209567,
+   "salida": 25639,
+   "subagentes": 1,
+   "tokens_sub": 75589
+  },
+  {
+   "tokens": 5416638,
+   "sin_cache_leida": 152332,
+   "salida": 21415,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 5238775,
+   "sin_cache_leida": 148914,
+   "salida": 18360,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 4695503,
+   "sin_cache_leida": 197970,
+   "salida": 58961,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 4557274,
+   "sin_cache_leida": 189431,
+   "salida": 41798,
+   "subagentes": 1,
+   "tokens_sub": 10064
+  },
+  {
+   "tokens": 3909739,
+   "sin_cache_leida": 286011,
+   "salida": 86408,
+   "subagentes": 4,
+   "tokens_sub": 397580
+  },
+  {
+   "tokens": 3285819,
+   "sin_cache_leida": 221683,
+   "salida": 7850,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 3212896,
+   "sin_cache_leida": 164433,
+   "salida": 33538,
+   "subagentes": 6,
+   "tokens_sub": 10768214
+  },
+  {
+   "tokens": 3173247,
+   "sin_cache_leida": 128557,
+   "salida": 12814,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 3038919,
+   "sin_cache_leida": 128013,
+   "salida": 30351,
+   "subagentes": 1,
+   "tokens_sub": 65134
+  },
+  {
+   "tokens": 3022910,
+   "sin_cache_leida": 82039,
+   "salida": 12874,
+   "subagentes": 1,
+   "tokens_sub": 20441
+  },
+  {
+   "tokens": 2226147,
+   "sin_cache_leida": 147966,
+   "salida": 16978,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 2118813,
+   "sin_cache_leida": 182377,
+   "salida": 11612,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 1697179,
+   "sin_cache_leida": 106242,
+   "salida": 10447,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 1581468,
+   "sin_cache_leida": 139869,
+   "salida": 8767,
+   "subagentes": 1,
+   "tokens_sub": 35614
+  },
+  {
+   "tokens": 1331582,
+   "sin_cache_leida": 141201,
+   "salida": 11319,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 1296578,
+   "sin_cache_leida": 93649,
+   "salida": 14324,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 1137414,
+   "sin_cache_leida": 96328,
+   "salida": 3973,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 924013,
+   "sin_cache_leida": 109671,
+   "salida": 6537,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 851399,
+   "sin_cache_leida": 53746,
+   "salida": 8380,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 790963,
+   "sin_cache_leida": 42097,
+   "salida": 5852,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 703876,
+   "sin_cache_leida": 46799,
+   "salida": 4248,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 638275,
+   "sin_cache_leida": 44164,
+   "salida": 2566,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 593971,
+   "sin_cache_leida": 56831,
+   "salida": 3859,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 482491,
+   "sin_cache_leida": 30883,
+   "salida": 1971,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 455073,
+   "sin_cache_leida": 114438,
+   "salida": 3521,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 416469,
+   "sin_cache_leida": 59866,
+   "salida": 1204,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 396446,
+   "sin_cache_leida": 48443,
+   "salida": 8992,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 264350,
+   "sin_cache_leida": 37176,
+   "salida": 2227,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 255801,
+   "sin_cache_leida": 37002,
+   "salida": 2286,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 250645,
+   "sin_cache_leida": 67006,
+   "salida": 2360,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 244065,
+   "sin_cache_leida": 33939,
+   "salida": 2098,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 238385,
+   "sin_cache_leida": 32555,
+   "salida": 1559,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 178062,
+   "sin_cache_leida": 33153,
+   "salida": 372,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 169600,
+   "sin_cache_leida": 58293,
+   "salida": 1452,
+   "subagentes": 1,
+   "tokens_sub": 768874
+  },
+  {
+   "tokens": 166270,
+   "sin_cache_leida": 28345,
+   "salida": 1222,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 124558,
+   "sin_cache_leida": 29566,
+   "salida": 134,
+   "subagentes": 0,
+   "tokens_sub": 0
+  },
+  {
+   "tokens": 119474,
+   "sin_cache_leida": 29353,
+   "salida": 1140,
+   "subagentes": 0,
+   "tokens_sub": 0
+  }
+ ],
+ "subagentes": [
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 2364494,
+   "sin_cache_leida": 240921,
+   "salida": 60527
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1160123,
+   "sin_cache_leida": 153421,
+   "salida": 33720
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1825844,
+   "sin_cache_leida": 498566,
+   "salida": 85110
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 2561905,
+   "sin_cache_leida": 209488,
+   "salida": 55417
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1629783,
+   "sin_cache_leida": 174067,
+   "salida": 39232
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1226065,
+   "sin_cache_leida": 202841,
+   "salida": 57516
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 46687,
+   "sin_cache_leida": 17458,
+   "salida": 3954
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 132701,
+   "sin_cache_leida": 81385,
+   "salida": 12038
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 116526,
+   "sin_cache_leida": 67188,
+   "salida": 8796
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 21311,
+   "sin_cache_leida": 17389,
+   "salida": 2625
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 1313962,
+   "sin_cache_leida": 149027,
+   "salida": 36409
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 1074702,
+   "sin_cache_leida": 146976,
+   "salida": 37879
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 885837,
+   "sin_cache_leida": 143132,
+   "salida": 40474
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 824484,
+   "sin_cache_leida": 114887,
+   "salida": 35581
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 936983,
+   "sin_cache_leida": 145472,
+   "salida": 40255
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 274186,
+   "sin_cache_leida": 111229,
+   "salida": 7103
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 4955508,
+   "sin_cache_leida": 205409,
+   "salida": 19605
+  },
+  {
+   "fecha": "2026-12-04",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 352964,
+   "sin_cache_leida": 71943,
+   "salida": 6885
+  },
+  {
+   "fecha": "2026-12-04",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 234622,
+   "sin_cache_leida": 71003,
+   "salida": 7168
+  },
+  {
+   "fecha": "2026-12-04",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 299244,
+   "sin_cache_leida": 73326,
+   "salida": 7570
+  },
+  {
+   "fecha": "2026-12-03",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 10357,
+   "sin_cache_leida": 6445,
+   "salida": 590
+  },
+  {
+   "fecha": "2026-12-03",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 20441,
+   "sin_cache_leida": 16557,
+   "salida": 1373
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "fork",
+   "modelo": "inherit",
+   "finalidad": "implementar",
+   "tokens": 48549154,
+   "sin_cache_leida": 1292797,
+   "salida": 127681
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "fork",
+   "modelo": "inherit",
+   "finalidad": "implementar",
+   "tokens": 22101747,
+   "sin_cache_leida": 1461759,
+   "salida": 47810
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "fork",
+   "modelo": "inherit",
+   "finalidad": "implementar",
+   "tokens": 18698840,
+   "sin_cache_leida": 564486,
+   "salida": 55433
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 2561286,
+   "sin_cache_leida": 283142,
+   "salida": 35177
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 16581123,
+   "sin_cache_leida": 1150510,
+   "salida": 110786
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 2025287,
+   "sin_cache_leida": 272813,
+   "salida": 27960
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 7845619,
+   "sin_cache_leida": 370947,
+   "salida": 73832
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3711487,
+   "sin_cache_leida": 170061,
+   "salida": 27489
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 18962382,
+   "sin_cache_leida": 567220,
+   "salida": 94072
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 8863303,
+   "sin_cache_leida": 387699,
+   "salida": 61518
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "Plan",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 2494246,
+   "sin_cache_leida": 169526,
+   "salida": 21415
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 8025953,
+   "sin_cache_leida": 383082,
+   "salida": 51164
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 20006441,
+   "sin_cache_leida": 1055150,
+   "salida": 113292
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 104062904,
+   "sin_cache_leida": 2626591,
+   "salida": 233194
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3641048,
+   "sin_cache_leida": 338025,
+   "salida": 38974
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 2505288,
+   "sin_cache_leida": 286109,
+   "salida": 34283
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3899159,
+   "sin_cache_leida": 342758,
+   "salida": 43887
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3503890,
+   "sin_cache_leida": 252586,
+   "salida": 26830
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "implementar",
+   "tokens": 2994272,
+   "sin_cache_leida": 498302,
+   "salida": 51765
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 2503770,
+   "sin_cache_leida": 359377,
+   "salida": 35540
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 2131265,
+   "sin_cache_leida": 318512,
+   "salida": 35036
+  },
+  {
+   "fecha": "2026-12-03",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 10064,
+   "sin_cache_leida": 6194,
+   "salida": 499
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 2672717,
+   "sin_cache_leida": 168366,
+   "salida": 28954
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 15018,
+   "sin_cache_leida": 10829,
+   "salida": 1611
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 2278838,
+   "sin_cache_leida": 542312,
+   "salida": 57914
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 545572,
+   "sin_cache_leida": 199735,
+   "salida": 38586
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 1081530,
+   "sin_cache_leida": 483057,
+   "salida": 44170
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 832181,
+   "sin_cache_leida": 361832,
+   "salida": 47602
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 46039,
+   "sin_cache_leida": 32012,
+   "salida": 4716
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 63074,
+   "sin_cache_leida": 30866,
+   "salida": 3984
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 141999,
+   "sin_cache_leida": 43458,
+   "salida": 3323
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 686696,
+   "sin_cache_leida": 243849,
+   "salida": 30262
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 1083868,
+   "sin_cache_leida": 288746,
+   "salida": 38056
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 821179,
+   "sin_cache_leida": 238931,
+   "salida": 33300
+  },
+  {
+   "fecha": "2026-11-27",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 450864,
+   "sin_cache_leida": 146281,
+   "salida": 11694
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 285648,
+   "sin_cache_leida": 152227,
+   "salida": 17544
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 45760,
+   "sin_cache_leida": 41397,
+   "salida": 2681
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 481063,
+   "sin_cache_leida": 140421,
+   "salida": 12490
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 263265,
+   "sin_cache_leida": 144351,
+   "salida": 8863
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 85635,
+   "sin_cache_leida": 57764,
+   "salida": 5948
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 789988,
+   "sin_cache_leida": 176636,
+   "salida": 20954
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 270378,
+   "sin_cache_leida": 105392,
+   "salida": 14884
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 188924,
+   "sin_cache_leida": 82198,
+   "salida": 7058
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 360289,
+   "sin_cache_leida": 129568,
+   "salida": 13843
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 280966,
+   "sin_cache_leida": 82186,
+   "salida": 4268
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 434270,
+   "sin_cache_leida": 119169,
+   "salida": 14026
+  },
+  {
+   "fecha": "2026-11-22",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 1004174,
+   "sin_cache_leida": 371056,
+   "salida": 22843
+  },
+  {
+   "fecha": "2026-12-18",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 8998978,
+   "sin_cache_leida": 255913,
+   "salida": 31958
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 65134,
+   "sin_cache_leida": 61228,
+   "salida": 5091
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 516673,
+   "sin_cache_leida": 343828,
+   "salida": 14733
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 75589,
+   "sin_cache_leida": 71997,
+   "salida": 6545
+  },
+  {
+   "fecha": "2026-11-21",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 337534,
+   "sin_cache_leida": 122707,
+   "salida": 10744
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 42224,
+   "sin_cache_leida": 32368,
+   "salida": 3109
+  },
+  {
+   "fecha": "2026-12-04",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 20151,
+   "sin_cache_leida": 16089,
+   "salida": 3131
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 17664,
+   "sin_cache_leida": 7806,
+   "salida": 1305
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 35614,
+   "sin_cache_leida": 19083,
+   "salida": 4210
+  },
+  {
+   "fecha": "2026-11-30",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 23695,
+   "sin_cache_leida": 19812,
+   "salida": 2409
+  },
+  {
+   "fecha": "2026-11-28",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 35606,
+   "sin_cache_leida": 31441,
+   "salida": 9195
+  },
+  {
+   "fecha": "2026-11-28",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 33851,
+   "sin_cache_leida": 27024,
+   "salida": 12344
+  },
+  {
+   "fecha": "2026-11-28",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 63134,
+   "sin_cache_leida": 36059,
+   "salida": 1746
+  },
+  {
+   "fecha": "2026-11-28",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 62449,
+   "sin_cache_leida": 35704,
+   "salida": 1443
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "general-purpose",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 757053,
+   "sin_cache_leida": 199287,
+   "salida": 49690
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 30413,
+   "sin_cache_leida": 26753,
+   "salida": 1671
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "general-purpose",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 726492,
+   "sin_cache_leida": 181468,
+   "salida": 30416
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "general-purpose",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 967255,
+   "sin_cache_leida": 239818,
+   "salida": 59287
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "general-purpose",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1809573,
+   "sin_cache_leida": 269442,
+   "salida": 53178
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "general-purpose",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 1016105,
+   "sin_cache_leida": 109152,
+   "salida": 14362
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 6841893,
+   "sin_cache_leida": 375054,
+   "salida": 60786
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 237855,
+   "sin_cache_leida": 141965,
+   "salida": 14204
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 46226,
+   "sin_cache_leida": 41688,
+   "salida": 3238
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 19847,
+   "sin_cache_leida": 12596,
+   "salida": 1335
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 196363,
+   "sin_cache_leida": 62093,
+   "salida": 7347
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 268354,
+   "sin_cache_leida": 58747,
+   "salida": 5558
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 162982,
+   "sin_cache_leida": 50100,
+   "salida": 5645
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 210685,
+   "sin_cache_leida": 56816,
+   "salida": 7092
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3068541,
+   "sin_cache_leida": 157175,
+   "salida": 16123
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3619522,
+   "sin_cache_leida": 251438,
+   "salida": 18417
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 1332152,
+   "sin_cache_leida": 115879,
+   "salida": 41935
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 129609,
+   "sin_cache_leida": 33220,
+   "salida": 2836
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 199904,
+   "sin_cache_leida": 36630,
+   "salida": 3624
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 1990024,
+   "sin_cache_leida": 166558,
+   "salida": 11791
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 406554,
+   "sin_cache_leida": 77537,
+   "salida": 13774
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 554879,
+   "sin_cache_leida": 90168,
+   "salida": 20003
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "verificar",
+   "tokens": 3405897,
+   "sin_cache_leida": 187518,
+   "salida": 26097
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 210967,
+   "sin_cache_leida": 43489,
+   "salida": 3910
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 624180,
+   "sin_cache_leida": 83911,
+   "salida": 12678
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 237181,
+   "sin_cache_leida": 67577,
+   "salida": 10650
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 303347,
+   "sin_cache_leida": 66101,
+   "salida": 6682
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "revisor",
+   "modelo": "claude-sonnet-5-5",
+   "finalidad": "verificar",
+   "tokens": 317903,
+   "sin_cache_leida": 64529,
+   "salida": 10237
+  },
+  {
+   "fecha": "2026-12-06",
+   "tipo": "general-purpose",
+   "modelo": "claude-opus-5-5",
+   "finalidad": "investigar o redactar",
+   "tokens": 768874,
+   "sin_cache_leida": 92998,
+   "salida": 12491
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 149712,
+   "sin_cache_leida": 56471,
+   "salida": 12671
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 25989,
+   "sin_cache_leida": 18549,
+   "salida": 4712
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 157465,
+   "sin_cache_leida": 143032,
+   "salida": 20038
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 64414,
+   "sin_cache_leida": 36542,
+   "salida": 5479
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 27331,
+   "sin_cache_leida": 23049,
+   "salida": 3954
+  },
+  {
+   "fecha": "2026-12-07",
+   "tipo": "web-fetch",
+   "modelo": "claude-haiku-5-5",
+   "finalidad": "leer web",
+   "tokens": 84008,
+   "sin_cache_leida": 40005,
+   "salida": 8353
+  }
+ ]
+}
