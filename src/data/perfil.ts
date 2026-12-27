@@ -6,8 +6,9 @@ export const perfil = {
   nombreCorto: 'Alejandro Dueñas',
   rol: 'Agentes de IA en producción y LLMOps',                       // <title> y og:image:alt
   titulo: 'Machine Learning Developer · Arquitecto de IA y de Software', // jobTitle del JSON-LD (el del CV)
-  ubicacion: 'España · remoto o híbrido',
-  estado: 'Abierto a conversaciones',
+  ciudad: 'Valencia',
+  ubicacion: 'Valencia · remoto o híbrido',
+  estado: 'Abierto a liderazgo técnico e IA aplicada',
   correo: 'aduenasdev@gmail.com',
   linkedin: 'https://www.linkedin.com/in/aduenasdev',
   github: 'https://github.com/aduenasdev',
@@ -16,7 +17,7 @@ export const perfil = {
 
 // Meta description (≤ 160)
 export const descripcion =
-  'Machine Learning Developer en Pangeanic, también arquitecto de IA y de software: agentes de IA en producción con revisión, pruebas y evaluación.';
+  'Ingeniero sénior de IA y full-stack en Valencia. Llevo agentes de IA a producción con la calidad, el coste y los datos bajo control.';
 
 // Crédito que exige la licencia CC BY 4.0 de Figma Community: autor, enlace, licencia y cambios. Va en «Cómo se hace».
 export const atribucion = {
@@ -37,12 +38,10 @@ export const conocimientos = [
 ];
 
 export const portada = {
-  saludo: 'Hola, soy',
-  nombre: 'Alejandro.',
-  lineasTitular: ['Diseño cómo se trabaja con agentes de IA y llevo lo que se construye a producción.'],
-  insignia: 'LLMOps y plataforma',
+  titular: 'Llevo agentes de IA a producción con la calidad, el coste y los datos',
+  titularDestacado: 'bajo control.',
   entrada:
-    'Diseño cómo se trabaja con agentes de IA sin perder el control: cada cambio, lo escriba una persona o un agente, pasa por revisión, pruebas y evaluación antes de salir, y siempre hay vuelta atrás. 12 años construyendo software; hoy Machine Learning Developer en Pangeanic, donde también hago de arquitecto de IA y de software, y antes Team Leader de 6 equipos y más de 15 personas en una plataforma nacional con más de 45 M de pasajeros al año.',
+    'Ingeniero sénior de IA y full-stack, con 12 años construyendo software. Antes, Team Leader de 6 equipos y más de 15 personas en una plataforma con 45 M de pasajeros al año.',
   cintaUno: ['Agentes en producción', 'LLMOps', 'Evaluación', 'Observabilidad', 'Guardrails', 'Coste por petición', 'MCP', 'RAG'],
   cintaDos: ['AWS Bedrock', 'Azure OpenAI', 'Vertex AI', 'LiteLLM', 'Langfuse', 'Docker', 'CI/CD', 'Python', 'LangGraph', 'Next.js'],
 };
@@ -122,7 +121,7 @@ export const preguntas: { pregunta: string; respuesta: string; fuentes: { texto:
     respuesta: 'Licenciado en Ciencias de la Computación. En 2026: Machine Learning (DeepLearning.AI y Stanford), Google AI y dos especializaciones en agentes de IA. Todas se pueden verificar.',
     fuentes: [{ texto: 'Formación · certificados verificables', url: '#formacion' }, { texto: 'Machine Learning Specialization · Coursera', url: 'https://www.coursera.org/account/accomplishments/specialization/certificate/ZDQEGONHQ0H1' }] },
   { pregunta: '¿Dónde y cómo puede trabajar?',
-    respuesta: 'Desde España, en remoto o híbrido. Abierto a conversaciones ahora.',
+    respuesta: 'Desde Valencia, en remoto o híbrido. Abierto a puestos de liderazgo técnico e IA aplicada.',
     fuentes: [{ texto: 'Hablemos · contacto', url: '#hablemos' }] },
 ];
 
