@@ -25,7 +25,7 @@ const jsonLd = {
   url: perfil.sitio,
   image: urlOg(perfil.sitio),
   email: `mailto:${perfil.correo}`,
-  address: { '@type': 'PostalAddress', addressCountry: 'ES' },
+  address: { '@type': 'PostalAddress', addressLocality: perfil.ciudad, addressCountry: 'ES' },
   sameAs: [perfil.linkedin, perfil.github],
   knowsAbout: conocimientos,
   // El empleador, sin web: la web no enlaza a Pangeanic (AGENTS.md).
@@ -42,22 +42,22 @@ const jsonLd = {
 
 <Base jsonLd={jsonLd}>
   <!-- 1. Portada -->
-  <section class="portada contenedor grid items-center gap-12 pt-6 md:pt-10 lg:grid-cols-[1.25fr_.75fr] lg:gap-16" aria-labelledby="titular">
+  <section class="portada contenedor grid items-center gap-12 pt-1 md:pt-10 lg:grid-cols-[1.25fr_.75fr] lg:gap-16" aria-labelledby="titular">
     <div>
-      <p class="inline-flex items-center gap-2.5 rounded-full border border-borde px-4 py-2 font-display text-[13.5px] font-semibold text-tinta-2">
-        <span class="punto-vivo" aria-hidden="true"></span>{perfil.estado} · {portada.insignia}
+      <p class="ubicacion-portada font-display text-[12.5px] font-semibold tracking-[-.01em] text-tinta-2 md:text-[14.5px] md:tracking-normal">{perfil.nombre} · {perfil.ubicacion}</p>
+      <p class="estado-portada mt-3 inline-flex items-center gap-2 rounded-full border border-borde px-3 py-1.5 font-display text-[12.5px] font-semibold tracking-[-.01em] text-tinta-2 md:gap-2.5 md:px-4 md:py-2 md:text-[13.5px] md:tracking-normal">
+        <span class="punto-vivo shrink-0" aria-hidden="true"></span>{perfil.estado}
       </p>
-      <h1 id="titular" class="mt-6 font-display text-[clamp(34px,3.7vw,52px)] font-semibold leading-[1.1] tracking-[-.015em] text-balance">
-        {portada.saludo}{' '}
-        <span class="nombre text-senal dia:bg-[linear-gradient(transparent_60%,var(--color-senal)_60%)] dia:text-tinta">{portada.nombre}</span>
-        {portada.lineasTitular.map((l) => <><br />{' '}{l}</>)}
+      <h1 id="titular" class="mt-4 font-display text-[clamp(34px,3.7vw,52px)] font-semibold leading-[1.1] tracking-[-.015em] text-balance md:mt-6">
+        {portada.titular}{' '}
+        <span class="destacado text-senal dia:bg-[linear-gradient(transparent_60%,var(--color-senal)_60%)] dia:text-tinta">{portada.titularDestacado}</span>
       </h1>
       <p class="contacto-impreso hidden">
         {perfil.ubicacion} · {perfil.correo} · linkedin.com/in/aduenasdev · alejandroduenasreal.me
       </p>
-      <p class="mt-6 max-w-[54ch] text-[18px] text-tinta-2">{portada.entrada}</p>
-      <div class="acciones mt-8 flex flex-wrap gap-3">
-        <a href="#hablemos" class="pildora pildora-llena">Hablemos</a>
+      <p class="mt-4 max-w-[54ch] text-[17px] text-tinta-2 md:mt-6 md:text-[18px]">{portada.entrada}</p>
+      <div class="acciones mt-6 flex flex-wrap gap-3 md:mt-8">
+        <a href="#hablemos" class="pildora pildora-llena">Escríbeme</a>
         <a href="#trabajo" class="pildora">Ver mi trabajo</a>
       </div>
     </div>

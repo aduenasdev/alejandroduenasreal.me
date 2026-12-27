@@ -173,12 +173,12 @@ html.js .respuesta:not(.activa) { display: none; }
   html, body { background: #fff !important; color: #000 !important; font-size: 10pt; line-height: 1.4; }
   .saltar, .cabecera nav, .cabecera > div, .foto, .cintas, #preguntas, #notas, .acciones, .aviso, .pildora,
   .t-fija, .t-movil, .t-suma, .proximo, .chips, .cubierta, .pasos .flecha, .contacto .trama, #como-trabajo,
-  #que-hago li > span:first-child, .certificado > span:last-child, .punto-vivo, .portada > div > p:first-child { display: none !important; }
+  #que-hago li > span:first-child, .certificado > span:last-child, .punto-vivo, .ubicacion-portada, .estado-portada { display: none !important; }
   .contenedor { max-width: none; padding: 0; }
   section { padding-top: 0 !important; margin-top: 12pt; break-inside: auto; }
   .portada { display: block; padding-top: 0; }
   h1 { font-size: 20pt !important; line-height: 1.15 !important; margin-top: 0 !important; }
-  h1 .nombre { color: #000 !important; background: none !important; }
+  h1 .destacado { color: #000 !important; background: none !important; }
   h1 br { display: none; }
   .contacto-impreso { display: block !important; margin-top: 4pt; font-size: 9.5pt; }
   h2, .titulo-seccion { font-size: 15pt !important; margin-top: 2pt !important; }
