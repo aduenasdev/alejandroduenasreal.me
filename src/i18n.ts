@@ -19,6 +19,8 @@ export const textos = {
   minutos: 'min de lectura',
   leer: 'Leer nota →',
   todas: '← Todas las notas',
+  contactoTitulo: '¿Tu equipo quiere trabajar así con agentes?',
+  contactoTexto: 'Cuéntame qué tenéis montado y qué os frena.',
   teHaServido: '¿Te ha servido?',
   hablemos: 'Hablemos →',
   siguiente: 'Siguiente',
