@@ -142,5 +142,7 @@ que hago. No he medido si con ellas sale mejor.
 - **Sin comparación.** No repetí ninguna tarea con y sin subagentes, que es justo lo que pide la guía antes de quitar
   uno. Las cifras dicen cuándo delegué y cuántos tokens se llevó, no si acerté.
 - **La finalidad es mía.** La saqué de la descripción de cada encargo con reglas sencillas. «Investigar o redactar» es
-  lo que no encaja en las otras reglas, así que puede llevar trabajo de otro tipo.
+  lo que no encaja en las otras reglas, así que puede llevar trabajo de otro tipo. Los tres forks los cuento como
+  implementación por su tipo, sin mirar el encargo.
+- **La guía habla de otro terreno.** Está pensada para agentes de empresa; yo la aplico a mi forma de programar.
 - **Tokens, no euros.** El precio cambia con el modelo y con cuánto es caché, y no lo he calculado.
