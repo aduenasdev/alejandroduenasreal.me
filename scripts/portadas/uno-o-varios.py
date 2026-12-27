@@ -3,7 +3,8 @@
 Un agente grande en su mesa, rodeado del trabajo que hace él solo, ocupa unos dos tercios de la escena: es lo que pasa casi
 siempre. A la derecha, unidos por caminos de puntos cortos, tres encargos pequeños: leer (un libro abierto), verificar (una
 lupa con su marca) e implementar (una ventana de código y sus bloques).
-En la tarjeta de /blog/ la etiqueta de la serie tapa la esquina superior izquierda: ahí no va nada importante.
+En la tarjeta de /blog/ la etiqueta de la serie tapa la esquina superior izquierda: la cabeza del agente
+queda por debajo de y = 230.
 Uso: python scripts/portadas/uno-o-varios.py > portada.svg
 Se rasteriza a 1600×900 con Chrome sin ventana y se pasa a WebP (ver docs/blog/PLANTILLA.md).
 """
@@ -77,7 +78,7 @@ def camino(a, b, comba):
 
 
 # --- El agente principal: plataforma, mesa y todo su trabajo -------------------------------------------------------
-G = Iso(560, 236, 70)
+G = Iso(560, 270, 70)
 principal = [G.caja(0, 0, -.7, 9, 9, .7, claro, gris_t, borde(GRIS, 3))]
 
 
@@ -88,7 +89,7 @@ def pila(z, x, y, n, ancho=1.25, alto=.27, hueco=.07):
 # Detrás: lo que ya ha leído
 principal += pila(G, .7, 3.6, 5) + pila(G, .7, 5.3, 8) + pila(G, .7, 7.0, 4)
 # La persona
-principal.append(agente(*G.p(3.3, 3.7), 400))
+principal.append(agente(*G.p(3.5, 4.0), 328))
 # La mesa, con papeles, portátil y piezas
 principal.append(G.caja(4.5, 1.0, 0, 2.1, 6.9, 1.5, lleno, trama, borde(VERDE, 3)))
 principal += [G.caja(4.95, 1.4, 1.5 + k * .31, 1.2, 1.2, .25, **HOJAS) for k in range(3)]
