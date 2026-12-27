@@ -112,7 +112,7 @@ Tres de mis cuatro finalidades tienen su sitio en la guía, aunque no las elegí
   texto, lo mismo: varios lectores a ciegas, cada uno sin ver lo que dijeron los otros. En
   [Un arreglo tiene que decir qué arregla](/blog/un-arreglo-dice-que-arregla/), un revisor sin el contexto de quien
   escribió el código encontró 11 de los 16 fallos que hubo que arreglar en un repositorio.
-- **Implementar partes que no se tocan.** Es su caso del paralelo, y lo más caro: 11 subagentes, el 72 % de los tokens
+- **Implementar partes que no se tocan.** Se parece a su caso del paralelo, y es lo más caro: 11 subagentes, el 72 % de los tokens
   delegados, y todo en tres días: tres forks el 27 de noviembre, siete subagentes el 30 y uno el 2 de diciembre. Uno solo se llevó el 27&nbsp;% de todo lo delegado. El script no mide si de verdad corrieron a la vez.
 
 La cuarta, investigar o redactar algo aparte, se parece a sus «líneas de investigación independientes». De su tercer
