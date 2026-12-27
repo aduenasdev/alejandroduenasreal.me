@@ -27,5 +27,14 @@ const notas = await publicadas();
         <p class="tarjeta mt-12 p-8 text-tinta-2">{t.sinNotas}</p>
       )
     }
+    {notas.length > 0 && (
+      <aside class="tarjeta mt-12 flex flex-col gap-5 p-7 md:flex-row md:items-center md:justify-between md:gap-8" aria-label="Hablemos">
+        <div>
+          <p class="font-display text-[20px] font-semibold leading-snug">{t.contactoTitulo}</p>
+          <p class="mt-1.5 text-tinta-2">{t.contactoTexto}</p>
+        </div>
+        <a href="/#hablemos" class="pildora pildora-llena shrink-0 self-start md:self-center">{t.hablemos}</a>
+      </aside>
+    )}
   </section>
 </Base>

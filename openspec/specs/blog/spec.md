@@ -131,6 +131,14 @@ en común), sin repetir la anterior ni la siguiente. El índice SHALL enlazar el
 - **WHEN** se abre `/blog/`
 - **THEN** hay un enlace visible «Suscríbete por RSS» a `/blog/rss.xml`
 
+### Requirement: Contacto al final del índice
+Con notas publicadas, el índice del blog SHALL terminar con una sola caja que enlace a `/#hablemos`, después de las
+tarjetas. MUST NOT prometer un plazo de respuesta.
+
+#### Scenario: Final del índice
+- **WHEN** se llega al final de `/blog/`
+- **THEN** tras la última tarjeta hay una caja con el botón «Hablemos →», que lleva a `/#hablemos`
+
 ### Requirement: Tipo distinguible sin color
 La marca del tipo de cada nota, en la tarjeta y en la nota, SHALL tener una forma propia además de su color: guía,
 cuadrado; opinión, círculo; análisis, rombo; caso, triángulo.
