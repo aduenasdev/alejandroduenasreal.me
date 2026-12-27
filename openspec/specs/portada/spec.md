@@ -154,10 +154,14 @@ El JSON-LD `Person` de la portada SHALL llevar `worksFor` con el nombre del empl
 - **WHEN** se lee el JSON-LD de `/`
 - **THEN** `worksFor.name` es «Pangeanic», `worksFor` no tiene `url` y `hasCredential` tiene cinco elementos con `url`
 
-### Requirement: Menú compacto en una línea
-En móvil y tableta, el menú compacto SHALL ocupar una sola línea. Si no cabe, se desplaza en horizontal, y el enlace
-que recibe el foco con el teclado MUST verse entero.
+### Requirement: Menú compacto entero
+En móvil y tableta, el menú compacto SHALL enseñar todos sus enlaces a la vez, sin desplazamiento horizontal. Si no caben
+en una línea, SHALL ocupar dos como mucho. Cada enlace MUST medir al menos 24 px de alto.
 
-#### Scenario: Móvil con teclado
-- **WHEN** se abre `/blog/` a 390 px y se recorre el menú con Tab
-- **THEN** el menú mide una línea de alto y cada enlace con foco queda entero dentro del menú
+#### Scenario: Móvil
+- **WHEN** se abre `/blog/` a 360 px o a 390 px
+- **THEN** se ven enteros los seis enlaces, también «Notas» y «Cómo se hace», en dos líneas como mucho
+
+#### Scenario: Tableta
+- **WHEN** se abre `/blog/` a 768 px
+- **THEN** los seis enlaces caben en una línea
