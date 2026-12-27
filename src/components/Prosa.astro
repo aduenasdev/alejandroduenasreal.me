@@ -1,0 +1,16 @@
+---
+// Cuerpo de una nota. Envuelve cada tabla, al compilar, en una caja que se desplaza: la tabla conserva su semántica y la
+// caja recibe el foco, para recorrerla con el teclado. El nombre de la caja son las cabeceras de la tabla.
+const html = await Astro.slots.render('default');
+const cabeceras = (tabla: string) =>
+  [...tabla.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)]
+    .map((m) => m[1].replace(/<[^>]+>/g, '').replace(/"/g, '&quot;').trim())
+    .filter(Boolean)
+    .join(', ');
+const conCajas = html.replace(
+  /<table[\s\S]*?<\/table>/g,
+  (tabla) => `<div class="tabla" role="region" tabindex="0" aria-label="Tabla: ${cabeceras(tabla)}">${tabla}</div>`,
+);
+---
+
+<div class="articulo-cuerpo mt-10" set:html={conCajas} />

@@ -5,6 +5,7 @@ import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { fechaCorta, fechaLarga, minutosLectura, publicadas, urlEntrada, type Entrada } from '../blog';
 import MarcaTipo from './MarcaTipo.astro';
+import Prosa from './Prosa.astro';
 import { urlOg } from '../og';
 import { rutaBlog, textos as t } from '../i18n';
 import { perfil } from '../data/perfil';
@@ -69,9 +70,7 @@ const jsonLd = {
       <span>{minutosLectura(entrada.body)} {t.minutos}</span>
     </p>
     {portada && <Image src={portada} alt={portadaAlt ?? ''} widths={[760, 1520]} sizes="(min-width: 820px) 760px, 100vw" class="mt-8 w-full rounded-[22px]" loading="eager" />}
-    <div class="articulo-cuerpo mt-10">
-      <Content />
-    </div>
+    <Prosa><Content /></Prosa>
     {etiquetas.length > 0 && (
       <ul class="mt-10 flex flex-wrap gap-2" aria-label={t.etiquetas}>
         {etiquetas.map((e) => <li class="rounded-full bg-fondo-2 px-3 py-1 font-display text-[12.5px] font-semibold text-tinta-2">{e}</li>)}

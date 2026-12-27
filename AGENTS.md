@@ -42,7 +42,8 @@ Las specs vigentes están en `openspec/specs/` (`openspec list --specs`). Antes 
 - **Cifras:** solo las que también estén en el CV de LinkedIn en español («12 años», 45 M de pasajeros al año,
   «6 equipos y más de 15 personas» en Viajando), o las que calcula el build a partir de datos públicos de este repositorio (la sección «Medido» de «Cómo se hace», con `scripts/metricas.py`). El CV no se descarga desde la web: el contacto es el correo.
 - **Clientes y proyectos:** solo **FTChart** (`https://ftchart.com/`) y **Vaquify** (`https://vaquify.com/`) pueden nombrarse y enlazarse, además del proyecto propio **soberquant** (`https://soberquant.com`).
-- **Puesto:** el actual es el del CV; no se inventan puestos. Ubicación: «España · remoto o híbrido», nunca una ciudad.
+- **Puesto:** el actual es el del CV; no se inventan puestos. «Sénior» describe la experiencia, no el puesto.
+  Ubicación: «Valencia · remoto o híbrido»; nunca una dirección ni un barrio.
 - **Nunca:** teléfono, dirección, secretos ni datos de clientes. Sin capturas de productos de terceros.
 - La atribución del diseño (Can Aydın, Figma Community, CC BY 4.0) no se quita nunca del README ni de «Cómo se hace»: autor, enlace, licencia y cambios. No va en el pie.
 - Lo que lleva texto exacto (la imagen para compartir, los diagramas) se hace con código, nunca con IA de imágenes.
